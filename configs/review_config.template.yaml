@@ -1,0 +1,105 @@
+# Living Systematic Review Configuration Template
+#
+# Copy this file to configs/review_config.yaml and fill in your review details.
+# See configs/examples/ for complete worked examples.
+
+review:
+  title: "Your review title here"
+  authors:
+    - "Your Name"
+  affiliation: "Your Institution"
+
+# PICO framework — define your research question
+pico:
+  population: "Describe your target population"
+  intervention: "Describe the intervention"
+  comparator: "Describe the comparator"
+  outcomes:
+    primary:
+      - "Primary outcome"
+    secondary:
+      - "Secondary outcome 1"
+      - "Secondary outcome 2"
+
+# PubMed search strategy
+# Build a sensitive search combining MeSH terms and free-text synonyms
+search:
+  database: "pubmed"
+
+  intervention_terms:
+    mesh:
+      - '"Your MeSH term"[MeSH Terms]'
+    free_text:
+      - "synonym1[tiab]"
+      - "synonym2[tiab]"
+
+  population_terms:
+    mesh:
+      - '"Your population MeSH"[MeSH Terms]'
+    free_text:
+      - "population_term[tiab]"
+
+  study_type_filter:
+    - '"randomized controlled trial"[pt]'
+    - '"controlled clinical trial"[pt]'
+    - "randomized[tiab]"
+    - "randomised[tiab]"
+    - "placebo[tiab]"
+    - '"clinical trial"[tiab]'
+
+# Screening criteria — the LLM uses these to decide include/exclude
+screening:
+  inclusion_criteria:
+    - criterion: "study_design"
+      description: "Primary RCT or quasi-experimental study."
+    - criterion: "population"
+      description: "Describe your population eligibility in detail."
+    - criterion: "intervention"
+      description: "Describe what counts as the intervention."
+    - criterion: "comparator"
+      description: "Describe acceptable comparators."
+    - criterion: "outcomes"
+      description: "Must report at least one of: [list your outcomes]."
+
+  exclusion_criteria:
+    - criterion: "not_primary_rct"
+      description: "Observational studies, reviews, secondary analyses."
+    - criterion: "wrong_population"
+      description: "Describe populations to exclude."
+    - criterion: "wrong_indication"
+      description: "Studies where your condition is not the primary indication."
+
+# Extraction settings
+extraction:
+  mortality_timepoint_hierarchy:
+    - "hospital"
+    - "28-day"
+    - "90-day"
+  effect_measure: "RR"  # RR, OR, or MD
+
+# Model configuration — adjust for your cost/quality preference
+models:
+  screening:
+    provider: "anthropic"           # anthropic, openai, google, etc.
+    model: "claude-haiku-4-5-20251001"
+    temperature: 0.3
+    n_runs: 3                       # Number of screening runs for majority vote
+  extraction:
+    provider: "anthropic"
+    model: "claude-sonnet-4-20250514"
+    temperature: 0.0
+
+# Schedule for automated living updates
+schedule:
+  frequency: "monthly"
+  cron: "0 6 1 * *"
+
+# Validation (optional) — include if you have a reference review to validate against
+# validation:
+#   reference_review:
+#     title: "Reference review title"
+#     pmid: "12345678"
+#     year: 2024
+#   included_pmids:
+#     - "11111111"
+#     - "22222222"

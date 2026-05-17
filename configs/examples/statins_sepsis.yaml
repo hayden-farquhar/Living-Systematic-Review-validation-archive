@@ -1,0 +1,142 @@
+# Living Systematic Review Configuration
+# Topic: Statins for Sepsis
+# Reference: Chen et al. 2018 (PMID: 30075526)
+
+review:
+  title: "Statins for the treatment of sepsis: a living systematic review and meta-analysis"
+  authors:
+    - "Hayden Farquhar"
+  affiliation: "Independent Researcher, Finley, NSW, Australia"
+
+# PICO framework
+pico:
+  population: "Adults (≥18 years) with sepsis, severe sepsis, or septic shock"
+  intervention: "Statin therapy (any type, dose, route)"
+  comparator: "Placebo or no statin (standard care)"
+  outcomes:
+    primary:
+      - "All-cause mortality at any timepoint (28-day, ICU, hospital, 90-day)"
+    secondary:
+      - "ICU length of stay"
+      - "Hospital length of stay"
+      - "Change in SOFA score"
+      - "Adverse events (hepatotoxicity, rhabdomyolysis)"
+
+# PubMed search strategy
+search:
+  database: "pubmed"
+  intervention_terms:
+    mesh:
+      - '"statins"[MeSH Terms]'
+      - '"hydroxymethylglutaryl-CoA reductase inhibitors"[MeSH Terms]'
+    free_text:
+      - "statin[tiab]"
+      - "statins[tiab]"
+      - "atorvastatin[tiab]"
+      - "simvastatin[tiab]"
+      - "rosuvastatin[tiab]"
+      - "pravastatin[tiab]"
+      - "lovastatin[tiab]"
+      - "fluvastatin[tiab]"
+      - "pitavastatin[tiab]"
+      - "cerivastatin[tiab]"
+
+  population_terms:
+    mesh:
+      - '"sepsis"[MeSH Terms]'
+      - '"shock, septic"[MeSH Terms]'
+      - '"systemic inflammatory response syndrome"[MeSH Terms]'
+      - '"respiratory distress syndrome"[MeSH Terms]'
+      - '"pneumonia, ventilator-associated"[MeSH Terms]'
+    free_text:
+      - "sepsis[tiab]"
+      - "septic[tiab]"
+      - "septicemia[tiab]"
+      - "septicaemia[tiab]"
+      - '"systemic inflammatory response"[tiab]'
+      - '"acute respiratory distress syndrome"[tiab]'
+      - "ARDS[tiab]"
+      - '"ventilator-associated pneumonia"[tiab]'
+      - "VAP[tiab]"
+      - '"critical illness"[tiab]'
+      - '"critically ill"[tiab]'
+
+  study_type_filter:
+    - '"randomized controlled trial"[pt]'
+    - '"controlled clinical trial"[pt]'
+    - "randomized[tiab]"
+    - "randomised[tiab]"
+    - "placebo[tiab]"
+    - '"clinical trial"[tiab]'
+
+# Screening criteria
+screening:
+  inclusion_criteria:
+    - criterion: "primary_rct"
+      description: "Primary randomised controlled trial (RCT) or quasi-experimental study. Must be a PRIMARY trial report — not a secondary analysis, post-hoc analysis, subgroup re-analysis, or ancillary study of a previously published RCT."
+    - criterion: "population"
+      description: "Adult patients (≥18 years) with sepsis, severe sepsis, septic shock, OR a related critical illness where the underlying cause is infection. This INCLUDES studies of ARDS due to infection or sepsis, ventilator-associated pneumonia, severe community-acquired pneumonia requiring ICU care, and any critical illness with documented or suspected infection."
+    - criterion: "intervention"
+      description: "Statin therapy (any HMG-CoA reductase inhibitor, any dose, any route). This includes BOTH de novo initiation of statins during the illness episode AND randomised continuation vs discontinuation of pre-existing statin therapy."
+    - criterion: "comparator"
+      description: "Placebo, no statin, or standard care without statin."
+    - criterion: "outcomes"
+      description: "Reports at least one of: mortality (any timeframe), ICU length of stay, SOFA score change, or hospital length of stay."
+
+  exclusion_criteria:
+    - criterion: "not_primary_rct"
+      description: "Observational studies, case reports, case series, systematic reviews, meta-analyses, editorials, letters, guidelines, narrative reviews, AND secondary/post-hoc analyses of previously published RCTs."
+    - criterion: "paediatric"
+      description: "Population is <18 years."
+    - criterion: "wrong_indication"
+      description: "The study has no connection to infection, sepsis, or critical illness (e.g., purely cardiovascular prevention trials)."
+    - criterion: "animal_study"
+      description: "Animal studies."
+    - criterion: "insufficient_data"
+      description: "Conference abstracts with no extractable mortality or outcome data."
+
+# Extraction configuration
+extraction:
+  mortality_timepoint_hierarchy:
+    - "hospital"
+    - "in-hospital"
+    - "28-day"
+    - "ICU"
+    - "60-day"
+    - "90-day"
+
+  effect_measure: "RR"  # RR, OR, or MD
+
+# Model configuration
+models:
+  screening:
+    provider: "anthropic"
+    model: "claude-haiku-4-5-20251001"
+    temperature: 0.3
+    n_runs: 3
+  extraction:
+    provider: "anthropic"
+    model: "claude-sonnet-4-20250514"
+    temperature: 0.0
+
+# Schedule
+schedule:
+  frequency: "monthly"
+  cron: "0 6 1 * *"  # 1st of each month at 06:00 UTC
+
+# Ground truth for validation (optional — omit if no reference review)
+validation:
+  reference_review:
+    title: "The effects of statin therapy on mortality in patients with sepsis"
+    authors: ["Chen M", "Ji M", "Si X"]
+    pmid: "30075526"
+    year: 2018
+  included_pmids:
+    - "19205663"   # Novack 2009
+    - "20959555"   # Kruger 2011
+    - "23232151"   # Patel 2012
+    - "23348980"   # Kruger 2013
+    - "24108510"   # Papazian 2013
+    - "25268516"   # McAuley 2014
+    - "24835849"   # Truwit 2014
+    - "29142375"   # Singh 2017

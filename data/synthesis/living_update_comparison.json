@@ -1,0 +1,53 @@
+{
+  "baseline": {
+    "k": 5,
+    "rr": 0.9448718698047847,
+    "lower": 0.7384378051732409,
+    "upper": 1.2090156328588013,
+    "i_squared": 6.042980227239164
+  },
+  "with_rashid_2025": {
+    "k": 6,
+    "rr": 0.8903920637032343,
+    "lower": 0.6966200595941455,
+    "upper": 1.1380637352986829,
+    "i_squared": 15.039926753702396
+  },
+  "with_rashid_and_agus": {
+    "k": 7,
+    "rr": 0.8665009359784028,
+    "lower": 0.741247393596803,
+    "upper": 1.012919409278698,
+    "i_squared": 0.0
+  },
+  "new_studies_found": [
+    {
+      "pmid": "41104567",
+      "author": "Rashid",
+      "year": 2025,
+      "type": "New primary RCT",
+      "statin": "atorvastatin",
+      "n": 68,
+      "finding": "Non-significant trend toward lower mortality (36% vs 56%, p=0.10)"
+    },
+    {
+      "pmid": "31206313",
+      "author": "Sapey",
+      "year": 2019,
+      "type": "Pilot RCT",
+      "statin": "simvastatin",
+      "n": "unknown",
+      "finding": "Improved neutrophil function and SOFA scores; no extractable mortality counts"
+    },
+    {
+      "pmid": "28511660",
+      "author": "Agus",
+      "year": 2017,
+      "type": "HARP-2 12-month follow-up",
+      "statin": "simvastatin",
+      "n": 540,
+      "finding": "12-month mortality 31.8% vs 37.3% (NS); cost-effective"
+    }
+  ],
+  "conclusion": "Pipeline detected 2 new RCTs and 1 follow-up report published after the 2018 reference. Conclusion unchanged: no significant mortality benefit."
+}

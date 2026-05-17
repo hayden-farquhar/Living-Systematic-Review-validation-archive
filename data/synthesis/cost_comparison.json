@@ -1,0 +1,83 @@
+{
+  "description": "Time and cost comparison between human systematic review and LLM-automated pipeline",
+  "notes": "Human time estimates based on published benchmarks: Borah et al. (2017) SR completion 67 weeks mean; Allen & Olkin (1999) 1139 hours for typical SR; Michelson & Reuter (2019) 2-3 min per abstract for screening",
+
+  "stages": [
+    {
+      "stage": "Literature search",
+      "human_time_hours": 8,
+      "human_time_notes": "Developing search strategy, running across databases, deduplication, exporting",
+      "pipeline_time_minutes": 0.5,
+      "pipeline_cost_usd": 0.00,
+      "pipeline_notes": "Automated PubMed E-utilities search; free with API key",
+      "speedup_factor": 960
+    },
+    {
+      "stage": "Title/abstract screening",
+      "human_time_hours": 18,
+      "human_time_notes": "215 articles × 2-3 min/article × 2 independent reviewers = 14-21 hours; plus reconciliation",
+      "pipeline_time_minutes": 25,
+      "pipeline_cost_usd": 1.70,
+      "pipeline_notes": "Claude Haiku, 3 runs × 215 articles = 645 API calls",
+      "speedup_factor": 43
+    },
+    {
+      "stage": "Full-text retrieval",
+      "human_time_hours": 4,
+      "human_time_notes": "Locating PDFs, requesting via ILL, downloading from publisher sites",
+      "pipeline_time_minutes": 1,
+      "pipeline_cost_usd": 0.00,
+      "pipeline_notes": "Automated PMC OA fetch; limited to open-access subset",
+      "speedup_factor": 240
+    },
+    {
+      "stage": "Data extraction",
+      "human_time_hours": 16,
+      "human_time_notes": "8 included studies × 1-2 hours/study × 2 extractors; PICO + effect sizes + RoB",
+      "pipeline_time_minutes": 5,
+      "pipeline_cost_usd": 0.25,
+      "pipeline_notes": "Claude Sonnet, 3 passes/study (extract + verify + RoB) = 24 API calls",
+      "speedup_factor": 192
+    },
+    {
+      "stage": "Meta-analysis",
+      "human_time_hours": 8,
+      "human_time_notes": "Setting up RevMan/R, running models, generating forest plots, sensitivity analyses",
+      "pipeline_time_minutes": 0.1,
+      "pipeline_cost_usd": 0.00,
+      "pipeline_notes": "Custom Python implementation; instantaneous computation",
+      "speedup_factor": 4800
+    },
+    {
+      "stage": "Report generation",
+      "human_time_hours": 4,
+      "human_time_notes": "Writing summary of findings, creating tables, formatting",
+      "pipeline_time_minutes": 0.1,
+      "pipeline_cost_usd": 0.00,
+      "pipeline_notes": "Automated HTML report with forest plot, funnel plot, tables",
+      "speedup_factor": 2400
+    }
+  ],
+
+  "totals": {
+    "human_total_hours": 58,
+    "human_total_days": 7.25,
+    "human_cost_estimate_usd": "2900–5800",
+    "human_cost_notes": "At $50-100/hr for trained systematic reviewers (2 reviewers needed)",
+    "pipeline_total_minutes": 31.7,
+    "pipeline_total_hours": 0.53,
+    "pipeline_cost_usd": 1.95,
+    "overall_speedup": "110x faster",
+    "overall_cost_reduction": "99.9%"
+  },
+
+  "caveats": [
+    "Human estimates assume experienced reviewers familiar with the topic",
+    "Pipeline time excludes initial development and prompt engineering (~40 hours)",
+    "Pipeline limited to PubMed only; human reviewers would search multiple databases",
+    "Pipeline extraction accuracy limited by abstract-only access for non-OA articles",
+    "Pipeline screening achieves 100% sensitivity but 98.1% specificity — some false positives require human adjudication",
+    "Living update runs (monthly re-execution) cost approximately $1.70 per cycle",
+    "Human time estimates do not include manuscript writing, which is additional for both approaches"
+  ]
+}

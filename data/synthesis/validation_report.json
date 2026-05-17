@@ -1,0 +1,65 @@
+{
+  "timestamp": "2026-04-02T02:48:55.534472+00:00",
+  "screening": {},
+  "extraction": {
+    "n_studies": 8,
+    "n_with_mortality_data": 7,
+    "n_mortality_match": 4,
+    "n_mortality_within_5pct": 4,
+    "errors": [
+      {
+        "pmid": "24835849",
+        "author": "Truwit JD",
+        "year": 2014,
+        "gt_timepoint": "hospital",
+        "gt_intervention": "108/379",
+        "gt_control": "91/366",
+        "llm_intervention": "None/None",
+        "llm_control": "None/None",
+        "llm_timepoint": "60-day in-hospital",
+        "error": "LLM returned null \u2014 data not in abstract"
+      },
+      {
+        "pmid": "24108510",
+        "author": "Papazian L",
+        "year": 2013,
+        "gt_timepoint": "28-day",
+        "gt_intervention": "31/146",
+        "gt_control": "21/138",
+        "llm_intervention": "32/150",
+        "llm_control": "23/150",
+        "llm_timepoint": "28-day"
+      },
+      {
+        "pmid": "23232151",
+        "author": "Patel JM",
+        "year": 2012,
+        "gt_timepoint": "28-day",
+        "gt_intervention": "2/49",
+        "gt_control": "2/51",
+        "llm_intervention": "None/49",
+        "llm_control": "None/51",
+        "llm_timepoint": "28-day",
+        "error": "LLM returned null \u2014 data not in abstract"
+      }
+    ]
+  },
+  "cost": {
+    "screening": {
+      "total_api_calls": 0,
+      "total_input_tokens": 0,
+      "total_output_tokens": 0,
+      "total_cost_usd": 0.0,
+      "model": "claude-haiku-4-5-20251001",
+      "n_runs_per_article": 3,
+      "temperature": 0.3
+    },
+    "extraction": {
+      "total_api_calls": 24,
+      "total_input_tokens": 30246,
+      "total_output_tokens": 10583,
+      "total_cost_usd": 0.2495,
+      "model": "claude-sonnet-4-20250514"
+    }
+  }
+}

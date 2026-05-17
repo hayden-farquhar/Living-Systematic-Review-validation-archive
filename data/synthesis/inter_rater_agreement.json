@@ -1,0 +1,14 @@
+{
+  "n_articles": 215,
+  "n_runs": 3,
+  "pairwise_kappas": {
+    "run_0_vs_1": 1.0,
+    "run_0_vs_2": 1.0,
+    "run_1_vs_2": 1.0
+  },
+  "mean_kappa": 1.0,
+  "unanimous_agreement": 215,
+  "unanimous_pct": 100.0,
+  "majority_agreement": 215,
+  "majority_pct": 100.0
+}

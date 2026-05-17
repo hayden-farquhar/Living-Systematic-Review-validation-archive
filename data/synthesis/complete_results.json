@@ -1,0 +1,119 @@
+{
+  "pipeline_summary": {
+    "description": "End-to-end LLM-automated living systematic review pipeline for statins in sepsis",
+    "search_date": "2026-04-02",
+    "reference_standard": "Chen et al. 2018 meta-analysis (PMID: 30075526)"
+  },
+
+  "stage_1_search": {
+    "database": "PubMed (E-utilities API)",
+    "total_results": 215,
+    "ground_truth_captured": "8/8 (100%)",
+    "query_terms": "Statins (MeSH + free-text) AND Sepsis/ARDS/VAP/critical illness AND RCT filter",
+    "cost_usd": 0.00,
+    "notes": "Free NCBI API with registered key"
+  },
+
+  "stage_2_screening": {
+    "model": "claude-haiku-4-5-20251001",
+    "method": "Triple-run majority voting (temperature=0.3)",
+    "articles_screened": 215,
+    "api_calls": 645,
+    "total_input_tokens": 1091499,
+    "total_output_tokens": 207202,
+    "cost_usd": 1.70,
+    "results": {
+      "included": 12,
+      "excluded": 203,
+      "sensitivity": 1.000,
+      "specificity": 0.981,
+      "ppv": 0.667,
+      "npv": 1.000,
+      "f1": 0.800,
+      "cohens_kappa": 0.791
+    },
+    "inter_rater_agreement": {
+      "pairwise_kappa": 1.000,
+      "unanimous_agreement": "215/215 (100%)",
+      "notes": "Perfect agreement at temperature=0.3; LLM screening is deterministic"
+    },
+    "false_positives": 4,
+    "false_negatives": 0,
+    "new_studies_detected": [
+      {"pmid": "41104567", "author": "Rashid", "year": 2025, "type": "New primary RCT"},
+      {"pmid": "31206313", "author": "Sapey", "year": 2019, "type": "Pilot RCT"}
+    ]
+  },
+
+  "stage_3_extraction": {
+    "model": "claude-sonnet-4-20250514",
+    "method": "Two-pass extraction (initial + self-verification) + RoB 2 assessment",
+    "studies_extracted": 8,
+    "api_calls_per_study": 3,
+    "total_api_calls": 24,
+    "cost_usd": 0.25,
+    "results": {
+      "exact_match": "4/7 (57%)",
+      "within_5pct": "4/7 (57%)",
+      "data_missing": "2/7 (abstract lacks event counts)",
+      "other_errors": "1/7 (arm size approximation from equal split assumption)"
+    },
+    "full_text_availability": {
+      "pmc_available": 3,
+      "abstract_only": 5,
+      "wrong_pmc_id_detected": 2,
+      "notes": "Full-text sanity check (title/author matching) rejected 2 mismatched PMC articles"
+    }
+  },
+
+  "stage_4_synthesis": {
+    "method": "DerSimonian-Laird random-effects meta-analysis",
+    "effect_measure": "Risk Ratio (RR)",
+    "baseline_analysis": {
+      "description": "LLM-extracted data from pre-2018 reference studies",
+      "n_studies": 5,
+      "pooled_rr": 0.945,
+      "ci_lower": 0.738,
+      "ci_upper": 1.209,
+      "i_squared": 6.0,
+      "tau_squared": 0.0059,
+      "cochran_q": 4.26,
+      "cochran_q_p": 0.372,
+      "egger_p": 0.462
+    },
+    "reference_comparison": {
+      "chen_2018_rr": 0.96,
+      "chen_2018_ci": "0.83–1.11",
+      "chen_2018_i_squared": 20,
+      "chen_2018_k": 7,
+      "concordance": "Same clinical conclusion — no significant mortality benefit"
+    },
+    "living_update": {
+      "with_rashid_2025": {
+        "n_studies": 6,
+        "pooled_rr": 0.890,
+        "ci_lower": 0.697,
+        "ci_upper": 1.138,
+        "i_squared": 15.0,
+        "conclusion_changed": false
+      },
+      "with_rashid_and_agus_12mo": {
+        "n_studies": 7,
+        "pooled_rr": 0.867,
+        "ci_lower": 0.741,
+        "ci_upper": 1.013,
+        "i_squared": 0.0,
+        "conclusion_changed": false,
+        "notes": "CI upper bound approaches 1.0 — continued monitoring warranted"
+      }
+    }
+  },
+
+  "total_pipeline_cost": {
+    "screening": 1.70,
+    "extraction": 0.25,
+    "synthesis": 0.00,
+    "total_usd": 1.95,
+    "notes": "Excludes iterative development runs. Production cost for a single end-to-end run."
+  }
+}

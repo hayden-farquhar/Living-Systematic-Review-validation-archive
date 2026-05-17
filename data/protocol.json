@@ -1,0 +1,111 @@
+{
+  "protocol": {
+    "title": "Statins for the treatment of sepsis: a living systematic review and meta-analysis",
+    "registration": "Not registered (validation study of automated pipeline)",
+    "version": "1.0",
+    "date": "2026-03-26",
+    "authors": ["Hayden Farquhar"],
+    "affiliation": "Independent Researcher, Finley, NSW, Australia"
+  },
+  "research_question": "In adults with sepsis or septic shock (P), does statin therapy (I) compared to placebo or no statin (C) reduce mortality, ICU length of stay, or organ dysfunction (O)?",
+  "pico": {
+    "population": "Adults (≥18 years) with sepsis, severe sepsis, or septic shock",
+    "intervention": "Statin therapy (any type, dose, route)",
+    "comparator": "Placebo or no statin (standard care)",
+    "outcomes": {
+      "primary": [
+        "All-cause mortality at any timepoint (28-day, ICU, hospital, 90-day)"
+      ],
+      "secondary": [
+        "ICU length of stay",
+        "Hospital length of stay",
+        "Change in SOFA score",
+        "Adverse events (hepatotoxicity, rhabdomyolysis)"
+      ]
+    }
+  },
+  "inclusion_criteria": [
+    "Randomised controlled trial or quasi-experimental study",
+    "Adult patients (≥18 years) with sepsis, severe sepsis, or septic shock by any recognised definition (ACCP/SCCM, Sepsis-3, clinical diagnosis)",
+    "Statin intervention (any HMG-CoA reductase inhibitor, any dose, any route) initiated during or for the treatment of the sepsis episode",
+    "Comparator is placebo, no statin, or standard care without statin",
+    "Reports at least one of: mortality (any timeframe), ICU length of stay, SOFA score change, hospital length of stay",
+    "Published in English (or English abstract available)",
+    "Published in a peer-reviewed journal or as a registered clinical trial report"
+  ],
+  "exclusion_criteria": [
+    "Observational studies (cohort, case-control, cross-sectional)",
+    "Case reports and case series",
+    "Systematic reviews and meta-analyses (used for reference checking only)",
+    "Paediatric populations (<18 years)",
+    "Studies of chronic pre-admission statin use without an acute intervention arm",
+    "Studies where sepsis is not the primary indication (e.g., primary cardiac surgery trials that report sepsis as a secondary outcome)",
+    "Conference abstracts without sufficient data for extraction (no mortality data)",
+    "Animal studies"
+  ],
+  "search_strategy": {
+    "databases": ["PubMed/MEDLINE"],
+    "search_terms": {
+      "intervention": "(\"statins\"[MeSH] OR \"hydroxymethylglutaryl-CoA reductase inhibitors\"[MeSH] OR statin[tiab] OR statins[tiab] OR atorvastatin[tiab] OR simvastatin[tiab] OR rosuvastatin[tiab] OR pravastatin[tiab] OR lovastatin[tiab] OR fluvastatin[tiab] OR pitavastatin[tiab])",
+      "population": "(\"sepsis\"[MeSH] OR \"shock, septic\"[MeSH] OR \"systemic inflammatory response syndrome\"[MeSH] OR sepsis[tiab] OR septic[tiab] OR septicemia[tiab])",
+      "study_type": "(\"randomized controlled trial\"[pt] OR \"controlled clinical trial\"[pt] OR randomized[tiab] OR randomised[tiab] OR placebo[tiab])"
+    },
+    "combination": "intervention AND population AND study_type",
+    "update_frequency": "Monthly",
+    "notes": "Living review — search re-executed monthly to detect new publications"
+  },
+  "screening": {
+    "method": "LLM-automated two-pass screening",
+    "pass_1": {
+      "name": "Title/abstract screening",
+      "input": "Title, abstract, publication type, MeSH terms",
+      "sensitivity_target": 0.99,
+      "exclusion_threshold": 0.95,
+      "replication": "Triple-run (temperature=0.3) with majority vote",
+      "principle": "When in doubt, include"
+    },
+    "pass_2": {
+      "name": "Full-text eligibility",
+      "input": "Full text (PMC Open Access) or abstract + metadata (non-OA)",
+      "sensitivity_target": 0.95,
+      "specificity_target": 0.90,
+      "notes": "Non-OA articles screened on abstract only — documented as limitation"
+    }
+  },
+  "data_extraction": {
+    "method": "LLM-automated structured extraction with self-verification",
+    "fields": [
+      "Study identification (PMID, authors, year, journal)",
+      "Population (sample size, sepsis definition, ICU setting, demographics)",
+      "Intervention (statin type, dose, route, duration, timing)",
+      "Comparator (placebo vs standard care)",
+      "Outcomes (mortality events and denominators, LOS measures)",
+      "Risk of bias (Cochrane RoB 2 domains)"
+    ],
+    "verification": "Two-pass extraction: LLM extracts, then reviews its own extraction against source text"
+  },
+  "synthesis": {
+    "method": "Random-effects meta-analysis (DerSimonian-Laird)",
+    "effect_measure_binary": "Risk ratio (RR) with 95% CI",
+    "effect_measure_continuous": "Mean difference (MD) with 95% CI",
+    "heterogeneity": ["I² statistic", "Cochran's Q test", "Prediction intervals"],
+    "sensitivity_analyses": [
+      "Leave-one-out",
+      "Exclude high risk-of-bias studies",
+      "Exclude ARDS/VAP studies (retain only direct sepsis trials)"
+    ],
+    "subgroup_analyses": [
+      "By statin type (atorvastatin vs simvastatin vs rosuvastatin)",
+      "By sepsis severity (sepsis vs severe sepsis/septic shock)",
+      "By treatment timing (within 24h vs later)",
+      "By mortality timepoint (28-day vs hospital vs 60-day)"
+    ],
+    "publication_bias": "Funnel plot + Egger's regression test"
+  },
+  "validation_design": {
+    "reference_standard": "Chen et al. 2018 meta-analysis (PMID: 30075526) — 9 RCTs, 2333 patients",
+    "screening_metrics": ["Sensitivity", "Specificity", "PPV", "NPV", "Cohen's kappa"],
+    "extraction_metrics": ["Agreement on effect sizes (±5%)", "Weighted kappa for RoB judgments"],
+    "synthesis_metrics": ["Pooled estimate concordance", "Heterogeneity concordance", "Conclusion concordance"]
+  }
+}
