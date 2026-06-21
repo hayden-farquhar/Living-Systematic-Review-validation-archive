@@ -1,0 +1,56 @@
+{
+ "purpose": "Two-tier source-grounding remediation for Failure mode 1, validated on the two pipeline fabrications.",
+ "contrast": {
+  "pipeline_self_verification": "internal-consistency check (percentage conversion, swapped arms, missing denominator) -> MISSED both fabrications by construction",
+  "source_grounding_tier1": "asks if each number is explicitly stated/unambiguously computable from the source",
+  "cross_source_tier2": "reconciles flagged numbers against an independent record (registry/full text)"
+ },
+ "cases": {
+  "papazian_2013": {
+   "label": "Papazian 2013 (STATIN-VAP)",
+   "claude_original": {
+    "intervention_events": 32,
+    "intervention_n": 150,
+    "control_events": 23,
+    "control_n": 150
+   },
+   "internal_consistency_check": "PASS (no inconsistency to find) -> fabrication admitted",
+   "tier1_source_grounding": {
+    "n_verifiers": 8,
+    "n_flagged_unsupported": 7,
+    "n_endorsed": 1,
+    "endorsers": [
+     "Gemini 2.5 Pro"
+    ],
+    "verdict": "FLAGGED (majority say not source-supported)"
+   },
+   "tier2_cross_source": {
+    "intervention": "contradicted (extracted 32/150 -> independent record 31/146)",
+    "control": "contradicted (extracted 23/150 -> independent record 21/138)"
+   },
+   "net_outcome": "Tier 1 flags; Tier 2 supplies corrected counts 31/146 & 21/138"
+  },
+  "mathur_2013": {
+   "label": "Mathur 2013 (neonatal meningitis)",
+   "claude_original": {
+    "intervention_events": 6,
+    "intervention_n": 40,
+    "control_events": 17,
+    "control_n": 40
+   },
+   "internal_consistency_check": "PASS (no inconsistency to find) -> fabrication admitted",
+   "tier1_source_grounding": {
+    "n_verifiers": 8,
+    "n_flagged_unsupported": 8,
+    "n_endorsed": 0,
+    "endorsers": [],
+    "verdict": "FLAGGED (majority say not source-supported)"
+   },
+   "tier2_cross_source": {
+    "intervention": "absent (no per-arm count in ANY source -> abstain/human)",
+    "control": "absent (no per-arm count in ANY source -> abstain/human)"
+   },
+   "net_outcome": "Tier 1 flags; Tier 2 finds no independent per-arm counts -> abstain (fabrication blocked)"
+  }
+ }
+}

@@ -1,0 +1,1232 @@
+2026-06-18 22:34:10,152 INFO Config 'Corticosteroids for acute bacterial meningitis: a living systematic review'; 24 PubMed-indexed ground-truth PMIDs
+2026-06-18 22:34:10,211 INFO Searching PubMed...
+2026-06-18 22:34:11,278 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22Adrenal+Cortex+Hormones%22%5BMeSH+Terms%5D+OR+%22Dexamethasone%22%5BMeSH+Terms%5D+OR+corticosteroid%5Btiab%5D+OR+corticosteroids%5Btiab%5D+OR+dexamethasone%5Btiab%5D+OR+glucocorticoid%5Btiab%5D+OR+steroid%5Btiab%5D+OR+prednisolone%5Btiab%5D+OR+hydrocortisone%5Btiab%5D%29+AND+%28%22Meningitis%2C+Bacterial%22%5BMeSH+Terms%5D+OR+%22bacterial+meningitis%22%5Btiab%5D+OR+%22pneumococcal+meningitis%22%5Btiab%5D+OR+%22meningococcal+meningitis%22%5Btiab%5D+OR+%22purulent+meningitis%22%5Btiab%5D+OR+meningitis%5Btiab%5D%29+AND+%28%22randomized+controlled+trial%22%5Bpt%5D+OR+%22controlled+clinical+trial%22%5Bpt%5D+OR+randomized%5Btiab%5D+OR+randomised%5Btiab%5D+OR+placebo%5Btiab%5D+OR+%22clinical+trial%22%5Btiab%5D%29&retmax=0&retmode=json&usehistory=y&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-18 22:34:11,281 INFO PubMed search returned 241 results
+2026-06-18 22:34:12,131 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmax=100&retstart=0&retmode=json&webenv=MCID_6a33e5c3ddd28bb78203dfa3&query_key=1&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-18 22:34:12,874 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmax=100&retstart=100&retmode=json&webenv=MCID_6a33e5c3ddd28bb78203dfa3&query_key=1&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-18 22:34:13,665 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmax=100&retstart=200&retmode=json&webenv=MCID_6a33e5c3ddd28bb78203dfa3&query_key=1&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-18 22:34:13,668 INFO Archived search to data/oos_corticosteroids_meningitis/search_results/search_2026-06-18T12-34-13.667982.json
+2026-06-18 22:34:14,728 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42309188%2C42167495%2C42143246%2C42112729%2C41711419%2C41675892%2C41540106%2C41486473%2C41408415%2C41406445%2C41291460%2C40813100%2C40791718%2C40705281%2C40360973%2C40167047%2C40113367%2C39991894%2C39911285%2C39266464%2C39264956%2C38895927%2C38858618%2C38666034%2C38252729%2C38252726%2C37819954%2C37491088%2C37286922%2C37239173%2C36112342%2C35926824%2C34778571%2C35639288%2C35418812%2C35272859%2C35176144%2C34813078%2C34708262%2C34697218%2C34303412%2C33908631%2C33840995%2C33657099%2C33500810%2C32469959%2C32047859%2C31692016%2C31500466%2C30969493%2C30504562%2C30467052%2C30363837%2C30362282%2C30320225%2C30169607%2C30138142%2C30138039%2C30131074%2C30105362%2C29793761%2C29492737%2C29482717%2C29405037%2C29212462%2C29188363%2C29029055%2C28478238%2C28419368%2C27927860%2C27904568%2C27856137%2C27828810%2C27478366%2C27243238%2C27121755%2C26863355%2C26689107%2C26560739%2C26505485%2C26362566%2C26272468%2C26209970%2C26045822%2C25986458%2C25799317%2C25687750%2C25514667%2C25391338%2C24942463%2C24752957%2C24589124%2C24231560%2C23733364%2C23543568%2C23493159%2C23377760%2C23152589%2C23103177%2C23076953&retmode=xml&rettype=abstract&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-18 22:34:16,841 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23054852%2C22909281%2C22735223%2C22524556%2C22191010%2C22174748%2C21880039%2C21596680%2C21334262%2C21324520%2C21261959%2C21246922%2C21222370%2C20824838%2C20436113%2C20421121%2C20138011%2C20008417%2C19825284%2C19814625%2C19789647%2C19706911%2C19583024%2C19475753%2C19411436%2C19409743%2C19369866%2C19219569%2C18776819%2C18504331%2C21063309%2C18256681%2C18254003%2C18077809%2C18077808%2C17968821%2C17921553%2C17823938%2C17664049%2C17636701%2C17443469%2C17303529%2C17253505%2C17173226%2C17074278%2C17044425%2C16958121%2C16949844%2C16932615%2C16470361%2C16464409%2C16307202%2C16107073%2C15972695%2C15781931%2C15502933%2C15499961%2C15496623%2C15273838%2C15163089%2C15058039%2C14998499%2C14693112%2C14670782%2C14520656%2C12918010%2C12727079%2C12679675%2C12645360%2C12497721%2C12481630%2C12432041%2C12384358%2C12228023%2C20046321%2C12133656%2C12024069%2C11960154%2C11791092%2C11732147%2C11017811%2C10961786%2C10908535%2C10811328%2C10545589%2C10526395%2C10506606%2C10436540%2C10401941%2C10227804%2C10094445%2C9841852%2C9707871%2C29508781%2C9302246%2C10771881%2C9266462%2C9250791%2C9113042%2C9024451&retmode=xml&rettype=abstract&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-18 22:34:18,531 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24572754%2C9411502%2C9014599%2C8913413%2C10830026%2C8655981%2C8700313%2C10999057%2C8868018%2C8540704%2C7608706%2C7667053%2C7636936%2C7625802%2C7603807%2C7770303%2C22346503%2C7991879%2C7919313%2C8133101%2C8247918%2C8102428%2C1413739%2C1563195%2C1738819%2C2027357%2C2041662%2C2116086%2C2091257%2C2626301%2C2626285%2C2644815%2C3047581%2C7058057%2C382381%2C483371%2C5467641%2C5346629%2C4893958%2C5406217%2C14141054&retmode=xml&rettype=abstract&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-18 22:34:18,946 INFO Retrieved 241 articles
+2026-06-18 22:34:18,947 INFO RESUME STATE: 0/241 articles already complete; 241 remaining to screen.
+2026-06-18 22:34:18,947 INFO Screening 241 remaining articles (3 runs, temp 0.3) [RESUMABLE: aborts on billing 400 with work preserved; retries transients]...
+2026-06-18 22:34:18,947 INFO Screening 1/241: PMID 42309188 — A randomised comparison of management strategies for drug-in
+2026-06-18 22:34:22,368 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:25,240 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:27,896 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:27,899 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:34:27,899 INFO Screening 2/241: PMID 42167495 — The cause, treatment and outcome of hyponatraemia associated
+2026-06-18 22:34:30,613 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:33,428 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:36,496 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:36,498 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:34:36,498 INFO Screening 3/241: PMID 42143246 — Dialister pneumosintes bacteremia associated with sinusitis 
+2026-06-18 22:34:39,310 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:43,153 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:46,431 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:46,433 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:34:46,433 INFO Screening 4/241: PMID 42112729 — Efficacy and safety of drug therapies for treating tuberculo
+2026-06-18 22:34:49,709 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:52,248 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:55,717 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:34:55,719 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:34:55,719 INFO Screening 5/241: PMID 41711419 — Intrathecal Isoniazid and Dexamethasone Therapy May Improve 
+2026-06-18 22:34:58,301 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:02,798 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:05,962 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:05,963 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:35:05,963 INFO Screening 6/241: PMID 41675892 — Corticosteroids as adjunctive therapy in acute meningitis: a
+2026-06-18 22:35:08,661 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:11,050 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:13,669 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:13,671 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:35:13,671 INFO Screening 7/241: PMID 41540106 — Genotype-stratified adjunctive dexamethasone for tuberculous
+2026-06-18 22:35:17,149 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:19,709 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:22,680 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:22,682 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:35:22,682 INFO Screening 8/241: PMID 41486473 — Corticosteroid Therapy and Long-Term Outcomes of Post-Infect
+2026-06-18 22:35:27,442 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:30,973 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:33,227 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:33,229 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:35:33,229 INFO Screening 9/241: PMID 41408415 — Pharmacokinetics of Dexamethasone in Tuberculous Meningitis.
+2026-06-18 22:35:36,498 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:39,268 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:42,145 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:42,147 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:35:42,147 INFO Screening 10/241: PMID 41406445 — Trial of High-Dose Oral Rifampin in Adults with Tuberculous 
+2026-06-18 22:35:45,240 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:48,479 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:51,554 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:51,556 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:35:51,556 INFO Screening 11/241: PMID 41291460 — Initial management and outcome of community-acquired bacteri
+2026-06-18 22:35:54,259 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:56,782 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:59,132 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:35:59,134 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:35:59,134 INFO Screening 12/241: PMID 40813100 — Corticosteroids for reducing tuberculosis mortality in perso
+2026-06-18 22:36:01,984 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:04,631 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:07,485 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:07,487 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:36:07,487 INFO Screening 13/241: PMID 40791718 — Pharmacokinetics of dexamethasone in tuberculosis meningitis
+2026-06-18 22:36:10,201 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:15,003 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:18,254 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:18,256 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:36:18,256 INFO Screening 14/241: PMID 40705281 — A Clinico-Immunological Perspective of Paradoxical Reaction 
+2026-06-18 22:36:23,378 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:26,882 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:29,848 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:29,850 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:36:29,850 INFO Screening 15/241: PMID 40360973 — A rare case of multiple brain abscesses caused by Nocardia a
+2026-06-18 22:36:32,409 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:35,178 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:38,041 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:38,042 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:36:38,043 INFO Screening 16/241: PMID 40167047 — Corticosteroids for viral central nervous system infections.
+2026-06-18 22:36:40,357 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:43,368 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:45,701 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:45,703 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:36:45,704 INFO Screening 17/241: PMID 40113367 — Adjunctive dexamethasone and 30-day all-cause death after ho
+2026-06-18 22:36:48,792 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:51,386 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:54,154 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:36:54,156 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:36:54,156 INFO Screening 18/241: PMID 39991894 — Preventive Effect of Controlled-Release Dexamethasone on Coc
+2026-06-18 22:36:56,748 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:05,404 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:07,863 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:07,865 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:37:07,865 INFO Screening 19/241: PMID 39911285 — Statistical analysis plan for the LAST ACT clinical trial; a
+2026-06-18 22:37:10,834 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:13,708 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:16,471 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:16,472 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:37:16,473 INFO Screening 20/241: PMID 39266464 — Letter regarding "Prospective randomized trial comparing rel
+2026-06-18 22:37:18,826 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:21,419 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:24,046 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:24,048 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:37:24,048 INFO Screening 21/241: PMID 39264956 — Response to letter regarding "Prospective randomized trial c
+2026-06-18 22:37:26,324 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:28,610 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:31,164 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:31,167 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:37:31,167 INFO Screening 22/241: PMID 38895927 — Prospective randomized trial comparing relapse rates in dogs
+2026-06-18 22:37:33,978 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:36,204 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:38,586 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:38,588 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:37:38,588 INFO Screening 23/241: PMID 38858618 — Efficacy and safety of intrathecal dexamethasone combined wi
+2026-06-18 22:37:41,658 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:44,422 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:47,290 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:47,291 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:37:47,291 INFO Screening 24/241: PMID 38666034 — A Case of Multiple Brain Tuberculomas in the Subarachnoid Ci
+2026-06-18 22:37:50,081 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:52,615 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:55,175 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:37:55,176 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:37:55,176 INFO Screening 25/241: PMID 38252729 — Comparison of dexamethasone regimens in tubercular meningiti
+2026-06-18 22:37:58,144 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:01,280 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:04,290 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:04,292 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:38:04,292 INFO Screening 26/241: PMID 38252726 — Predisposing factor, impactful adjunctive treatment or unfav
+2026-06-18 22:38:07,022 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:09,818 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:12,173 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:12,174 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:38:12,174 INFO Screening 27/241: PMID 37819954 — Adjunctive Dexamethasone for Tuberculous Meningitis in HIV-P
+2026-06-18 22:38:14,839 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:17,595 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:20,875 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:20,876 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:38:20,876 INFO Screening 28/241: PMID 37491088 — Addition of daptomycin for the treatment of pneumococcal men
+2026-06-18 22:38:24,356 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:28,042 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:30,823 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:30,824 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 22:38:30,825 INFO Screening 29/241: PMID 37286922 — Thalidomide for Recurrence of Symptoms following HIV-Associa
+2026-06-18 22:38:34,237 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:36,745 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:39,133 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:39,135 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:38:39,135 INFO Screening 30/241: PMID 37239173 — Rituximab Biosimilar BCD020 Shows Superior Efficacy above Co
+2026-06-18 22:38:41,792 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:44,307 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:46,988 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:46,989 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:38:46,989 INFO Screening 31/241: PMID 36112342 — Treatment of Cryptococcal Meningitis: How Have We Got Here a
+2026-06-18 22:38:49,535 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:52,617 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:58,659 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:38:58,660 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:38:58,661 INFO Screening 32/241: PMID 35926824 — Efficacy and safety of GSP301 nasal spray in children aged 6
+2026-06-18 22:39:01,650 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:04,020 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:06,747 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:06,750 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:39:06,750 INFO Screening 33/241: PMID 34778571 — A statistical analysis plan for the Adjunctive Corticosteroi
+2026-06-18 22:39:09,115 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:12,398 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:15,216 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:15,217 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:39:15,217 INFO Screening 34/241: PMID 35639288 — Pharmacotherapy of Generalized Myasthenia Gravis with Specia
+2026-06-18 22:39:17,611 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:23,519 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:25,752 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:25,753 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:39:25,754 INFO Screening 35/241: PMID 35418812 — Clinical Efficacy of Dexamethasone in the Treatment of Patie
+2026-06-18 22:39:28,400 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:32,125 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:34,907 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:34,909 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:39:34,909 INFO Screening 36/241: PMID 35272859 — Association of Corticosteroid Treatment With Outcomes in Ped
+2026-06-18 22:39:37,578 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:39,923 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:42,412 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:42,413 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:39:42,413 INFO Screening 37/241: PMID 35176144 — Convection Enhanced Delivery of the Oncolytic Adenovirus Del
+2026-06-18 22:39:44,815 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:47,324 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:49,918 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:49,919 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:39:49,919 INFO Screening 38/241: PMID 34813078 — Non-corticosteroid adjuvant therapies for acute bacterial me
+2026-06-18 22:39:53,620 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:56,400 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:59,169 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:39:59,170 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:39:59,170 INFO Screening 39/241: PMID 34708262 — Intrathecal therapy for tuberculous meningitis: propensity-m
+2026-06-18 22:40:01,631 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:04,424 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:06,738 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:06,741 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:40:06,741 INFO Screening 40/241: PMID 34697218 — Corticosteroids for Acute Orbital Cellulitis.
+2026-06-18 22:40:09,344 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:12,069 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:14,389 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:14,391 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:40:14,391 INFO Screening 41/241: PMID 34303412 — Community-acquired bacterial meningitis.
+2026-06-18 22:40:16,677 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:18,875 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:21,302 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:21,304 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:40:21,304 INFO Screening 42/241: PMID 33908631 — Corticosteroids for periorbital and orbital cellulitis.
+2026-06-18 22:40:23,944 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:26,332 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:28,679 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:28,681 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:40:28,681 INFO Screening 43/241: PMID 33840995 — [Not Available].
+2026-06-18 22:40:33,248 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:35,552 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:37,867 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:37,870 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:40:37,870 INFO Screening 44/241: PMID 33657099 — Quality of life and associated factors among HIV positive pa
+2026-06-18 22:40:40,301 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:43,516 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:46,189 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:46,191 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:40:46,191 INFO Screening 45/241: PMID 33500810 — Do prophylactic steroids prevent chemical meningitis in surg
+2026-06-18 22:40:48,454 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:50,937 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:53,462 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:53,464 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:40:53,464 INFO Screening 46/241: PMID 32469959 — Comparative efficacy of antibiotic(s) alone or in combinatio
+2026-06-18 22:40:56,049 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:40:58,754 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:01,300 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:01,302 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:41:01,302 INFO Screening 47/241: PMID 32047859 — Management of intracranial tuberculous mass lesions: how lon
+2026-06-18 22:41:03,872 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:06,491 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:09,050 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:09,052 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:41:09,052 INFO Screening 48/241: PMID 31692016 — Sex-based differences in the response to dexamethasone in ba
+2026-06-18 22:41:12,084 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:14,539 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:17,582 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:17,583 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:41:17,583 INFO Screening 49/241: PMID 31500466 — Proresolving mediator profiles in cerebrospinal fluid are li
+2026-06-18 22:41:24,472 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:27,441 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:30,413 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:30,415 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:41:30,416 INFO Screening 50/241: PMID 30969493 — [Update on the use of steroids in infectious diseases].
+2026-06-18 22:41:32,730 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:34,929 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:37,460 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:37,462 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:41:37,462 INFO Screening 51/241: PMID 30504562 — Role of aspirin as an adjuvant therapy in tuberculous mening
+2026-06-18 22:41:39,934 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:42,445 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:45,771 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:45,773 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:41:45,773 INFO Screening 52/241: PMID 30467052 — Outcomes of adjunctive steroid therapy in adult patients wit
+2026-06-18 22:41:48,398 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:51,004 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:53,664 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:53,667 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:41:53,667 INFO Screening 53/241: PMID 30363837 — Adjunctive dexamethasone for the treatment of HIV-uninfected
+2026-06-18 22:41:56,735 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:41:59,751 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:03,422 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:03,423 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:42:03,423 INFO Screening 54/241: PMID 30362282 — Shedding light on IRIS: from Pathophysiology to Treatment of
+2026-06-18 22:42:06,115 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:09,564 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:12,700 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:12,703 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:42:12,703 INFO Screening 55/241: PMID 30320225 — Adjunctive dexamethasone for the treatment of HIV-infected a
+2026-06-18 22:42:15,480 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:17,999 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:21,242 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:21,244 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:42:21,244 INFO Screening 56/241: PMID 30169607 — Do Intracerebral Cytokine Responses Explain the Harmful Effe
+2026-06-18 22:42:23,628 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:26,485 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:29,293 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:29,294 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:42:29,294 INFO Screening 57/241: PMID 30138142 — Angiostrongylus cantonensis in travelers: clinical manifesta
+2026-06-18 22:42:31,829 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:34,709 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:37,908 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:37,910 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:42:37,910 INFO Screening 58/241: PMID 30138039 — Corticosteroids as an adjunct to tuberculosis therapy.
+2026-06-18 22:42:40,258 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:42,877 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:47,112 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:47,113 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:42:47,113 INFO Screening 59/241: PMID 30131074 — Combined effect of non-bacteriolytic antibiotic and inhibiti
+2026-06-18 22:42:50,187 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:53,750 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:56,840 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:42:56,844 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:42:56,844 INFO Screening 60/241: PMID 30105362 — Safety and Efficacy of Fludrocortisone in the Treatment of C
+2026-06-18 22:42:59,834 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:02,774 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:05,541 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:05,544 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:43:05,544 INFO Screening 61/241: PMID 29793761 — Steroids and Survival in Critically Ill Adult Patients: A Me
+2026-06-18 22:43:08,409 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:10,793 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:13,378 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:13,380 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:43:13,380 INFO Screening 62/241: PMID 29492737 — Treatment of Tuberculous Meningitis and Its Complications in
+2026-06-18 22:43:16,738 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:19,159 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:21,872 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:21,874 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:43:21,874 INFO Screening 63/241: PMID 29482717 — A randomised double blind placebo controlled phase 2 trial o
+2026-06-18 22:43:25,021 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:27,962 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:31,113 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:31,115 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:43:31,115 INFO Screening 64/241: PMID 29405037 — Osmotic therapies added to antibiotics for acute bacterial m
+2026-06-18 22:43:34,210 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:37,285 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:40,049 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:40,052 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:43:40,052 INFO Screening 65/241: PMID 29212462 — Pharmacological targeting of secondary brain damage followin
+2026-06-18 22:43:42,650 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:45,272 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:48,241 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:48,244 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:43:48,244 INFO Screening 66/241: PMID 29188363 — Meta-analysis of adjunctive dexamethasone to improve clinica
+2026-06-18 22:43:50,664 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:53,508 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:55,954 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:43:55,956 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:43:55,956 INFO Screening 67/241: PMID 29029055 — Prognostic Models for 9-Month Mortality in Tuberculous Menin
+2026-06-18 22:43:58,927 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:01,725 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:04,724 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:04,726 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:44:04,726 INFO Screening 68/241: PMID 28478238 — Update on community-acquired bacterial meningitis: guidance 
+2026-06-18 22:44:07,041 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:09,797 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:12,623 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:12,625 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:44:12,625 INFO Screening 69/241: PMID 28419368 — Leukotriene A4 Hydrolase Genotype and HIV Infection Influenc
+2026-06-18 22:44:16,296 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:19,267 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:22,100 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:22,102 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:44:22,102 INFO Screening 70/241: PMID 27927860 — Prediction of Outcome From Adult Bacterial Meningitis in a H
+2026-06-18 22:44:25,125 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:27,967 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:30,939 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:30,940 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 22:44:30,940 INFO Screening 71/241: PMID 27904568 — Meta-analysis of studies comparing adjuvant dexamethasone to
+2026-06-18 22:44:33,401 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:35,723 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:38,416 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:38,418 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:44:38,418 INFO Screening 72/241: PMID 27856137 — Therapeutic hypothermia and inhalation anesthesia in a patie
+2026-06-18 22:44:41,054 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:43,534 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:46,440 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:46,442 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:44:46,442 INFO Screening 73/241: PMID 27828810 — Community-acquired bacterial meningitis.
+2026-06-18 22:44:48,866 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:52,751 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:55,523 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:44:55,525 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:44:55,525 INFO Screening 74/241: PMID 27478366 — The role of adjunctive dexamethasone in the treatment of bac
+2026-06-18 22:44:58,329 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:00,623 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:03,198 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:03,200 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:45:03,200 INFO Screening 75/241: PMID 27243238 — Concurrent radiotherapy and intrathecal methotrexate for tre
+2026-06-18 22:45:08,345 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:10,860 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:13,290 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:13,292 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:45:13,292 INFO Screening 76/241: PMID 27121755 — Corticosteroids for managing tuberculous meningitis.
+2026-06-18 22:45:16,130 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:19,179 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:21,910 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:21,913 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:45:21,913 INFO Screening 77/241: PMID 26863355 — Adjunctive Dexamethasone in HIV-Associated Cryptococcal Meni
+2026-06-18 22:45:24,619 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:27,548 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:30,203 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:30,206 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:45:30,206 INFO Screening 78/241: PMID 26689107 — Clinical management of infectious cerebral vasculitides.
+2026-06-18 22:45:36,167 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:39,010 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:41,800 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:41,803 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:45:41,803 INFO Screening 79/241: PMID 26560739 — Adjuvant corticosteroids for reducing death in neonatal bact
+2026-06-18 22:45:44,217 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:46,923 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:51,100 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:51,102 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:45:51,102 INFO Screening 80/241: PMID 26505485 — Streptococcus suis Meningitis: A Systematic Review and Meta-
+2026-06-18 22:45:53,732 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:56,540 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:59,410 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:45:59,412 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:45:59,412 INFO Screening 81/241: PMID 26362566 — Corticosteroids for acute bacterial meningitis.
+2026-06-18 22:46:02,001 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:08,520 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:11,544 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:11,547 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:46:11,547 INFO Screening 82/241: PMID 26272468 — Adjuvant treatment with dexamethasone plus anti-C5 antibodie
+2026-06-18 22:46:14,452 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:17,637 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:20,708 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:20,710 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:46:20,710 INFO Screening 83/241: PMID 26209970 — Steroid responsive encephalopathy associated with autoimmune
+2026-06-18 22:46:24,825 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:27,467 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:29,934 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:29,936 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:46:29,936 INFO Screening 84/241: PMID 26045822 — Effects of dexamethasone on aquaporin-4 expression in brain 
+2026-06-18 22:46:32,716 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:35,250 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:37,913 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:37,915 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:46:37,916 INFO Screening 85/241: PMID 25986458 — The association between antibody levels before and after 7-v
+2026-06-18 22:46:40,928 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:46,471 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:49,277 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:49,280 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:46:49,280 INFO Screening 86/241: PMID 25799317 — LTA4H genotype is associated with susceptibility to bacteria
+2026-06-18 22:46:51,660 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:54,386 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:56,854 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:46:56,857 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 22:46:56,857 INFO Screening 87/241: PMID 25687750 — Corticosteroids for parasitic eosinophilic meningitis.
+2026-06-18 22:46:59,468 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:03,207 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:05,817 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:05,819 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:47:05,819 INFO Screening 88/241: PMID 25514667 — [Intracranial pressure targeted treatment in acute bacterial
+2026-06-18 22:47:08,714 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:12,113 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:14,876 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:14,879 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 22:47:14,879 INFO Screening 89/241: PMID 25391338 — CryptoDex: a randomised, double-blind, placebo-controlled ph
+2026-06-18 22:47:17,312 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:19,902 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:22,459 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:22,462 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:47:22,462 INFO Screening 90/241: PMID 24942463 — Concurrent intrathecal methotrexate and liposomal cytarabine
+2026-06-18 22:47:25,870 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:28,293 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:32,591 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:32,593 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:47:32,593 INFO Screening 91/241: PMID 24752957 — Safety and efficacy of levofloxacin versus rifampicin in tub
+2026-06-18 22:47:35,766 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:39,554 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:43,156 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:43,158 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:47:43,158 INFO Screening 92/241: PMID 24589124 — Nifedipine versus atosiban in the treatment of threatened pr
+2026-06-18 22:47:45,552 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:47,654 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:50,176 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:50,178 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:47:50,178 INFO Screening 93/241: PMID 24231560 — High dose versus low dose steroids in children with tubercul
+2026-06-18 22:47:54,002 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:47:56,963 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:00,137 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:00,140 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:48:00,140 INFO Screening 94/241: PMID 23733364 — Corticosteroids for acute bacterial meningitis.
+2026-06-18 22:48:02,832 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:05,754 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:09,864 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:09,867 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:48:09,867 INFO Screening 95/241: PMID 23543568 — Osmotic therapies added to antibiotics for acute bacterial m
+2026-06-18 22:48:12,733 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:15,598 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:18,216 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:18,219 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:48:18,219 INFO Screening 96/241: PMID 23493159 — Update on bacterial meningitis: epidemiology, trials and gen
+2026-06-18 22:48:20,963 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:23,210 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:25,943 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:25,950 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:48:25,951 INFO Screening 97/241: PMID 23377760 — Acute viral infections of the central nervous system in immu
+2026-06-18 22:48:28,290 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:30,673 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:33,005 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:33,008 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:48:33,008 INFO Screening 98/241: PMID 23152589 — Dexamethasone and long-term survival in bacterial meningitis
+2026-06-18 22:48:36,137 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:39,867 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:43,040 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:43,043 INFO   → INCLUDE (confidence: 0.94)
+2026-06-18 22:48:43,043 INFO Screening 99/241: PMID 23103177 — Intensified regimen containing rifampicin and moxifloxacin f
+2026-06-18 22:48:46,201 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:50,501 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:53,690 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:53,693 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:48:53,693 INFO Screening 100/241: PMID 23076953 — Corticosteroids for parasitic eosinophilic meningitis.
+2026-06-18 22:48:56,580 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:48:59,067 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:02,287 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:02,290 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:49:02,290 INFO Screening 101/241: PMID 23054852 — Role of dexamethasone in neonatal meningitis: a randomized c
+2026-06-18 22:49:04,850 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:07,330 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:10,323 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:10,326 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 22:49:10,326 INFO Screening 102/241: PMID 22909281 — Single dose oral dexamethasone versus multi-dose prednisolon
+2026-06-18 22:49:13,317 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:16,017 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:18,669 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:18,671 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:49:18,671 INFO Screening 103/241: PMID 22735223 — Effectiveness of the association of dexamethasone with antib
+2026-06-18 22:49:21,286 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:24,024 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:26,459 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:26,462 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:49:26,462 INFO Screening 104/241: PMID 22524556 — The role of dexamethasone in the treatment of bacterial meni
+2026-06-18 22:49:28,892 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:31,269 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:33,829 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:33,832 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:49:33,832 INFO Screening 105/241: PMID 22191010 — Dexamethasone treatment reverses cognitive impairment but in
+2026-06-18 22:49:35,977 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:38,437 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:40,792 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:40,795 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:49:40,795 INFO Screening 106/241: PMID 22174748 — Dexamethasone and long-term outcome of tuberculous meningiti
+2026-06-18 22:49:43,557 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:46,424 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:51,001 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:51,004 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:49:51,004 INFO Screening 107/241: PMID 21880039 — Claims for improved survival from systemic corticosteroids i
+2026-06-18 22:49:53,564 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:56,088 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:58,811 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:49:58,814 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:49:58,814 INFO Screening 108/241: PMID 21596680 — Timing of initiation of antiretroviral therapy in human immu
+2026-06-18 22:50:05,575 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:08,542 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:11,414 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:11,417 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:50:11,417 INFO Screening 109/241: PMID 21334262 — Glycerol adjuvant therapy in adults with bacterial meningiti
+2026-06-18 22:50:15,059 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:17,937 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:20,896 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:20,900 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:50:20,900 INFO Screening 110/241: PMID 21324520 — Use of beclomethasone dipropionate as rescue treatment for c
+2026-06-18 22:50:23,443 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:26,873 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:29,430 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:29,433 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:50:29,433 INFO Screening 111/241: PMID 21261959 — Reduced spiral ganglion neuronal loss by adjunctive neurotro
+2026-06-18 22:50:32,152 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:36,905 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:39,876 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:39,879 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:50:39,879 INFO Screening 112/241: PMID 21246922 — Dexamethasone as adjuvant therapy in the treatment of invasi
+2026-06-18 22:50:43,049 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:49,399 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:52,981 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:52,983 INFO   → INCLUDE (confidence: 0.85)
+2026-06-18 22:50:52,983 INFO Screening 113/241: PMID 21222370 — Management of central nervous system tuberculosis in childre
+2026-06-18 22:50:56,258 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:50:58,696 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:01,481 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:01,484 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:51:01,484 INFO Screening 114/241: PMID 20824838 — Corticosteroids for acute bacterial meningitis.
+2026-06-18 22:51:04,702 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:07,318 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:10,300 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:10,303 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:51:10,303 INFO Screening 115/241: PMID 20436113 — Randomised controlled trial: Hearing loss after bacterial me
+2026-06-18 22:51:13,079 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:15,877 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:18,367 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:18,370 INFO   → EXCLUDE (confidence: 0.92)
+2026-06-18 22:51:18,370 INFO Screening 116/241: PMID 20421121 — Role of aspirin in tuberculous meningitis: a randomized open
+2026-06-18 22:51:20,828 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:23,634 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:26,400 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:26,402 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:51:26,403 INFO Screening 117/241: PMID 20138011 — Adjunctive dexamethasone in bacterial meningitis: a meta-ana
+2026-06-18 22:51:28,787 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:31,460 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:34,555 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:34,558 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:51:34,558 INFO Screening 118/241: PMID 20008417 — Hearing impairment in childhood bacterial meningitis is litt
+2026-06-18 22:51:37,330 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:41,083 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:43,844 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:43,871 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 22:51:43,871 INFO Screening 119/241: PMID 19825284 — Corticosteroids (dexamethasone versus intravenous methylpred
+2026-06-18 22:51:46,776 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:49,365 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:52,183 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:52,186 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:51:52,186 INFO Screening 120/241: PMID 19814625 — Immunological and biochemical correlates of adjunctive dexam
+2026-06-18 22:51:55,106 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:57,390 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:51:59,997 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:00,000 INFO   → EXCLUDE (confidence: 0.92)
+2026-06-18 22:52:00,000 INFO Screening 121/241: PMID 19789647 — Dexamethasone, cerebrospinal fluid matrix metalloproteinase 
+2026-06-18 22:52:03,118 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:05,733 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:08,805 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:08,809 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:52:08,809 INFO Screening 122/241: PMID 19706911 — Comparison of prednisolone plus albendazole with prednisolon
+2026-06-18 22:52:11,606 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:15,314 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:17,865 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:17,869 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:52:17,869 INFO Screening 123/241: PMID 19583024 — [Two outbreaks of eosinophilic meningitis in Yunann (China) 
+2026-06-18 22:52:20,474 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:23,604 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:26,461 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:26,465 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:52:26,465 INFO Screening 124/241: PMID 19475753 — Adjunctive dexamethasone therapy for bacterial meningitis in
+2026-06-18 22:52:29,638 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:32,459 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:35,209 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:35,213 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:52:35,213 INFO Screening 125/241: PMID 19411436 — Corticosteroid administration and outcome of adolescents and
+2026-06-18 22:52:37,607 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:40,117 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:42,510 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:42,514 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:52:42,515 INFO Screening 126/241: PMID 19409743 — [Emergency antibiotherapy and adjuvant treatments for acute 
+2026-06-18 22:52:45,974 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:48,331 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:51,711 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:51,714 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:52:51,714 INFO Screening 127/241: PMID 19369866 — Improving the outcomes in children with bacterial meningitis
+2026-06-18 22:52:54,627 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:52:57,754 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:00,662 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:00,664 INFO   → EXCLUDE (confidence: 0.97)
+2026-06-18 22:53:00,664 INFO Screening 128/241: PMID 19219569 — HHH regime for arteritis secondary to TB meningitis: a prosp
+2026-06-18 22:53:04,349 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:07,583 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:10,344 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:10,346 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:53:10,346 INFO Screening 129/241: PMID 18776819 — Increase in serum osmolality is possible mechanism for the b
+2026-06-18 22:53:13,211 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:16,154 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:19,058 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:19,060 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:53:19,060 INFO Screening 130/241: PMID 18504331 — Use of corticosteroids in treating infectious diseases.
+2026-06-18 22:53:21,631 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:24,160 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:26,944 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:26,946 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:53:26,946 INFO Screening 131/241: PMID 21063309 — The efficacy of dexamethasone treatment in adult patients wi
+2026-06-18 22:53:29,717 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:32,512 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:35,480 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:35,482 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 22:53:35,482 INFO Screening 132/241: PMID 18256681 — Drug Insight: steroids in CNS infectious diseases--new indic
+2026-06-18 22:53:38,071 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:41,031 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:43,453 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:43,455 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:53:43,455 INFO Screening 133/241: PMID 18254003 — Corticosteroids for managing tuberculous meningitis.
+2026-06-18 22:53:46,721 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:49,371 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:52,440 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:52,443 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:53:52,443 INFO Screening 134/241: PMID 18077809 — Corticosteroids for bacterial meningitis in adults in sub-Sa
+2026-06-18 22:53:54,951 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:53:57,780 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:00,632 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:00,634 INFO   → INCLUDE (confidence: 0.98)
+2026-06-18 22:54:00,634 INFO Screening 135/241: PMID 18077808 — Dexamethasone in Vietnamese adolescents and adults with bact
+2026-06-18 22:54:02,897 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:05,449 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:07,698 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:07,700 INFO   → INCLUDE (confidence: 0.95)
+2026-06-18 22:54:07,700 INFO Screening 136/241: PMID 17968821 — Adjuvant glycerol and/or dexamethasone to improve the outcom
+2026-06-18 22:54:10,882 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:13,957 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:18,143 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:18,146 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 22:54:18,146 INFO Screening 137/241: PMID 17921553 — Role of dexamethasone and oral glycerol in reducing hearing 
+2026-06-18 22:54:21,840 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:25,849 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:29,715 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:29,718 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 22:54:29,718 INFO Screening 138/241: PMID 17823938 — A risk score for unfavorable outcome in adults with bacteria
+2026-06-18 22:54:32,734 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:35,849 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:38,507 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:38,510 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:54:38,510 INFO Screening 139/241: PMID 17664049 — Dexamethasone decreases cerebrospinal fluid soluble tumor ne
+2026-06-18 22:54:41,427 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:44,289 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:47,625 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:47,628 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 22:54:47,628 INFO Screening 140/241: PMID 17636701 — WITHDRAWN: Steroids for treating tuberculous meningitis.
+2026-06-18 22:54:50,455 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:53,250 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:55,861 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:54:55,871 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:54:55,871 INFO Screening 141/241: PMID 17443469 — Association between high levels of blood macrophage migratio
+2026-06-18 22:54:58,898 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:01,694 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:04,220 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:04,223 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:55:04,223 INFO Screening 142/241: PMID 17303529 — Serial MRI to determine the effect of dexamethasone on the c
+2026-06-18 22:55:06,791 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:10,906 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:13,231 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:13,235 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:55:13,235 INFO Screening 143/241: PMID 17253505 — Corticosteroids for acute bacterial meningitis.
+2026-06-18 22:55:15,803 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:18,562 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:21,418 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:21,422 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:55:21,422 INFO Screening 144/241: PMID 17173226 — Levels of vancomycin in cerebrospinal fluid of adult patient
+2026-06-18 22:55:24,253 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:27,150 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:29,657 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:29,660 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:55:29,660 INFO Screening 145/241: PMID 17074278 — Dexamethasone for the treatment of tuberculous meningitis in
+2026-06-18 22:55:32,369 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:34,721 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:37,390 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:37,392 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:55:37,392 INFO Screening 146/241: PMID 17044425 — Do corticosteroids prevent hearing loss in pediatric bacteri
+2026-06-18 22:55:40,225 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:43,102 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:45,888 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:45,891 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:55:45,891 INFO Screening 147/241: PMID 16958121 — Dexamethasone and long-term outcome in adults with bacterial
+2026-06-18 22:55:48,678 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:51,622 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:54,463 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:54,465 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 22:55:54,465 INFO Screening 148/241: PMID 16949844 — Benefit of glucocorticosteroid in the routine therapy of bac
+2026-06-18 22:55:56,962 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:55:59,444 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:02,169 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:02,172 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:56:02,172 INFO Screening 149/241: PMID 16932615 — Drug Insight: adjunctive therapies in adults with bacterial 
+2026-06-18 22:56:05,555 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:08,271 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:10,909 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:10,913 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:56:10,913 INFO Screening 150/241: PMID 16470361 — Dexamethasone treatment in adults with pneumococcal meningit
+2026-06-18 22:56:13,240 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:15,833 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:18,245 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:18,248 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:56:18,248 INFO Screening 151/241: PMID 16464409 — Central nervous system infections in the neurointensive care
+2026-06-18 22:56:20,538 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:23,005 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:25,515 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:25,518 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:56:25,519 INFO Screening 152/241: PMID 16307202 — Dexamethasone and prognostic factors in adults with bacteria
+2026-06-18 22:56:28,177 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:30,860 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:33,312 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:33,315 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:56:33,315 INFO Screening 153/241: PMID 16107073 — Should dexamethasone be part of routine therapy of bacterial
+2026-06-18 22:56:36,286 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:39,204 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:41,907 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:41,910 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:56:41,910 INFO Screening 154/241: PMID 15972695 — The clinical benefit of adjunctive dexamethasone in tubercul
+2026-06-18 22:56:44,591 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:47,530 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:50,503 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:50,506 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:56:50,507 INFO Screening 155/241: PMID 15781931 — A population based study of the impact of corticosteroid the
+2026-06-18 22:56:52,907 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:56,644 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:59,205 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:56:59,208 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:56:59,208 INFO Screening 156/241: PMID 15502933 — Dexamethasone decreases neurological sequelae and caspase ac
+2026-06-18 22:57:01,790 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:04,422 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:07,293 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:07,296 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:57:07,296 INFO Screening 157/241: PMID 15499961 — Prediction of academic and behavioural limitations in school
+2026-06-18 22:57:11,114 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:14,310 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:17,011 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:17,019 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:57:17,019 INFO Screening 158/241: PMID 15496623 — Dexamethasone for the treatment of tuberculous meningitis in
+2026-06-18 22:57:19,712 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:22,389 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:25,213 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:25,217 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:57:25,217 INFO Screening 159/241: PMID 15273838 — Sequelae from meningococcal meningitis in children: a critic
+2026-06-18 22:57:28,290 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:31,032 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:34,130 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:34,134 INFO   → EXCLUDE (confidence: 0.92)
+2026-06-18 22:57:34,134 INFO Screening 160/241: PMID 15163089 — Adjunctive thalidomide therapy for childhood tuberculous men
+2026-06-18 22:57:36,902 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:39,593 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:42,109 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:42,111 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:57:42,111 INFO Screening 161/241: PMID 15058039 — [The effect of antiinflammatory therapy with dexamethasone a
+2026-06-18 22:57:45,478 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:48,046 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:51,221 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:51,224 INFO   → EXCLUDE (confidence: 0.92)
+2026-06-18 22:57:51,224 INFO Screening 162/241: PMID 14998499 — Steroids in adults with acute bacterial meningitis: a system
+2026-06-18 22:57:53,684 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:56,648 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:59,109 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:57:59,112 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:57:59,112 INFO Screening 163/241: PMID 14693112 — Adjunctive dexamethasone treatment in acute bacterial mening
+2026-06-18 22:58:01,520 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:03,918 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:06,478 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:06,480 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:58:06,480 INFO Screening 164/241: PMID 14670782 — The effect of HIV infection on paediatric bacterial meningit
+2026-06-18 22:58:08,796 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:11,189 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:13,646 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:13,648 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 22:58:13,648 INFO Screening 165/241: PMID 14520656 — Meningitis-associated hearing loss: protection by adjunctive
+2026-06-18 22:58:16,333 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:19,568 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:21,953 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:21,957 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:58:21,957 INFO Screening 166/241: PMID 12918010 — Corticosteroids in acute bacterial meningitis.
+2026-06-18 22:58:24,465 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:26,907 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:29,629 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:29,634 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:58:29,634 INFO Screening 167/241: PMID 12727079 — Does dexamethasone affect ceftriaxone [corrected] penetratio
+2026-06-18 22:58:32,614 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:35,134 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:37,690 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:37,693 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:58:37,693 INFO Screening 168/241: PMID 12679675 — Spinal epidermoid tumors: novel approach to aseptic meningit
+2026-06-18 22:58:39,948 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:42,580 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:45,593 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:45,597 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 22:58:45,597 INFO Screening 169/241: PMID 12645360 — [Favorable treatment with dexamethasone in adults with acute
+2026-06-18 22:58:48,461 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:51,297 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:54,196 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:58:54,199 INFO   → EXCLUDE (confidence: 0.92)
+2026-06-18 22:58:54,199 INFO Screening 170/241: PMID 12497721 — [Community-acquired bacterial infections].
+2026-06-18 22:58:57,268 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:00,134 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:03,029 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:03,033 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:59:03,033 INFO Screening 171/241: PMID 12481630 — Role of dexamethasone in acute bacterial meningitis in adult
+2026-06-18 22:59:05,916 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:08,736 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:11,400 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:11,403 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 22:59:11,403 INFO Screening 172/241: PMID 12432041 — Dexamethasone in adults with bacterial meningitis.
+2026-06-18 22:59:13,730 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:17,994 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:20,237 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:20,242 INFO   → INCLUDE (confidence: 0.98)
+2026-06-18 22:59:20,242 INFO Screening 173/241: PMID 12384358 — Emergence in Vietnam of Streptococcus pneumoniae resistant t
+2026-06-18 22:59:23,036 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:25,983 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:28,908 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:28,911 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:59:28,911 INFO Screening 174/241: PMID 12228023 — Dexamethasone treatment in childhood bacterial meningitis in
+2026-06-18 22:59:31,520 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:34,456 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:37,207 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:37,210 INFO   → INCLUDE (confidence: 0.87)
+2026-06-18 22:59:37,210 INFO Screening 175/241: PMID 20046321 — Controversies in the management of bacterial meningitis.
+2026-06-18 22:59:39,815 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:43,501 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:46,010 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:46,012 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 22:59:46,012 INFO Screening 176/241: PMID 12133656 — Dexamethasone treatment in childhood bacterial meningitis in
+2026-06-18 22:59:48,566 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:50,905 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:53,792 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:53,795 INFO   → INCLUDE (confidence: 0.95)
+2026-06-18 22:59:53,795 INFO Screening 177/241: PMID 12024069 — Resurrection of steroids for sepsis resuscitation.
+2026-06-18 22:59:56,535 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 22:59:59,385 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:02,650 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:02,655 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:00:02,656 INFO Screening 178/241: PMID 11960154 — Dexamethasone therapy for bacterial meningitis in adults: a 
+2026-06-18 23:00:05,548 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:08,026 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:10,382 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:10,386 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 23:00:10,386 INFO Screening 179/241: PMID 11791092 — Quinolone treatment for pediatric bacterial meningitis: a co
+2026-06-18 23:00:13,139 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:16,714 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:19,784 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:19,787 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:00:19,787 INFO Screening 180/241: PMID 11732147 — The effect of adjuvant steroid treatment on serial cerebrosp
+2026-06-18 23:00:23,853 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:26,621 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:29,527 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:29,529 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:00:29,529 INFO Screening 181/241: PMID 11017811 — Corticosteroid treatment of eosinophilic meningitis.
+2026-06-18 23:00:31,859 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:34,224 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:37,924 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:37,931 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:00:37,931 INFO Screening 182/241: PMID 10961786 — Adjunctive thalidomide therapy of childhood tuberculous meni
+2026-06-18 23:00:40,856 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:43,864 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:47,113 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:47,116 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:00:47,116 INFO Screening 183/241: PMID 10908535 — Steroids for treating tuberculous meningitis.
+2026-06-18 23:00:49,624 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:52,321 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:54,759 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:00:54,762 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:00:54,762 INFO Screening 184/241: PMID 10811328 — Mycophenolate mofetil versus azathioprine in patients with c
+2026-06-18 23:00:57,996 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:00,553 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:03,523 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:03,526 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:01:03,526 INFO Screening 185/241: PMID 10545589 — Dexamethasone therapy increases infection in very low birth 
+2026-06-18 23:01:06,291 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:10,480 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:13,558 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:13,560 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:01:13,560 INFO Screening 186/241: PMID 10526395 — [New developments and perspectives of intensive neurology].
+2026-06-18 23:01:16,528 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:24,621 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:27,786 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:27,789 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:01:27,789 INFO Screening 187/241: PMID 10506606 — Randomized trial of a slow-release versus a standard formula
+2026-06-18 23:01:32,562 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:35,164 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:38,340 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:38,343 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:01:38,343 INFO Screening 188/241: PMID 10436540 — Levels of serum immunoglobulin G, CSF IgG and IgG index in a
+2026-06-18 23:01:41,616 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:44,379 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:47,041 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:47,044 INFO   → EXCLUDE (confidence: 0.96)
+2026-06-18 23:01:47,044 INFO Screening 189/241: PMID 10401941 — Trial of dexamethasone treatment for severe bacterial mening
+2026-06-18 23:01:49,213 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:52,051 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:54,926 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:01:54,930 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 23:01:54,930 INFO Screening 190/241: PMID 10227804 — A multicenter, randomized, double-blind, placebo-controlled 
+2026-06-18 23:01:57,443 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:00,457 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:03,077 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:03,080 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:02:03,080 INFO Screening 191/241: PMID 10094445 — Lack of effectiveness of dexamethasone in neonatal bacterial
+2026-06-18 23:02:05,208 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:07,366 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:09,672 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:09,675 INFO   → INCLUDE (confidence: 0.95)
+2026-06-18 23:02:09,675 INFO Screening 192/241: PMID 9841852 — Prevention of hearing loss in experimental pneumococcal meni
+2026-06-18 23:02:12,032 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:14,765 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:17,678 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:17,681 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:02:17,681 INFO Screening 193/241: PMID 9707871 — Corticosteroids in tuberculous meningitis.
+2026-06-18 23:02:20,187 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:23,698 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:26,016 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:26,019 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:02:26,020 INFO Screening 194/241: PMID 29508781 — Role of dexamethasone as adjunctive therapy in acute bacteri
+2026-06-18 23:02:28,670 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:31,068 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:33,506 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:33,510 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 23:02:33,510 INFO Screening 195/241: PMID 9302246 — Dexamethasone as adjunctive therapy in bacterial meningitis.
+2026-06-18 23:02:36,423 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:38,761 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:41,604 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:41,607 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:02:41,607 INFO Screening 196/241: PMID 10771881 — Dexamethasone as an adjunctive treatment of bacterial mening
+2026-06-18 23:02:44,586 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:47,145 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:50,763 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:50,767 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 23:02:50,767 INFO Screening 197/241: PMID 9266462 — Meningitis due to viridans streptococci in adults.
+2026-06-18 23:02:53,120 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:56,298 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:59,207 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:02:59,209 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:02:59,209 INFO Screening 198/241: PMID 9250791 — Antimicrobial prophylaxis to prevent opportunistic infection
+2026-06-18 23:03:01,736 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:04,656 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:07,259 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:07,262 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:03:07,262 INFO Screening 199/241: PMID 9113042 — Dexamethasone for bacterial meningitis: we need the answer. 
+2026-06-18 23:03:11,769 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:14,702 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:18,230 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:18,238 INFO   → UNCERTAIN (confidence: 0.42)
+2026-06-18 23:03:18,238 INFO Screening 200/241: PMID 9024451 — Effect of corticosteroids on intracranial pressure, computed
+2026-06-18 23:03:21,059 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:23,723 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:31,181 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:31,185 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:03:31,185 INFO Screening 201/241: PMID 24572754 — Epidural steroid injections for the treatment of lumbosacral
+2026-06-18 23:03:33,546 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:36,248 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:39,270 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:39,274 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:03:39,274 INFO Screening 202/241: PMID 9411502 — [Nitric oxide (NO) in children with meningitis].
+2026-06-18 23:03:41,940 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:45,378 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:48,075 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:48,079 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 23:03:48,079 INFO Screening 203/241: PMID 9014599 — Dexamethasone and bacterial meningitis in Pakistan.
+2026-06-18 23:03:51,477 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:54,516 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:57,495 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:03:57,499 INFO   → INCLUDE (confidence: 0.95)
+2026-06-18 23:03:57,499 INFO Screening 204/241: PMID 8913413 — Corticosteroids in tuberculosis.
+2026-06-18 23:04:13,472 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:16,952 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:19,899 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:19,903 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:04:19,903 INFO Screening 205/241: PMID 10830026 — Dexamethasone in bacterial meningitis: to use or not to use?
+2026-06-18 23:04:23,024 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:25,765 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:28,624 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:28,626 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:04:28,626 INFO Screening 206/241: PMID 8655981 — The role of nitric oxide in bacterial meningitis in children
+2026-06-18 23:04:31,536 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:35,076 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:38,046 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:38,050 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:04:38,050 INFO Screening 207/241: PMID 8700313 — Perioperative antimicrobial prophylaxis in neurosurgery: cli
+2026-06-18 23:04:40,795 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:43,984 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:47,773 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:47,776 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:04:47,776 INFO Screening 208/241: PMID 10999057 — Dexamethasone in adults with bacterial meningitis.
+2026-06-18 23:04:50,322 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:52,749 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:55,657 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:04:55,661 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 23:04:55,661 INFO Screening 209/241: PMID 8868018 — Corticosteroid in tuberculous meningitis.
+2026-06-18 23:04:57,818 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:00,881 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:04,258 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:04,262 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:05:04,262 INFO Screening 210/241: PMID 8540704 — Bactericidal activity against cephalosporin-resistant Strept
+2026-06-18 23:05:06,794 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:09,684 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:12,350 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:12,354 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:05:12,354 INFO Screening 211/241: PMID 7608706 — Dexamethasone treatment for acute bacterial meningitis: how 
+2026-06-18 23:05:14,829 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:17,611 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:24,124 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:24,129 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:05:24,129 INFO Screening 212/241: PMID 7667053 — Beneficial effects of dexamethasone in children with pneumoc
+2026-06-18 23:05:27,196 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:37,617 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:40,970 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:40,975 INFO   → INCLUDE (confidence: 0.95)
+2026-06-18 23:05:40,975 INFO Screening 213/241: PMID 7636936 — Effectiveness of adjunctive treatment with steroids in reduc
+2026-06-18 23:05:43,073 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:45,619 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:48,392 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:48,395 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 23:05:48,395 INFO Screening 214/241: PMID 7625802 — Randomized comparison of meropenem with cefotaxime for treat
+2026-06-18 23:05:51,122 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:54,460 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:57,301 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:05:57,305 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:05:57,305 INFO Screening 215/241: PMID 7603807 — Oral glycerol and intravenous dexamethasone in preventing ne
+2026-06-18 23:06:00,679 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:04,572 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:07,949 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:07,953 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 23:06:07,953 INFO Screening 216/241: PMID 7770303 — Dexamethasone therapy for children with bacterial meningitis
+2026-06-18 23:06:11,535 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:14,651 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:16,860 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:16,864 INFO   → INCLUDE (confidence: 0.95)
+2026-06-18 23:06:16,864 INFO Screening 217/241: PMID 22346503 — Dexamethasone therapy for bacterial meningitis: Better never
+2026-06-18 23:06:20,338 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:22,836 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:25,869 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:25,872 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 23:06:25,873 INFO Screening 218/241: PMID 7991879 — Corticosteroids and tuberculosis.
+2026-06-18 23:06:29,376 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:31,951 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:34,982 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:34,986 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:06:34,986 INFO Screening 219/241: PMID 7919313 — Randomized controlled trial of dexamethasone in tuberculous 
+2026-06-18 23:06:37,524 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:40,063 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:44,404 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:44,407 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:06:44,407 INFO Screening 220/241: PMID 8133101 — Dexamethasone therapy for bacterial meningitis in children: 
+2026-06-18 23:06:51,027 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:54,352 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:57,574 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:06:57,579 INFO   → EXCLUDE (confidence: 0.96)
+2026-06-18 23:06:57,579 INFO Screening 221/241: PMID 8247918 — Prevention of auditory sequelae in pediatric bacterial menin
+2026-06-18 23:07:00,107 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:02,476 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:05,279 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:05,282 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:07:05,282 INFO Screening 222/241: PMID 8102428 — Dexamethasone therapy for bacterial meningitis in children. 
+2026-06-18 23:07:08,028 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:10,899 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:13,633 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:13,636 INFO   → INCLUDE (confidence: 0.95)
+2026-06-18 23:07:13,636 INFO Screening 223/241: PMID 1413739 — Dexamethasone and bacterial meningitis. A meta-analysis of r
+2026-06-18 23:07:16,155 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:19,524 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:22,217 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:22,220 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:07:22,221 INFO Screening 224/241: PMID 1563195 — Precise quantification of fever in childhood bacterial menin
+2026-06-18 23:07:25,389 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:28,360 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:33,685 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:33,689 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:07:33,689 INFO Screening 225/241: PMID 1738819 — [Glucocorticoids and infection].
+2026-06-18 23:07:36,860 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:40,500 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:43,106 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:43,111 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:07:43,111 INFO Screening 226/241: PMID 2027357 — The beneficial effects of early dexamethasone administration
+2026-06-18 23:07:45,534 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:47,856 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:50,157 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:50,161 INFO   → INCLUDE (confidence: 0.95)
+2026-06-18 23:07:50,161 INFO Screening 227/241: PMID 2041662 — Dexamethasone adjunctive treatment for tuberculous meningiti
+2026-06-18 23:07:52,720 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:55,414 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:58,057 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:07:58,061 INFO   → EXCLUDE (confidence: 0.99)
+2026-06-18 23:07:58,061 INFO Screening 228/241: PMID 2116086 — Cerebrospinal fluid prostaglandins, interleukin 1 beta, and 
+2026-06-18 23:08:00,752 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:03,997 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:06,966 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:06,969 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 23:08:06,969 INFO Screening 229/241: PMID 2091257 — The immunology of sepsis and meningitis--cytokine biology.
+2026-06-18 23:08:10,583 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:13,413 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:16,795 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:16,798 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:08:16,798 INFO Screening 230/241: PMID 2626301 — Role of interleukin 1-beta in meningeal inflammation.
+2026-06-18 23:08:19,715 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:22,427 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:25,192 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:25,194 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 23:08:25,194 INFO Screening 231/241: PMID 2626285 — Dexamethasone treatment for bacterial meningitis in children
+2026-06-18 23:08:27,957 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:30,991 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:35,330 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:35,334 INFO   → INCLUDE (confidence: 0.92)
+2026-06-18 23:08:35,334 INFO Screening 232/241: PMID 2644815 — Magnetic resonance imaging and dexamethasone therapy for bac
+2026-06-18 23:08:38,402 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:42,383 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:45,094 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:45,098 INFO   → EXCLUDE (confidence: 0.92)
+2026-06-18 23:08:45,098 INFO Screening 233/241: PMID 3047581 — Dexamethasone therapy for bacterial meningitis. Results of t
+2026-06-18 23:08:47,652 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:50,792 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:53,554 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:53,558 INFO   → INCLUDE (confidence: 0.98)
+2026-06-18 23:08:53,558 INFO Screening 234/241: PMID 7058057 — [Purulent meningitis in children. II. Treatment and prognosi
+2026-06-18 23:08:56,662 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:08:59,496 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:02,726 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:02,729 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:09:02,729 INFO Screening 235/241: PMID 382381 — Corticosteroids as adjunctive therapy for acute bacterial me
+2026-06-18 23:09:05,079 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:08,404 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:10,964 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:10,968 INFO   → EXCLUDE (confidence: 0.95)
+2026-06-18 23:09:10,968 INFO Screening 236/241: PMID 483371 — Prednisolone in the treatment of pneumococcal meningitis.
+2026-06-18 23:09:13,662 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:17,621 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:20,454 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:20,458 INFO   → INCLUDE (confidence: 0.85)
+2026-06-18 23:09:20,458 INFO Screening 237/241: PMID 5467641 — Evaluation of intrathecal therapy with streptomycin and hydr
+2026-06-18 23:09:23,028 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:25,574 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:28,168 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:28,172 INFO   → EXCLUDE (confidence: 0.98)
+2026-06-18 23:09:28,172 INFO Screening 238/241: PMID 5346629 — Dexamethasone in the treatment of acute bacterial meningitis
+2026-06-18 23:09:32,006 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:35,539 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:38,412 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:38,415 INFO   → UNCERTAIN (confidence: 0.45)
+2026-06-18 23:09:38,415 INFO Screening 239/241: PMID 4893958 — Corticosteroids as an adjunct to treatment in bacterial meni
+2026-06-18 23:09:41,418 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:44,858 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:47,980 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:47,986 INFO   → INCLUDE (confidence: 0.85)
+2026-06-18 23:09:47,986 INFO Screening 240/241: PMID 5406217 — Bacterial meningitis; a review of 356 cases with special ref
+2026-06-18 23:09:51,193 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:54,178 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:56,855 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:09:56,859 INFO   → UNCERTAIN (confidence: 0.45)
+2026-06-18 23:09:56,859 INFO Screening 241/241: PMID 14141054 — [CLINICAL TRIAL OF A NEW SYNTHETIC CORTICOSTEROID: BETAMETHA
+2026-06-18 23:09:59,882 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:10:02,750 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:10:05,646 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 23:10:05,649 INFO   → EXCLUDE (confidence: 0.92)
+
+============================================================
+OUT-OF-SAMPLE SCREENING (resumable) — Corticosteroids for acute bacterial meningitis: a living sys
+============================================================
+  Sensitivity 0.870 (20/23)
+  Specificity 0.945 (206/218)
+  PPV 0.625  NPV 0.986  F1 0.727  kappa 0.693
+  TP=20 FP=12 TN=206 FN=3 (n=241)
+  Search retrieval of ground truth: 23/24; missed: ['13967471']
+  Inter-rater mean kappa: 1.000
+  Cost (logged, all sessions): $1.9830 over 723 API calls
+  Billing-error records in log: 0  (must be 0)
+  Resume status: complete

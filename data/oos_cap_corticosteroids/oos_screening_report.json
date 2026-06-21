@@ -1,0 +1,123 @@
+{
+  "timestamp": "2026-05-29T08:14:10.209226+00:00",
+  "config": "configs/examples/corticosteroids_cap.yaml",
+  "reference_review": "Corticosteroids in Community-Acquired Bacterial Pneumonia: a Systematic Review, Pairwise and Dose-Response Meta-Analysis",
+  "search": {
+    "query": "(\"Adrenal Cortex Hormones\"[MeSH Terms] OR \"Glucocorticoids\"[MeSH Terms] OR corticosteroid[tiab] OR corticosteroids[tiab] OR glucocorticoid[tiab] OR glucocorticoids[tiab] OR steroid[tiab] OR steroids[tiab] OR hydrocortisone[tiab] OR dexamethasone[tiab] OR methylprednisolone[tiab] OR prednisolone[tiab] OR prednisone[tiab]) AND (\"Community-Acquired Infections\"[MeSH Terms] OR \"community-acquired pneumonia\"[tiab] OR \"community acquired pneumonia\"[tiab] OR CAP[tiab]) AND (\"randomized controlled trial\"[pt] OR \"controlled clinical trial\"[pt] OR randomized[tiab] OR randomised[tiab] OR placebo[tiab] OR \"clinical trial\"[tiab])",
+    "n_retrieved": 257,
+    "n_ground_truth_pubmed_indexed": 14,
+    "n_ground_truth_retrieved": 12,
+    "ground_truth_missed_by_search": [
+      "13304518",
+      "4404939"
+    ],
+    "ground_truth_retrieved_pmids": [
+      "15557131",
+      "17710485",
+      "20133929",
+      "21406101",
+      "21636122",
+      "25608756",
+      "25688779",
+      "31282921",
+      "33446608",
+      "35723686",
+      "36942789",
+      "8339624"
+    ]
+  },
+  "screening": {
+    "n_included_by_screener": 19,
+    "tp": 11,
+    "fp": 8,
+    "tn": 237,
+    "fn": 1,
+    "sensitivity": 0.9166666666666666,
+    "specificity": 0.9673469387755103,
+    "ppv": 0.5789473684210527,
+    "npv": 0.9957983193277311,
+    "accuracy": 0.9649805447470817,
+    "f1": 0.7096774193548387,
+    "cohens_kappa": 0.6920516575688986,
+    "n_total": 257
+  },
+  "inter_rater_agreement": {
+    "pairwise_kappas": [
+      1.0,
+      0.9724633022607951,
+      0.9724633022607951
+    ],
+    "mean_pairwise_kappa": 0.9816422015071967,
+    "min_pairwise_kappa": 0.9724633022607951,
+    "max_pairwise_kappa": 1.0
+  },
+  "errors": {
+    "false_negatives": [
+      {
+        "pmid": "17710485",
+        "decision": "EXCLUDE",
+        "confidence": 0.94,
+        "reasoning": "Majority vote: 2/3 runs \u2192 EXCLUDE (agreement: 67%). While this is a primary RCT of corticosteroids in hospitalised adults with CAP, it does not report the primary outcome of interest (all-cause mortality). The study reports only secondary outcomes: length of hospital stay, duration of IV antibiotics, and time to vital sign stabilisation. Since all-cause mortality is the specified primary outcome for this systematic review and the abstract provides no evidence that mortality was measured or reported, this study does not meet the outcomes inclusion criterion."
+      }
+    ],
+    "false_positives": [
+      {
+        "pmid": "42099880",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary RCT of adjunctive betamethasone (a systemic corticosteroid) versus standard care in hospitalised adults with M. pneumoniae CAP, which is a subtype of community-acquired pneumonia. The study reports multiple outcomes including time to resolution of hypoxaemia and adverse events. The primary concern is whether M. pneumoniae CAP qualifies as 'community-acquired bacterial pneumonia' under the protocol; however, M. pneumoniae is a recognised cause of CAP and the study explicitly defines it as such, making exclusion on pneumonia-type grounds unjustified."
+      },
+      {
+        "pmid": "42099872",
+        "decision": "UNCERTAIN",
+        "confidence": 0.45,
+        "reasoning": "Majority vote: 3/3 runs \u2192 UNCERTAIN (agreement: 100%). The title indicates this is a randomised controlled trial of corticosteroids for Mycoplasma pneumoniae CAP, which appears to meet the primary RCT and intervention criteria. However, no abstract is available, making it impossible to verify the population (hospitalised adults \u226518 years), comparator (standard care/placebo), outcome reporting, and whether this is truly a primary trial report versus a secondary analysis. The lack of extractable data from title alone creates substantial uncertainty."
+      },
+      {
+        "pmid": "41159889",
+        "decision": "INCLUDE",
+        "confidence": 0.98,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary RCT of systemic glucocorticoids as adjunctive therapy in hospitalised adults with CAP, comparing glucocorticoid plus standard care to standard care alone, with all-cause mortality at 30 days as the primary outcome. All inclusion criteria are clearly met and no exclusion criteria apply."
+      },
+      {
+        "pmid": "40538891",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary RCT protocol comparing low-dose corticosteroids plus standard care versus standard care alone in hospitalised adults with community-acquired pneumonia, with 30-day all-cause mortality as the primary outcome. All inclusion criteria are met: adult population (\u226518 years), CAP diagnosis, systemic corticosteroid intervention (low-dose oral), appropriate comparator, and mortality outcome specified. No exclusion criteria apply."
+      },
+      {
+        "pmid": "40261382",
+        "decision": "INCLUDE",
+        "confidence": 0.9499999999999998,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary RCT (REMAP-CAP corticosteroid domain) that randomised adults with severe CAP to hydrocortisone versus control, with 90-day all-cause mortality as the primary outcome. All inclusion criteria are clearly met: adult ICU patients with severe CAP, systemic corticosteroid (hydrocortisone) as the randomised intervention, control arm without corticosteroid, and mortality data reported. No exclusion criteria apply."
+      },
+      {
+        "pmid": "35081010",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary RCT of systemic corticosteroids (dexamethasone) as adjunct to standard care in hospitalised adults with community-acquired pneumonia complicated by pleural effusion. The trial reports multiple relevant outcomes including duration of hospitalisation, need for pleural drainage procedures, and adverse events. While all-cause mortality is not explicitly reported, the study meets all inclusion criteria and no exclusion criteria apply definitively."
+      },
+      {
+        "pmid": "26081385",
+        "decision": "UNCERTAIN",
+        "confidence": 0.6,
+        "reasoning": "Majority vote: 3/3 runs \u2192 UNCERTAIN (agreement: 100%). The publication types confirm this is a randomized controlled trial with multicenter design, and the title and MeSH terms indicate it evaluates prednisone (a corticosteroid) as an adjunct to antibiotics in community-acquired bacterial pneumonia in adults. However, no abstract is available, making it impossible to verify key details about population characteristics (hospitalization status, age confirmation), specific outcomes reported, or whether this is a primary trial report versus a secondary analysis. The title's phrasing ('improve outcome') is promising but does not explicitly confirm all-cause mortality or other specified outcomes are reported."
+      },
+      {
+        "pmid": "25998223",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). The publication metadata clearly identifies this as a randomised controlled trial (RCT) with a double-blind design, multicenter study involving adults hospitalised with community-acquired pneumonia, and the title explicitly states 'adjunct prednisone therapy' indicating corticosteroids are the randomised intervention. Although no abstract is available, the MeSH terms and publication type descriptors strongly support that this meets all inclusion criteria and no exclusion criteria apply."
+      }
+    ]
+  },
+  "cost": {
+    "total_api_calls": 771,
+    "total_input_tokens": 1443273,
+    "total_output_tokens": 237043,
+    "total_cost_usd": 2.1028,
+    "model": "claude-haiku-4-5-20251001",
+    "n_runs_per_article": 3,
+    "temperature": 0.3
+  }
+}

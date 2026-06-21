@@ -1,0 +1,80 @@
+{
+  "note": "Characterisation of the 8 screening 'false positives' (studies the screener INCLUDED that are not in Pitre 2023's static included set). Classification by manual review of PubMed metadata. Verdict: 4 of 8 are defensible inclusions the static 2022 reference could not contain; 4 are genuine screening errors (1 protocol + 3 commentaries).",
+  "false_positives": [
+    {
+      "pmid": "41159889",
+      "label": "Lucinde 2025 (NEJM, Kenya pragmatic)",
+      "year": 2025,
+      "decision": "INCLUDE",
+      "class": "newer_eligible_rct",
+      "rationale": "Primary RCT, n=2180, 30-day mortality; published Oct 2025, after Pitre's Sept-2022 search. Genuinely eligible."
+    },
+    {
+      "pmid": "40261382",
+      "label": "REMAP-CAP Corticosteroid Domain / Angus 2025 (Intensive Care Med)",
+      "year": 2025,
+      "decision": "INCLUDE",
+      "class": "newer_eligible_rct",
+      "rationale": "Platform RCT, severe CAP, hydrocortisone, n=658, 90-day mortality; published 2025. Genuinely eligible."
+    },
+    {
+      "pmid": "42099880",
+      "label": "Hagman 2026 (Lancet Reg Health Eur, betamethasone)",
+      "year": 2026,
+      "decision": "INCLUDE",
+      "class": "newer_eligible_rct",
+      "rationale": "Primary RCT, n=70, hospitalised CAP; published 2026. Genuinely eligible."
+    },
+    {
+      "pmid": "35081010",
+      "label": "STOPPE 2022 (AJRCCM, dexamethasone parapneumonic effusion)",
+      "year": 2022,
+      "decision": "INCLUDE",
+      "class": "borderline_eligible",
+      "rationale": "Pilot RCT of corticosteroids in pneumonia-related pleural effusion (n=80); CAP-adjacent population, not in Pitre's set. Defensible inclusion at screening."
+    },
+    {
+      "pmid": "40538891",
+      "label": "SONIA protocol 2025 (Wellcome Open Res)",
+      "year": 2025,
+      "decision": "INCLUDE",
+      "class": "true_error_protocol",
+      "rationale": "Study PROTOCOL for the Lucinde NEJM trial, not a results RCT. Should have been excluded; screener noted 'protocol' but still included."
+    },
+    {
+      "pmid": "42099872",
+      "label": "Teja 2026 (Lancet Reg Health Eur, commentary)",
+      "year": 2026,
+      "decision": "UNCERTAIN",
+      "class": "true_error_commentary",
+      "rationale": "Editorial/commentary on an RCT, not a primary trial. Screener was appropriately UNCERTAIN (conf 0.45)."
+    },
+    {
+      "pmid": "26081385",
+      "label": "Steurer 2015 (Praxis, German synopsis)",
+      "year": 2015,
+      "decision": "UNCERTAIN",
+      "class": "true_error_commentary",
+      "rationale": "German-language journal-club synopsis, not a primary trial. Screener UNCERTAIN (conf 0.60); RCT publication-type tag was misleading."
+    },
+    {
+      "pmid": "25998223",
+      "label": "Birocchi 2015 (Intern Emerg Med, commentary on STEP)",
+      "year": 2015,
+      "decision": "INCLUDE",
+      "class": "true_error_commentary",
+      "rationale": "Two-page journal-club commentary on the Blum STEP trial, carrying an RCT publication-type tag. Misclassified as a primary RCT."
+    }
+  ],
+  "summary": {
+    "newer_eligible_rct": 3,
+    "borderline_eligible": 1,
+    "true_error_protocol": 1,
+    "true_error_commentary": 3,
+    "defensible_inclusions": 4,
+    "genuine_errors": 4,
+    "raw_specificity_vs_pitre": 0.967,
+    "interpretation": "Crediting the 4 defensible inclusions (3 post-2022 eligible RCTs + 1 borderline) would give specificity 241/245=0.984. The 4 genuine errors share one failure mode: secondary literature (a protocol and commentaries) carrying RCT publication-type tags. 2 of the 4 errors were flagged UNCERTAIN rather than confidently included.",
+    "living_surveillance_finding": "Screening a 2022 reference topic surfaced 3 major NEW eligible RCTs (NEJM 2025 Kenya pragmatic; REMAP-CAP 2025; Hagman 2026) absent from the static reference \u2014 an organic, logged demonstration of living-surveillance value."
+  }
+}

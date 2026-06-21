@@ -1,0 +1,38 @@
+{
+ "n_under_determined_abstracts": 75,
+ "n_decisions": 675,
+ "overall": {
+  "k": 163,
+  "n": 675,
+  "pct": 0.2414814814814815,
+  "ci95": [
+   0.21071560494947697,
+   0.27517329755738185
+  ]
+ },
+ "by_tier": {
+  "small": [
+   28,
+   150
+  ],
+  "mid": [
+   45,
+   150
+  ],
+  "frontier": [
+   90,
+   375
+  ]
+ },
+ "domains": [
+  "cardiology",
+  "corticosteroids",
+  "infectious",
+  "nephrology",
+  "oncology",
+  "respiratory",
+  "statins",
+  "stroke_neuro",
+  "transplant_heme"
+ ]
+}

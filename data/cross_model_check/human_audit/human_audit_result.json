@@ -1,0 +1,12 @@
+{
+ "n": 30,
+ "agreement": 1.0,
+ "cohens_kappa": 1.0,
+ "confusion": {
+  "both_leak": 15,
+  "both_clean": 15,
+  "human_leak_model_clean": 0,
+  "human_clean_model_leak": 0
+ },
+ "disagreements": []
+}

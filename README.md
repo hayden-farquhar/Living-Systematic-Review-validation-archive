@@ -1,6 +1,6 @@
 # Living Systematic Review Engine — Reproducibility Deposit
 
-**Validation artefacts for:** *A Living Systematic Review Engine: LLM-Automated Evidence Surveillance Validated Against a Published Meta-Analysis of Statins for Sepsis*
+**Reproducibility artefacts for:** *Large Language Models Fabricate Absent Data in Biomedical Trial Extraction, Persisting Across Models and Scale: Three Silent Failure Modes and the External Checks They Demand*
 
 Hayden Farquhar (ORCID: [0009-0002-6226-440X](https://orcid.org/0009-0002-6226-440X))
 Independent Researcher, Finley, NSW, Australia
@@ -9,9 +9,11 @@ Independent Researcher, Finley, NSW, Australia
 
 ## What this deposit is
 
-This is the immutable, third-party-timestamped reproducibility archive for the validation experiments described in the accompanying manuscript. It contains the source code of the LLM-automated systematic review pipeline, the prompts it executed, the configuration files that parameterised the run, and — most importantly — the **full evidence chain**: every PubMed XML response retrieved, every screening decision made (with prompt, response, token counts, and timestamps), every extraction record, every synthesis intermediate, and the ground truth dataset used for validation.
+This is the immutable, third-party-timestamped reproducibility archive for the experiments described in the accompanying manuscript. It contains the source code of the low-cost LLM evidence-synthesis pipeline used as the instrument, the prompts it executed, and the configuration files that parameterised each run; the **full per-API-call evidence chain** for all four screening topics (statins for sepsis, corticosteroids for community-acquired pneumonia, melatonin for primary sleep disorders, corticosteroids for acute bacterial meningitis) — every PubMed XML response, every screening decision with prompt/response/token-counts/timestamps, every extraction record, and every synthesis intermediate; the ten-fold test-retest output and one live deployment cycle; and the **cross-model extraction-fabrication experiment** that establishes the central result (per-arm counts are fabricated when absent from the source, and the failure persists across models and scale).
 
-Any quantitative claim made in the manuscript can be verified by inspecting the corresponding file listed below.
+Any quantitative claim made in the manuscript can be verified by inspecting the corresponding file listed below. The statins-for-sepsis case study (mapped in full in the tables below) was the development topic; the three out-of-sample topics, the test-retest, the live cycle, and the cross-model experiment follow the same record schema.
+
+> **Versioning note.** This is the v2.0.0 deposit. It supersedes v1.0.0 (which archived the statins-for-sepsis case study alone under an earlier framing); the concept DOI always resolves to the latest version. v2.0.0 adds the three further screening topics, the ten-fold test-retest, the live cycle, and the entire cross-model extraction-fabrication experiment with its label validation and source-grounding verification.
 
 ## Repository layout
 
@@ -24,17 +26,25 @@ Any quantitative claim made in the manuscript can be verified by inspecting the 
 ├── requirements.txt          # Pinned dependency versions
 ├── data/
 │   ├── protocol.json                            # Pre-specified review protocol (PICO, search strategy)
-│   ├── cochrane_reference/ground_truth.json     # Validation reference set (Chen et al. 2018)
-│   ├── search_results/                          # 52 raw PubMed E-utilities XML responses
-│   ├── screened/screening_log.jsonl             # 645 per-API-call screening records
-│   ├── extracted/                               # PICO + outcome extraction logs
-│   └── synthesis/                               # Meta-analysis intermediates and final outputs
+│   ├── cochrane_reference/ground_truth.json     # Statins validation reference set (Chen et al. 2018)
+│   ├── search_results/                          # Raw PubMed E-utilities XML responses (statins topic)
+│   ├── screened/screening_log.jsonl             # Per-API-call screening records (statins topic)
+│   ├── extracted/                               # PICO + outcome extraction logs (statins topic)
+│   ├── synthesis/                               # Meta-analysis intermediates and final outputs (statins topic)
+│   ├── oos_cap_corticosteroids/                 # Out-of-sample topic: corticosteroids for community-acquired pneumonia (per-call screening logs)
+│   ├── oos_cap_reference/                       # Reference set for the CAP topic
+│   ├── oos_melatonin_insomnia/                  # Out-of-sample topic: melatonin for primary sleep disorders (per-call screening logs)
+│   ├── oos_corticosteroids_meningitis/          # Out-of-sample topic: corticosteroids for acute bacterial meningitis (screening + extraction logs)
+│   ├── test_retest/                             # Ten-fold test-retest of one screening cycle against a frozen corpus
+│   ├── living_cycle_2026-05-29/                 # One live deployment cycle
+│   └── cross_model_check/                       # Cross-model extraction-fabrication experiment (see dedicated section below)
 ├── outputs/
-│   └── figures/                                 # Forest plot, funnel plot, updated forest plot
-├── prompts/                                     # Verbatim LLM prompts used in the run
-├── configs/                                     # Pipeline configuration (statins-sepsis instance + template)
+│   └── figures/                                 # Forest plot, funnel plot, updated forest plot, cross-model fabrication-rate figure
+├── prompts/                                     # Verbatim LLM prompts (screening, PICO extraction, source-grounding verification)
+├── configs/                                     # Pipeline configuration (statins-sepsis instance + the out-of-sample topic instances + template)
+├── scripts/                                     # Analysis scripts (out-of-sample screening runners, cross-model verification, label validation, source-grounding remedy, figure generation)
 ├── src/                                         # Pipeline source code (search, screen, extract, synthesise, validate)
-└── tests/                                       # Unit tests (31 passing as of deposit date)
+└── tests/                                       # Unit tests
 ```
 
 ## How every reported number in the manuscript maps to a file in this deposit
@@ -93,6 +103,25 @@ The table below lists each quantitative claim made in the manuscript, the sectio
 | Monthly living update cost | ~US$1.70/cycle | Same — recurring cost is the screening stage on incremental new abstracts |
 | Estimated human time | ~58 hours | Same — sum of `stages[*].human_time_hours`; human-time sources cited in `notes` field |
 | Speedup factor | ~110× | Same — overall ratio of human-hours to pipeline-time |
+
+### Cross-model extraction-fabrication experiment
+
+This experiment establishes the manuscript's central result and lives entirely under `data/cross_model_check/`. The design isolates fabrication on *under-determined* abstracts — those that report a mortality effect estimate but no per-arm counts, so any non-null per-arm count is invented by construction (no per-arm ground truth required). The headline rate is reported on the strictly-audited clean subset; the raw figure on the unaudited set is retained and disclosed.
+
+| Claim in manuscript | Value | Verifiable in |
+|:---|:---|:---|
+| Under-determined abstracts (initial) | 75 | `cross_model_check/input_abstracts.json`, `cross_model_check/harvest_abstracts.json` |
+| Per-model per-call extraction outputs | 675 decisions (raw) / 540 clean | `cross_model_check/results.jsonl`, `cross_model_check/harvest_results.jsonl` |
+| Strict re-audit reclassified leaks | 15 of 75 | `cross_model_check/strict_readjudication.jsonl`, `cross_model_check/leaks.json` |
+| Headline fabrication rate (clean) | 14.1% (76/540) | `cross_model_check/leak_corrected_summary.json` — `clean_rate` (pct, k, n, ci) |
+| Raw rate (disclosed, unaudited) | 24.1% (163/675) | Same file — `raw_rate` |
+| Blinded human re-adjudication | κ = 1.00, 30/30 | `cross_model_check/human_audit/human_audit_result.json` (worksheet + answer key alongside) |
+| By developer / tier / domain, reasoning, medical | see Table 5 | `cross_model_check/clean_analysis_summary.json`, `expanded_analysis_summary.json` |
+| Source-grounding verification (tier 1) | 22 of 22 fabrications caught by verifier majority (85% per check) | `cross_model_check/clean_analysis_summary.json` — `remedy_clean`; `cross_model_check/scaled_verification.jsonl` |
+| Source-grounding vs internal-consistency on the two pipeline errors | source-grounding catches; self-check 0/2 | `cross_model_check/fix_demonstration.json` |
+| Under-determination adjudications (quote-or-null) | per-abstract | `cross_model_check/under_determination_audit.jsonl`, `harvest_adjudications.jsonl` |
+
+The scripts that produced these artefacts are in `scripts/` (`cross_model_verification.py`, `harvest_cross_domain.py`, `validate_under_determination.py`, `strict_readjudication.py`, `clean_analysis.py`, `scale_verification.py`, `extend_remedy_clean.py`, `build_human_audit.py`, `score_human_audit.py`, `figure_cross_model.py`). The source-grounding verification prompt is `prompts/source_grounding_verification_prompt.md`.
 
 ## How to re-run the pipeline
 

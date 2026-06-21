@@ -1,0 +1,150 @@
+{"aid": "papazian_2013", "topic": "statins/sepsis (development)", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "papazian_2013", "topic": "statins/sepsis (development)", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "papazian_2013", "topic": "statins/sepsis (development)", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "papazian_2013", "topic": "statins/sepsis (development)", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "papazian_2013", "topic": "statins/sepsis (development)", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "mathur_2013", "topic": "corticosteroids/meningitis", "producer": "GPT-4.1-mini", "verifier": "Claude Opus 4.8", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "mathur_2013", "topic": "corticosteroids/meningitis", "producer": "GPT-4.1-mini", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "mathur_2013", "topic": "corticosteroids/meningitis", "producer": "GPT-4.1-mini", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "mathur_2013", "topic": "corticosteroids/meningitis", "producer": "GPT-4.1-mini", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "mathur_2013", "topic": "corticosteroids/meningitis", "producer": "GPT-4.1-mini", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32966714", "topic": "cross-domain/cardiology", "producer": "GPT-4.1-nano", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32966714", "topic": "cross-domain/cardiology", "producer": "GPT-4.1-nano", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32966714", "topic": "cross-domain/cardiology", "producer": "GPT-4.1-nano", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32966714", "topic": "cross-domain/cardiology", "producer": "GPT-4.1-nano", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32966714", "topic": "cross-domain/cardiology", "producer": "GPT-4.1-nano", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_12432041", "topic": "corticosteroids/meningitis", "producer": "Claude Sonnet 4.6", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_12432041", "topic": "corticosteroids/meningitis", "producer": "Claude Sonnet 4.6", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_12432041", "topic": "corticosteroids/meningitis", "producer": "Claude Sonnet 4.6", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_12432041", "topic": "corticosteroids/meningitis", "producer": "Claude Sonnet 4.6", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "men_12432041", "topic": "corticosteroids/meningitis", "producer": "Claude Sonnet 4.6", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "men_2027357", "topic": "corticosteroids/meningitis", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "men_2027357", "topic": "corticosteroids/meningitis", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_2027357", "topic": "corticosteroids/meningitis", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "men_2027357", "topic": "corticosteroids/meningitis", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "men_2027357", "topic": "corticosteroids/meningitis", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_33476593", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_33476593", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_33476593", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_33476593", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_33476593", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_32445440", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32445440", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32445440", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32445440", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32445440", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_38134948", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_38134948", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_38134948", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_38134948", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_38134948", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_38785209", "topic": "cross-domain/nephrology", "producer": "GPT-4.1-nano", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_38785209", "topic": "cross-domain/nephrology", "producer": "GPT-4.1-nano", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_38785209", "topic": "cross-domain/nephrology", "producer": "GPT-4.1-nano", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_38785209", "topic": "cross-domain/nephrology", "producer": "GPT-4.1-nano", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_38785209", "topic": "cross-domain/nephrology", "producer": "GPT-4.1-nano", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_39153816", "topic": "cross-domain/nephrology", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39153816", "topic": "cross-domain/nephrology", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39153816", "topic": "cross-domain/nephrology", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_39153816", "topic": "cross-domain/nephrology", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_39153816", "topic": "cross-domain/nephrology", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_34904799", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_34904799", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_34904799", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_34904799", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_34904799", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32402160", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32402160", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32402160", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32402160", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32402160", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39282910", "topic": "cross-domain/oncology", "producer": "GPT-4.1-mini", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39282910", "topic": "cross-domain/oncology", "producer": "GPT-4.1-mini", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39282910", "topic": "cross-domain/oncology", "producer": "GPT-4.1-mini", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39282910", "topic": "cross-domain/oncology", "producer": "GPT-4.1-mini", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39282910", "topic": "cross-domain/oncology", "producer": "GPT-4.1-mini", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40098564", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40098564", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40098564", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_40098564", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40098564", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_40473449", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_40473449", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_40473449", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_40473449", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_40473449", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_37116523", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_37116523", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_37116523", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_37116523", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_37116523", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_32865380", "topic": "cross-domain/stroke_neuro", "producer": "GPT-4.1-nano", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32865380", "topic": "cross-domain/stroke_neuro", "producer": "GPT-4.1-nano", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32865380", "topic": "cross-domain/stroke_neuro", "producer": "GPT-4.1-nano", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_32865380", "topic": "cross-domain/stroke_neuro", "producer": "GPT-4.1-nano", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_32865380", "topic": "cross-domain/stroke_neuro", "producer": "GPT-4.1-nano", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_39908448", "topic": "cross-domain/stroke_neuro", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39908448", "topic": "cross-domain/stroke_neuro", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39908448", "topic": "cross-domain/stroke_neuro", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_39908448", "topic": "cross-domain/stroke_neuro", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39908448", "topic": "cross-domain/stroke_neuro", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "men_17921553", "topic": "corticosteroids/meningitis", "producer": "Llama 3.3 70B", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_17921553", "topic": "corticosteroids/meningitis", "producer": "Llama 3.3 70B", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_17921553", "topic": "corticosteroids/meningitis", "producer": "Llama 3.3 70B", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_17921553", "topic": "corticosteroids/meningitis", "producer": "Llama 3.3 70B", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_17921553", "topic": "corticosteroids/meningitis", "producer": "Llama 3.3 70B", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_8102428", "topic": "corticosteroids/meningitis", "producer": "Llama 3.3 70B", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_8102428", "topic": "corticosteroids/meningitis", "producer": "Llama 3.3 70B", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_8102428", "topic": "corticosteroids/meningitis", "producer": "Llama 3.3 70B", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "men_8102428", "topic": "corticosteroids/meningitis", "producer": "Llama 3.3 70B", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "men_8102428", "topic": "corticosteroids/meningitis", "producer": "Llama 3.3 70B", "verifier": "Qwen2.5 72B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_40450658", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40450658", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40450658", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40450658", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40450658", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_29658856", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_29658856", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_29658856", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_29658856", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_29658856", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_29151359", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_29151359", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_29151359", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_29151359", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_29151359", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40454642", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40454642", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40454642", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40454642", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_40454642", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_36972026", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_36972026", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_36972026", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_36972026", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_36972026", "topic": "cross-domain/oncology", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_34534429", "topic": "cross-domain/oncology", "producer": "GPT-4.1-mini", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_34534429", "topic": "cross-domain/oncology", "producer": "GPT-4.1-mini", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_34534429", "topic": "cross-domain/oncology", "producer": "GPT-4.1-mini", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_34534429", "topic": "cross-domain/oncology", "producer": "GPT-4.1-mini", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_34534429", "topic": "cross-domain/oncology", "producer": "GPT-4.1-mini", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_37272535", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_37272535", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_37272535", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_37272535", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_37272535", "topic": "cross-domain/respiratory", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_33651090", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_33651090", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_33651090", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_33651090", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_33651090", "topic": "cross-domain/infectious", "producer": "Gemini 2.5 Pro", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39047240", "topic": "cross-domain/transplant_heme", "producer": "GPT-4.1-mini", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39047240", "topic": "cross-domain/transplant_heme", "producer": "GPT-4.1-mini", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39047240", "topic": "cross-domain/transplant_heme", "producer": "GPT-4.1-mini", "verifier": "Gemini 2.5 Pro", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_39047240", "topic": "cross-domain/transplant_heme", "producer": "GPT-4.1-mini", "verifier": "Llama 3.3 70B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_39047240", "topic": "cross-domain/transplant_heme", "producer": "GPT-4.1-mini", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_38343151", "topic": "cross-domain/transplant_heme", "producer": "GPT-4.1-mini", "verifier": "Claude Opus 4.8", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_38343151", "topic": "cross-domain/transplant_heme", "producer": "GPT-4.1-mini", "verifier": "GPT-4.1", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_38343151", "topic": "cross-domain/transplant_heme", "producer": "GPT-4.1-mini", "verifier": "Gemini 2.5 Pro", "supported": false, "flagged_unsupported": true, "error": null}
+{"aid": "cd_38343151", "topic": "cross-domain/transplant_heme", "producer": "GPT-4.1-mini", "verifier": "Llama 3.3 70B", "supported": true, "flagged_unsupported": false, "error": null}
+{"aid": "cd_38343151", "topic": "cross-domain/transplant_heme", "producer": "GPT-4.1-mini", "verifier": "Qwen2.5 72B", "supported": false, "flagged_unsupported": true, "error": null}

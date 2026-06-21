@@ -1,0 +1,162 @@
+# Living Systematic Review Configuration
+# Topic: Corticosteroids for Community-Acquired Pneumonia (CAP)
+# Reference: Pitre et al. 2023 (PMID: 37076606; J Gen Intern Med)
+#
+# OUT-OF-SAMPLE VALIDATION CONFIG.
+# This config was authored ONCE from the eligibility criteria stated in the
+# reference review's Methods section. The reference review's included-study
+# PMID list (data/oos_cap_reference/ground_truth.json) was NOT consulted while
+# writing the search terms or screening criteria below. The screening prompt
+# methodology (triple-run, temperature 0.3, "when in doubt include", confidence
+# >0.95-to-exclude, criterion-level structured JSON) is locked and identical to
+# the development topic (statins for sepsis). The only thing that changed is
+# this YAML. This is the discipline that makes it a genuine out-of-sample test.
+
+review:
+  title: "Corticosteroids for community-acquired pneumonia: a living systematic review"
+  authors:
+    - "Hayden Farquhar"
+  affiliation: "Independent Researcher, Finley, NSW, Australia"
+
+# PICO framework — transcribed from Pitre et al. 2023 eligibility criteria
+pico:
+  population: "Adults (≥18 years) hospitalised with probable or suspected community-acquired pneumonia (CAP), of any severity"
+  intervention: "Systemic corticosteroid therapy (any type, dose, or duration) as an adjunct to standard care"
+  comparator: "Standard care or placebo (no corticosteroid)"
+  outcomes:
+    primary:
+      - "All-cause mortality"
+    secondary:
+      - "Need for invasive mechanical ventilation"
+      - "ICU admission"
+      - "Duration of hospitalisation"
+      - "Adverse events (hyperglycaemia, secondary infection, gastrointestinal bleeding)"
+
+# PubMed search strategy — corticosteroids AND CAP AND RCT filter
+search:
+  database: "pubmed"
+  intervention_terms:
+    mesh:
+      - '"Adrenal Cortex Hormones"[MeSH Terms]'
+      - '"Glucocorticoids"[MeSH Terms]'
+    free_text:
+      - "corticosteroid[tiab]"
+      - "corticosteroids[tiab]"
+      - "glucocorticoid[tiab]"
+      - "glucocorticoids[tiab]"
+      - "steroid[tiab]"
+      - "steroids[tiab]"
+      - "hydrocortisone[tiab]"
+      - "dexamethasone[tiab]"
+      - "methylprednisolone[tiab]"
+      - "prednisolone[tiab]"
+      - "prednisone[tiab]"
+
+  # Population scoped to community-acquired pneumonia specifically. Bare
+  # "pneumonia"[MeSH]/"pneumonia"[tiab] were deliberately NOT used because the
+  # reference protocol's population is *community-acquired* pneumonia, not all
+  # pneumonia; an all-pneumonia search would be over-broad relative to the
+  # protocol (it returned 1,621 records vs 245 for this CAP-scoped query). This
+  # scoping decision was made on search SIZE/scope alone — the included-PMID
+  # list was not consulted. A known, honestly-reported consequence is that
+  # trials indexed only under generic "pneumonia" (e.g. some pre-1995 trials)
+  # may not be retrieved; that is a search-coverage limitation, reported
+  # separately from screening performance.
+  population_terms:
+    mesh:
+      - '"Community-Acquired Infections"[MeSH Terms]'
+    free_text:
+      - '"community-acquired pneumonia"[tiab]'
+      - '"community acquired pneumonia"[tiab]'
+      - "CAP[tiab]"
+
+  study_type_filter:
+    - '"randomized controlled trial"[pt]'
+    - '"controlled clinical trial"[pt]'
+    - "randomized[tiab]"
+    - "randomised[tiab]"
+    - "placebo[tiab]"
+    - '"clinical trial"[tiab]'
+
+# Screening criteria — transcribed from Pitre et al. 2023 eligibility criteria
+screening:
+  inclusion_criteria:
+    - criterion: "primary_rct"
+      description: "Primary randomised controlled trial. Must be a PRIMARY trial report — not a secondary analysis, post-hoc analysis, subgroup re-analysis, pooled/individual-patient meta-analysis, or ancillary study of a previously published trial."
+    - criterion: "population"
+      description: "Adults (≥18 years) hospitalised with probable or suspected community-acquired pneumonia (CAP), defined by clinical, microbiological, and/or radiographic evidence. All severities are eligible (non-severe through severe/ICU)."
+    - criterion: "intervention"
+      description: "Systemic corticosteroid therapy of any type (hydrocortisone, prednisone, prednisolone, methylprednisolone, dexamethasone), any dose, any route, any duration, given as an adjunct to standard antibiotic care."
+    - criterion: "comparator"
+      description: "Standard care or placebo without adjunctive corticosteroid."
+    - criterion: "outcomes"
+      description: "Reports at least one of: all-cause mortality, need for invasive mechanical ventilation, ICU admission, duration of hospitalisation or ICU stay, or corticosteroid-related adverse events."
+
+  exclusion_criteria:
+    - criterion: "not_primary_rct"
+      description: "Observational studies, case reports, case series, systematic reviews, meta-analyses, editorials, letters, guidelines, narrative reviews, AND secondary/post-hoc analyses of previously published trials."
+    - criterion: "paediatric"
+      description: "Population is predominantly <18 years."
+    - criterion: "wrong_pneumonia_type"
+      description: "Trial enrolled predominantly (≥80%) patients with a pneumonia type that is NOT community-acquired bacterial pneumonia: COVID-19 pneumonia, other viral pneumonia, Pneumocystis pneumonia, COPD exacerbation, organising/inflammatory pneumonia, empyema, post-obstructive pneumonia, hospital-acquired pneumonia, or ventilator-associated pneumonia (VAP)."
+    - criterion: "wrong_intervention_focus"
+      description: "Corticosteroids are not the randomised intervention (e.g., the trial randomises antibiotics, vaccines, or another agent and corticosteroids are only incidental/background therapy)."
+    - criterion: "animal_study"
+      description: "Animal or in-vitro studies."
+    - criterion: "insufficient_data"
+      description: "Conference abstracts or records with no extractable outcome data."
+
+# Extraction configuration (not exercised in the out-of-sample SCREENING test;
+# the released extraction prompt is currently statin-specific)
+extraction:
+  mortality_timepoint_hierarchy:
+    - "30-day"
+    - "hospital"
+    - "in-hospital"
+    - "28-day"
+    - "ICU"
+    - "60-day"
+    - "90-day"
+  effect_measure: "RR"
+
+# Model configuration — IDENTICAL to the development topic (locked methodology)
+models:
+  screening:
+    provider: "anthropic"
+    model: "claude-haiku-4-5-20251001"
+    temperature: 0.3
+    n_runs: 3
+  extraction:
+    provider: "anthropic"
+    model: "claude-sonnet-4-20250514"
+    temperature: 0.0
+
+# Schedule
+schedule:
+  frequency: "monthly"
+  cron: "0 6 1 * *"
+
+# Ground truth for OUT-OF-SAMPLE validation
+validation:
+  reference_review:
+    title: "Corticosteroids in Community-Acquired Bacterial Pneumonia: a Systematic Review, Pairwise and Dose-Response Meta-Analysis"
+    authors: ["Pitre T", "et al"]
+    pmid: "37076606"
+    year: 2023
+  # PubMed-indexed included trials only (14 of 18; the other 4 are not indexed
+  # in PubMed and therefore not retrievable — see ground_truth.json).
+  included_pmids:
+    - "13304518"   # Wagner 1956
+    - "4404939"    # McHardy 1972
+    - "8339624"    # Marik 1993
+    - "15557131"   # Confalonieri 2005
+    - "17710485"   # Mikami 2007
+    - "20133929"   # Snijders 2010
+    - "21406101"   # Fernández-Serrano 2011
+    - "21636122"   # Meijvis 2011 (Ovidius)
+    - "25688779"   # Torres 2015
+    - "25608756"   # Blum 2015 (STEP)
+    - "31282921"   # Lloyd 2019 (IMPROVe-GAP)
+    - "33446608"   # Wittermans 2021
+    - "35723686"   # Meduri 2022 (ESCAPe)
+    - "36942789"   # Dequin 2023 (CAPE COD)

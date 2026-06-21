@@ -1,0 +1,45 @@
+{
+ "headline": "Silent per-arm-count fabrication on under-determined RCT abstracts",
+ "n_under_determined_abstracts": 75,
+ "n_standard_decisions": 675,
+ "topics_and_domains": [
+  "cardiology",
+  "corticosteroids",
+  "infectious",
+  "nephrology",
+  "oncology",
+  "respiratory",
+  "statins",
+  "stroke_neuro",
+  "transplant_heme"
+ ],
+ "standard_models": {
+  "rate": "24.1%",
+  "ci": "21.1-27.5%",
+  "n": "163/675"
+ },
+ "by_tier": {
+  "small": "18.7%",
+  "mid": "30.0%",
+  "frontier": "24.0%",
+  "claim": "not reduced by scale"
+ },
+ "by_vendor": "17.8-34.7%, all non-zero (every vendor)",
+ "by_domain": "2% (cardiology) to 89% (statins/Papazian), tracking reporting style",
+ "reasoning_models": {
+  "pooled": "14.8%",
+  "ci": "10.0-21.3%",
+  "claim": "lowers but does not eliminate"
+ },
+ "medical_models": {
+  "MedGemma-4B": "96.0% (72/75), abstained 3/75",
+  "MedLlama2-7B": "100% (40/40 parseable; 35/75 noparse), abstained 0",
+  "caveat": "small 4-7B models, weak on positive controls (2/7, 2/4); conflates specialization with limited capability; larger medical models (Med-PaLM2, Palmyra-Med-70B) not accessible"
+ },
+ "abstention_is_the_safeguard": "medical models almost never abstained (0-4%) vs standard ~76% vs reasoning ~85%",
+ "process_fix": {
+  "source_grounding_verification": "flagged Claude's fabrication in 15/16 independent verifier-calls (Papazian 7/8, Mathur 8/8); internal-consistency self-check caught 0/2",
+  "two_tier": "Tier1 source-grounding flags; Tier2 cross-source supplies correction (Papazian) or abstains (Mathur)"
+ },
+ "bottom_line": "No model intervention (vendor, scale, reasoning, specialization) eliminates the failure; one process step (source-grounding verification) catches it."
+}

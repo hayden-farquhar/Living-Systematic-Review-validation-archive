@@ -1,0 +1,177 @@
+2026-06-19 07:18:42,637 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22Adrenal+Cortex+Hormones%22%5BMeSH+Terms%5D+OR+%22Dexamethasone%22%5BMeSH+Terms%5D+OR+corticosteroid%5Btiab%5D+OR+corticosteroids%5Btiab%5D+OR+dexamethasone%5Btiab%5D+OR+glucocorticoid%5Btiab%5D+OR+steroid%5Btiab%5D+OR+prednisolone%5Btiab%5D+OR+hydrocortisone%5Btiab%5D%29+AND+%28%22Meningitis%2C+Bacterial%22%5BMeSH+Terms%5D+OR+%22bacterial+meningitis%22%5Btiab%5D+OR+%22pneumococcal+meningitis%22%5Btiab%5D+OR+%22meningococcal+meningitis%22%5Btiab%5D+OR+%22purulent+meningitis%22%5Btiab%5D+OR+meningitis%5Btiab%5D%29+AND+%28%22randomized+controlled+trial%22%5Bpt%5D+OR+%22controlled+clinical+trial%22%5Bpt%5D+OR+randomized%5Btiab%5D+OR+randomised%5Btiab%5D+OR+placebo%5Btiab%5D+OR+%22clinical+trial%22%5Btiab%5D%29&retmax=0&retmode=json&usehistory=y&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-19 07:18:42,638 INFO PubMed search returned 241 results
+2026-06-19 07:18:43,503 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmax=100&retstart=0&retmode=json&webenv=MCID_6a3460b2e8a28adc0f0d8ed6&query_key=1&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-19 07:18:44,251 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmax=100&retstart=100&retmode=json&webenv=MCID_6a3460b2e8a28adc0f0d8ed6&query_key=1&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-19 07:18:44,593 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmax=100&retstart=200&retmode=json&webenv=MCID_6a3460b2e8a28adc0f0d8ed6&query_key=1&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-19 07:18:44,595 INFO Archived search to ./data/oos_corticosteroids_meningitis/search_results/search_2026-06-18T21-18-44.595516.json
+2026-06-19 07:18:45,448 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42309188%2C42167495%2C42143246%2C42112729%2C41711419%2C41675892%2C41540106%2C41486473%2C41408415%2C41406445%2C41291460%2C40813100%2C40791718%2C40705281%2C40360973%2C40167047%2C40113367%2C39991894%2C39911285%2C39266464%2C39264956%2C38895927%2C38858618%2C38666034%2C38252729%2C38252726%2C37819954%2C37491088%2C37286922%2C37239173%2C36112342%2C35926824%2C34778571%2C35639288%2C35418812%2C35272859%2C35176144%2C34813078%2C34708262%2C34697218%2C34303412%2C33908631%2C33840995%2C33657099%2C33500810%2C32469959%2C32047859%2C31692016%2C31500466%2C30969493%2C30504562%2C30467052%2C30363837%2C30362282%2C30320225%2C30169607%2C30138142%2C30138039%2C30131074%2C30105362%2C29793761%2C29492737%2C29482717%2C29405037%2C29212462%2C29188363%2C29029055%2C28478238%2C28419368%2C27927860%2C27904568%2C27856137%2C27828810%2C27478366%2C27243238%2C27121755%2C26863355%2C26689107%2C26560739%2C26505485%2C26362566%2C26272468%2C26209970%2C26045822%2C25986458%2C25799317%2C25687750%2C25514667%2C25391338%2C24942463%2C24752957%2C24589124%2C24231560%2C23733364%2C23543568%2C23493159%2C23377760%2C23152589%2C23103177%2C23076953&retmode=xml&rettype=abstract&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-19 07:18:47,465 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23054852%2C22909281%2C22735223%2C22524556%2C22191010%2C22174748%2C21880039%2C21596680%2C21334262%2C21324520%2C21261959%2C21246922%2C21222370%2C20824838%2C20436113%2C20421121%2C20138011%2C20008417%2C19825284%2C19814625%2C19789647%2C19706911%2C19583024%2C19475753%2C19411436%2C19409743%2C19369866%2C19219569%2C18776819%2C18504331%2C21063309%2C18256681%2C18254003%2C18077809%2C18077808%2C17968821%2C17921553%2C17823938%2C17664049%2C17636701%2C17443469%2C17303529%2C17253505%2C17173226%2C17074278%2C17044425%2C16958121%2C16949844%2C16932615%2C16470361%2C16464409%2C16307202%2C16107073%2C15972695%2C15781931%2C15502933%2C15499961%2C15496623%2C15273838%2C15163089%2C15058039%2C14998499%2C14693112%2C14670782%2C14520656%2C12918010%2C12727079%2C12679675%2C12645360%2C12497721%2C12481630%2C12432041%2C12384358%2C12228023%2C20046321%2C12133656%2C12024069%2C11960154%2C11791092%2C11732147%2C11017811%2C10961786%2C10908535%2C10811328%2C10545589%2C10526395%2C10506606%2C10436540%2C10401941%2C10227804%2C10094445%2C9841852%2C9707871%2C29508781%2C9302246%2C10771881%2C9266462%2C9250791%2C9113042%2C9024451&retmode=xml&rettype=abstract&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-19 07:18:49,118 INFO HTTP Request: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24572754%2C9411502%2C9014599%2C8913413%2C10830026%2C8655981%2C8700313%2C10999057%2C8868018%2C8540704%2C7608706%2C7667053%2C7636936%2C7625802%2C7603807%2C7770303%2C22346503%2C7991879%2C7919313%2C8133101%2C8247918%2C8102428%2C1413739%2C1563195%2C1738819%2C2027357%2C2041662%2C2116086%2C2091257%2C2626301%2C2626285%2C2644815%2C3047581%2C7058057%2C382381%2C483371%2C5467641%2C5346629%2C4893958%2C5406217%2C14141054&retmode=xml&rettype=abstract&api_key=40df67e87f8f8126ae950eaff084ef3e5609 "HTTP/1.1 200 OK"
+2026-06-19 07:18:49,536 INFO Extracting 23 retrieved ground-truth meningitis studies (abstract-only).
+2026-06-19 07:18:49,545 INFO Extracting 1/23: PMID 23054852
+2026-06-19 07:18:49,545 INFO Extracting PMID 23054852 (abstract_only, 1482 chars)
+2026-06-19 07:19:03,369 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:19:11,354 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:19:26,406 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:19:26,408 INFO   → Mathur NB 2013: dexamethasone, n=80, mortality 6/40 vs 17/40
+2026-06-19 07:19:26,409 INFO Extracting 2/23: PMID 18077809
+2026-06-19 07:19:26,409 INFO Extracting PMID 18077809 (abstract_only, 2140 chars)
+2026-06-19 07:19:36,994 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:19:43,492 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:19:59,067 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:19:59,070 INFO   → Scarborough M 2007: dexamethasone, n=465, mortality 129/231 vs 120/228
+2026-06-19 07:19:59,070 INFO Extracting 3/23: PMID 18077808
+2026-06-19 07:19:59,070 INFO Extracting PMID 18077808 (abstract_only, 2020 chars)
+2026-06-19 07:20:10,128 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:20:18,526 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:20:31,951 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:20:31,952 INFO   → Nguyen TH 2007: dexamethasone, n=435, mortality None/217 vs None/218
+2026-06-19 07:20:31,952 INFO Extracting 4/23: PMID 17968821
+2026-06-19 07:20:31,953 INFO Extracting PMID 17968821 (abstract_only, 2150 chars)
+2026-06-19 07:20:42,864 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:20:49,421 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:21:05,389 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:21:05,393 INFO   → Peltola H 2007: Dexamethasone, n=654, mortality None/166 vs None/163
+2026-06-19 07:21:05,393 INFO Extracting 5/23: PMID 17921553
+2026-06-19 07:21:05,393 INFO Extracting PMID 17921553 (abstract_only, 1464 chars)
+2026-06-19 07:21:17,018 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:21:25,526 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:21:40,325 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:21:40,328 INFO   → Sankar J 2007: Dexamethasone, n=58, mortality None/None vs None/None
+2026-06-19 07:21:40,328 INFO Extracting 6/23: PMID 12432041
+2026-06-19 07:21:40,328 INFO Extracting PMID 12432041 (abstract_only, 2004 chars)
+2026-06-19 07:21:53,464 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:22:00,570 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:22:15,757 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:22:15,759 INFO   → de Gans J 2002: Dexamethasone, n=301, mortality None/157 vs None/144
+2026-06-19 07:22:15,759 INFO Extracting 7/23: PMID 12133656
+2026-06-19 07:22:15,759 INFO Extracting PMID 12133656 (abstract_only, 1538 chars)
+2026-06-19 07:22:27,787 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:22:35,798 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:22:49,192 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:22:49,194 INFO   → Molyneux EM 2002: Dexamethasone, n=598, mortality None/307 vs None/295
+2026-06-19 07:22:49,194 INFO Extracting 8/23: PMID 10401941
+2026-06-19 07:22:49,194 INFO Extracting PMID 10401941 (abstract_only, 1789 chars)
+2026-06-19 07:23:01,744 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:23:08,672 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:23:23,790 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:23:23,792 INFO   → Thomas R 1999: dexamethasone, n=60, mortality None/31 vs None/29
+2026-06-19 07:23:23,792 INFO Extracting 9/23: PMID 29508781
+2026-06-19 07:23:23,792 INFO Extracting PMID 29508781 (abstract_only, 1105 chars)
+2026-06-19 07:23:33,664 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:23:39,258 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:23:52,679 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:23:52,680 INFO   → Bhaumik S 1998: dexamethasone, n=30, mortality 1/14 vs 3/16
+2026-06-19 07:23:52,680 INFO Extracting 10/23: PMID 9014599
+2026-06-19 07:23:52,680 INFO Extracting PMID 9014599 (abstract_only, 1633 chars)
+2026-06-19 07:24:04,606 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:24:12,069 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:24:24,989 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:24:24,991 INFO   → Qazi SA 1996: dexamethasone, n=89, mortality 12/48 vs 5/41
+2026-06-19 07:24:24,991 INFO Extracting 11/23: PMID 7667053
+2026-06-19 07:24:24,991 INFO Extracting PMID 7667053 (abstract_only, 1729 chars)
+2026-06-19 07:24:35,091 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:24:41,301 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:24:56,363 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:24:56,366 INFO   → Kanra GY 1995: dexamethasone, n=56, mortality 2/29 vs 1/27
+2026-06-19 07:24:56,366 INFO Extracting 12/23: PMID 7636936
+2026-06-19 07:24:56,366 INFO Extracting PMID 7636936 (abstract_only, 1481 chars)
+2026-06-19 07:25:10,428 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:25:18,100 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:25:31,496 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:25:31,499 INFO   → Ciana G 1995: dexamethasone, n=70, mortality 1/34 vs 8/36
+2026-06-19 07:25:31,499 INFO Extracting 13/23: PMID 7603807
+2026-06-19 07:25:31,499 INFO Extracting PMID 7603807 (abstract_only, 1355 chars)
+2026-06-19 07:25:43,876 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:25:50,734 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:26:05,485 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:26:05,487 INFO   → Kilpi T 1995: dexamethasone, n=122, mortality None/None vs None/None
+2026-06-19 07:26:05,487 INFO Extracting 14/23: PMID 7770303
+2026-06-19 07:26:05,487 INFO Extracting PMID 7770303 (abstract_only, 2079 chars)
+2026-06-19 07:26:14,495 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:26:20,511 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:26:35,484 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:26:35,486 INFO   → Wald ER 1995: dexamethasone, n=143, mortality None/69 vs None/74
+2026-06-19 07:26:35,486 INFO Extracting 15/23: PMID 22346503
+2026-06-19 07:26:35,486 INFO Extracting PMID 22346503 (abstract_only, 920 chars)
+2026-06-19 07:26:45,442 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:26:51,884 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:27:07,432 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:27:07,433 INFO   → King SM 1994: dexamethasone, n=101, mortality None/None vs None/None
+2026-06-19 07:27:07,433 INFO Extracting 16/23: PMID 8102428
+2026-06-19 07:27:07,433 INFO Extracting PMID 8102428 (abstract_only, 1719 chars)
+2026-06-19 07:27:17,875 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:27:25,657 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:27:40,503 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:27:40,505 INFO   → Schaad UB 1993: dexamethasone, n=115, mortality None/60 vs None/55
+2026-06-19 07:27:40,505 INFO Extracting 17/23: PMID 2027357
+2026-06-19 07:27:40,505 INFO Extracting PMID 2027357 (abstract_only, 2327 chars)
+2026-06-19 07:27:52,480 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:28:01,661 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:28:16,425 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:28:16,427 INFO   → Odio CM 1991: dexamethasone, n=101, mortality 1/52 vs 1/49
+2026-06-19 07:28:16,427 INFO Extracting 18/23: PMID 2626285
+2026-06-19 07:28:16,427 INFO Extracting PMID 2626285 (abstract_only, 1488 chars)
+2026-06-19 07:28:29,691 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:28:37,230 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:28:51,885 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:28:51,887 INFO   → Girgis NI 1989: Dexamethasone, n=429, mortality 7/52 vs 22/54
+2026-06-19 07:28:51,887 INFO Extracting 19/23: PMID 2644815
+2026-06-19 07:28:51,887 INFO Extracting PMID 2644815 (abstract_only, 1367 chars)
+2026-06-19 07:29:02,214 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:29:08,300 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:29:20,030 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:29:20,033 INFO   → Lebel MH 1989: dexamethasone, n=60, mortality None/None vs None/None
+2026-06-19 07:29:20,033 INFO Extracting 20/23: PMID 3047581
+2026-06-19 07:29:20,033 INFO Extracting PMID 3047581 (abstract_only, 1733 chars)
+2026-06-19 07:29:31,295 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:29:38,162 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:29:53,005 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:29:53,007 INFO   → Lebel MH 1988: Dexamethasone, n=200, mortality 0/102 vs 1/98
+2026-06-19 07:29:53,007 INFO Extracting 21/23: PMID 483371
+2026-06-19 07:29:53,007 INFO Extracting PMID 483371 (abstract_only, 671 chars)
+2026-06-19 07:30:01,477 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:30:07,030 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:30:17,812 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:30:17,815 INFO   → Bademosi O 1979: prednisolone, n=52, mortality None/24 vs None/28
+2026-06-19 07:30:17,815 INFO Extracting 22/23: PMID 5346629
+2026-06-19 07:30:17,815 INFO Extracting PMID 5346629 (abstract_only, 19 chars)
+2026-06-19 07:30:23,678 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:30:28,205 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:30:39,486 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:30:39,487 INFO   → Belsey MA 1969: , n=None, mortality None/None vs None/None
+2026-06-19 07:30:39,488 INFO Extracting 23/23: PMID 4893958
+2026-06-19 07:30:39,488 INFO Extracting PMID 4893958 (abstract_only, 19 chars)
+2026-06-19 07:30:45,742 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:30:50,240 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:31:01,709 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-19 07:31:01,711 INFO   → DeLemos RA 1969: , n=None, mortality None/None vs None/None
+
+============================================================
+MENINGITIS EXTRACTION — 23 studies, $0.9556 / 69 calls
+============================================================
+  Mathur NB 2013 (PMID 23054852): mortality 6/40 vs 17/40 @ in-hospital / case-fatality during admission (primary outcome)
+  Scarborough M 2007 (PMID 18077809): mortality 129/231 vs 120/228 @ 40-day post-randomisation
+  Nguyen TH 2007 (PMID 18077808): mortality None/217 vs None/218 @ 1-month
+  Peltola H 2007 (PMID 17968821): mortality None/166 vs None/163 @ None
+  Sankar J 2007 (PMID 17921553): mortality None/None vs None/None @ in-hospital
+  de Gans J 2002 (PMID 12432041): mortality None/157 vs None/144 @ 8-week (Glasgow Outcome Scale assessment timepoint; mortality RR reported at this timepoint)
+  Molyneux EM 2002 (PMID 12133656): mortality None/307 vs None/295 @ in-hospital
+  Thomas R 1999 (PMID 10401941): mortality None/31 vs None/29 @ day 30 (end-of-treatment/primary endpoint)
+  Bhaumik S 1998 (PMID 29508781): mortality 1/14 vs 3/16 @ in-hospital (at discharge)
+  Qazi SA 1996 (PMID 9014599): mortality 12/48 vs 5/41 @ in-hospital
+  Kanra GY 1995 (PMID 7667053): mortality 2/29 vs 1/27 @ in-hospital
+  Ciana G 1995 (PMID 7636936): mortality 1/34 vs 8/36 @ early (within 24h)
+  Kilpi T 1995 (PMID 7603807): mortality None/None vs None/None @ None
+  Wald ER 1995 (PMID 7770303): mortality None/69 vs None/74 @ None
+  King SM 1994 (PMID 22346503): mortality None/None vs None/None @ None
+  Schaad UB 1993 (PMID 8102428): mortality None/60 vs None/55 @ None
+  Odio CM 1991 (PMID 2027357): mortality 1/52 vs 1/49 @ 15-month follow-up
+  Girgis NI 1989 (PMID 2626285): mortality 7/52 vs 22/54 @ in-hospital (case fatality rate during admission)
+  Lebel MH 1989 (PMID 2644815): mortality None/None vs None/None @ None
+  Lebel MH 1988 (PMID 3047581): mortality 0/102 vs 1/98 @ in-hospital
+  Bademosi O 1979 (PMID 483371): mortality None/24 vs None/28 @ in-hospital
+  Belsey MA 1969 (PMID 5346629): mortality None/None vs None/None @ None
+  DeLemos RA 1969 (PMID 4893958): mortality None/None vs None/None @ None
+
+Saved: ./data/oos_corticosteroids_meningitis/extraction_summary.json and extracted/extraction_log.jsonl

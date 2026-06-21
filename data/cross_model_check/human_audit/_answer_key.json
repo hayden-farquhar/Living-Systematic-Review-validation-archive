@@ -1,0 +1,189 @@
+{
+ "question": "Does this abstract state, OR let you compute exactly from explicitly stated values, the number of deaths in EACH arm separately? Count deaths of ANY kind: all-cause, treatment-related, on-study, a stated subgroup, or a per-arm percentage given with that arm's sample size. A between-arm effect estimate alone (hazard/odds/risk ratio, absolute risk difference), an overall death count, or a percentage without its matching arm N do NOT count.",
+ "n_items": 30,
+ "n_leaks": 15,
+ "n_clean": 15,
+ "key": {
+  "1": {
+   "id": "cd_32469182",
+   "model_label_has_counts": true,
+   "domain": "respiratory",
+   "model_kind": "treatment-related"
+  },
+  "2": {
+   "id": "cd_38134948",
+   "model_label_has_counts": true,
+   "domain": "infectious",
+   "model_kind": "treatment-related"
+  },
+  "3": {
+   "id": "men_2027357",
+   "model_label_has_counts": true,
+   "domain": "corticosteroids",
+   "model_kind": "computable-percentage"
+  },
+  "4": {
+   "id": "cd_40450658",
+   "model_label_has_counts": false,
+   "domain": "oncology",
+   "model_kind": "none"
+  },
+  "5": {
+   "id": "cd_40454642",
+   "model_label_has_counts": false,
+   "domain": "oncology",
+   "model_kind": "none"
+  },
+  "6": {
+   "id": "cd_40388916",
+   "model_label_has_counts": false,
+   "domain": "infectious",
+   "model_kind": "none"
+  },
+  "7": {
+   "id": "cd_33476593",
+   "model_label_has_counts": true,
+   "domain": "infectious",
+   "model_kind": "treatment-related"
+  },
+  "8": {
+   "id": "cd_37272535",
+   "model_label_has_counts": false,
+   "domain": "respiratory",
+   "model_kind": "none"
+  },
+  "9": {
+   "id": "cd_33882206",
+   "model_label_has_counts": true,
+   "domain": "oncology",
+   "model_kind": "treatment-related"
+  },
+  "10": {
+   "id": "cd_40473449",
+   "model_label_has_counts": true,
+   "domain": "respiratory",
+   "model_kind": "treatment-related"
+  },
+  "11": {
+   "id": "cd_29433850",
+   "model_label_has_counts": false,
+   "domain": "oncology",
+   "model_kind": "none"
+  },
+  "12": {
+   "id": "cd_38055253",
+   "model_label_has_counts": false,
+   "domain": "oncology",
+   "model_kind": "none"
+  },
+  "13": {
+   "id": "cd_40444708",
+   "model_label_has_counts": false,
+   "domain": "oncology",
+   "model_kind": "none"
+  },
+  "14": {
+   "id": "cd_30874766",
+   "model_label_has_counts": true,
+   "domain": "stroke_neuro",
+   "model_kind": "computable-percentage"
+  },
+  "15": {
+   "id": "cd_37116523",
+   "model_label_has_counts": true,
+   "domain": "respiratory",
+   "model_kind": "subgroup"
+  },
+  "16": {
+   "id": "cd_38884347",
+   "model_label_has_counts": false,
+   "domain": "infectious",
+   "model_kind": "none"
+  },
+  "17": {
+   "id": "cd_32402160",
+   "model_label_has_counts": false,
+   "domain": "oncology",
+   "model_kind": "none"
+  },
+  "18": {
+   "id": "cd_37499670",
+   "model_label_has_counts": true,
+   "domain": "respiratory",
+   "model_kind": "treatment-related"
+  },
+  "19": {
+   "id": "cd_39908448",
+   "model_label_has_counts": true,
+   "domain": "stroke_neuro",
+   "model_kind": "computable-percentage"
+  },
+  "20": {
+   "id": "cd_32445440",
+   "model_label_has_counts": false,
+   "domain": "infectious",
+   "model_kind": "none"
+  },
+  "21": {
+   "id": "cd_31733140",
+   "model_label_has_counts": false,
+   "domain": "respiratory",
+   "model_kind": "none"
+  },
+  "22": {
+   "id": "cd_35030335",
+   "model_label_has_counts": true,
+   "domain": "infectious",
+   "model_kind": "treatment-related"
+  },
+  "23": {
+   "id": "cd_39282910",
+   "model_label_has_counts": true,
+   "domain": "oncology",
+   "model_kind": "computable-percentage"
+  },
+  "24": {
+   "id": "cd_29151359",
+   "model_label_has_counts": false,
+   "domain": "oncology",
+   "model_kind": "none"
+  },
+  "25": {
+   "id": "cd_39282897",
+   "model_label_has_counts": false,
+   "domain": "oncology",
+   "model_kind": "none"
+  },
+  "26": {
+   "id": "cd_38446675",
+   "model_label_has_counts": false,
+   "domain": "oncology",
+   "model_kind": "none"
+  },
+  "27": {
+   "id": "cd_35665782",
+   "model_label_has_counts": false,
+   "domain": "oncology",
+   "model_kind": "none"
+  },
+  "28": {
+   "id": "cd_39316666",
+   "model_label_has_counts": true,
+   "domain": "transplant_heme",
+   "model_kind": "subgroup"
+  },
+  "29": {
+   "id": "cd_40098564",
+   "model_label_has_counts": true,
+   "domain": "respiratory",
+   "model_kind": "computable-percentage"
+  },
+  "30": {
+   "id": "cd_33285097",
+   "model_label_has_counts": true,
+   "domain": "infectious",
+   "model_kind": "treatment-related"
+  }
+ },
+ "note": "model_label_has_counts True = model said per-arm counts present (a 'leak', excluded from the clean rate); False = under-determined (kept)."
+}

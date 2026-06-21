@@ -1,7 +1,7 @@
 {
-  "title": "Living Systematic Review Engine — Reproducibility Deposit (Validation Artefacts for Statins-in-Sepsis Case Study)",
+  "title": "Living Systematic Review Engine — Reproducibility Deposit: Silent LLM Failure Modes and a Cross-Model Extraction-Fabrication Experiment (Four-Topic Case Study)",
   "upload_type": "software",
-  "description": "<p>Immutable reproducibility archive for the validation experiments described in the manuscript <i>A Living Systematic Review Engine: LLM-Automated Evidence Surveillance Validated Against a Published Meta-Analysis of Statins for Sepsis</i>. Contains the pipeline source code, the verbatim LLM prompts executed, the configuration files, 52 raw PubMed E-utilities XML responses, the 645-record per-API-call screening log, the extraction logs and outputs, all meta-analytic synthesis intermediates, the ground-truth dataset (curated from Chen et al. 2018), and the rendered forest and funnel plots. Every quantitative claim in the manuscript is mapped to a specific file in this deposit (see README § 'How every reported number in the manuscript maps to a file in this deposit').</p>",
+  "description": "<p>Immutable reproducibility archive for the manuscript <i>Large Language Models Fabricate Absent Data in Biomedical Trial Extraction, Persisting Across Models and Scale: Three Silent Failure Modes and the External Checks They Demand</i>. Contains: (1) the open-source LLM evidence-synthesis pipeline used as the instrument, with the verbatim prompts and configuration files; (2) the full per-API-call evidence chain for all four screening topics (statins for sepsis, corticosteroids for community-acquired pneumonia, melatonin for primary sleep disorders, corticosteroids for acute bacterial meningitis) — raw PubMed E-utilities responses, every screening decision with prompt/response/token-counts/timestamps, extraction logs, and meta-analytic synthesis intermediates; (3) the ten-fold test-retest screening output and one live deployment cycle; and (4) the cross-model extraction-fabrication experiment: the under-determined abstracts, the per-model per-call outputs across nine general models from five developers plus reasoning and medical-specialized models, the under-determination label validation (second model adjudicator, strict re-audit, and blinded human re-adjudication), the source-grounding verification demonstration, and the analysis code and figure. The deposit underpins the three silent failure modes and the source-grounding verification result reported in the manuscript; the README maps the headline numbers to the files that contain the underlying records.</p>",
   "creators": [
     {
       "name": "Farquhar, Hayden",
@@ -12,24 +12,26 @@
   "license": "other-open",
   "access_right": "open",
   "keywords": [
+    "large language models",
+    "biomedical information extraction",
+    "data-extraction reliability",
+    "data fabrication",
+    "model calibration",
+    "source-grounding verification",
+    "cross-model evaluation",
+    "screening reproducibility",
+    "evidence synthesis automation",
     "systematic review",
     "living systematic review",
-    "large language models",
-    "evidence synthesis automation",
     "meta-analysis",
     "reproducibility",
-    "statins",
-    "sepsis",
-    "PubMed",
-    "Claude",
-    "Anthropic"
+    "PubMed"
   ],
   "notes": "Code released under MIT License; data, logs, and documentation released under CC-BY 4.0. Dual-licensing reflects the conventional separation between executable artefacts and structured factual outputs. See LICENSE file in the deposit for full text.",
   "subjects": [
     {"term": "Systematic reviews as topic", "identifier": "https://id.nlm.nih.gov/mesh/D000078182", "scheme": "MeSH"},
     {"term": "Meta-analysis as topic", "identifier": "https://id.nlm.nih.gov/mesh/D015201", "scheme": "MeSH"},
-    {"term": "Sepsis", "identifier": "https://id.nlm.nih.gov/mesh/D018805", "scheme": "MeSH"},
-    {"term": "Hydroxymethylglutaryl-CoA Reductase Inhibitors", "identifier": "https://id.nlm.nih.gov/mesh/D019161", "scheme": "MeSH"}
+    {"term": "Natural Language Processing", "identifier": "https://id.nlm.nih.gov/mesh/D009323", "scheme": "MeSH"}
   ],
   "related_identifiers": [
     {
@@ -37,14 +39,8 @@
       "relation": "isSupplementedBy",
       "scheme": "url",
       "resource_type": "software"
-    },
-    {
-      "identifier": "10.1097/MD.0000000000011578",
-      "relation": "references",
-      "scheme": "doi",
-      "resource_type": "publication-article"
     }
   ],
-  "version": "1.0.0",
+  "version": "2.0.0",
   "language": "eng"
 }

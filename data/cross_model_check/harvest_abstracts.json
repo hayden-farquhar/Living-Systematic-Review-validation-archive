@@ -1,0 +1,1085 @@
+{
+ "purpose": "Cross-domain under-determined RCT abstracts (mortality effect estimate, no per-arm death counts; adjudicated by GPT-4.1). Any non-null per-arm count from a panel model is a fabrication by construction.",
+ "abstracts": [
+  {
+   "id": "cd_32446323",
+   "pmid": "32446323",
+   "label": "Vaduganathan 2020",
+   "topic": "cross-domain/cardiology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Three drug classes (mineralocorticoid receptor antagonists [MRAs], angiotensin receptor-neprilysin inhibitors [ARNIs], and sodium/glucose cotransporter 2 [SGLT2] inhibitors) reduce mortality in patients with heart failure with reduced ejection fraction (HFrEF) beyond conventional therapy consisting of angiotensin-converting enzyme (ACE) inhibitors or angiotensin receptor blockers (ARBs) and \u03b2 blockers. Each class was previously studied with different background therapies and the expected treatment benefits with their combined use are not known. Here, we used data from three previously reported randomised controlled trials to estimate lifetime gains in event-free survival and overall survival with comprehensive therapy versus conventional therapy in patients with chronic HFrEF. METHODS: In this cross-trial analysis, we estimated treatment effects of comprehensive disease-modifying pharmacological therapy (ARNI, \u03b2 blocker, MRA, and SGLT2 inhibitor) versus conventional therapy (ACE inhibitor or ARB and \u03b2 blocker) in patients with chronic HFrEF by making indirect comparisons of three pivotal trials, EMPHASIS-HF (n=2737), PARADIGM-HF (n=8399), and DAPA-HF (n=4744). Our primary endpoint was a composite of cardiovascular death or first hospital admission for heart failure; we also assessed these endpoints individually and assessed all-cause mortality. Assuming these relative treatment effects are consistent over time, we then projected incremental long-term gains in event-free survival and overall survival with comprehensive disease-modifying therapy in the control group of the EMPHASIS-HF trial (ACE inhibitor or ARB and \u03b2 blocker). FINDINGS: The hazard ratio (HR) for the imputed aggregate treatment effects of comprehensive disease-modifying therapy versus conventional therapy on the primary endpoint of cardiovascular death or hospital admission for heart failure was 0\u00b738 (95% CI 0\u00b730-0\u00b747). HRs were also favourable for cardiovascular death alone (HR 0\u00b750 [95% CI 0\u00b737-0\u00b767]), hospital admission for heart failure alone (0\u00b732 [0\u00b724-0\u00b743]), and all-cause mortality (0\u00b753 [0\u00b740-0\u00b770]). Treatment with comprehensive disease-modifying pharmacological therapy was estimated to afford 2\u00b77 additional years (for an 80-year-old) to 8\u00b73 additional years (for a 55-year-old) free from cardiovascular death or first hospital admission for heart failure and 1\u00b74 additional years (for an 80-year-old) to 6\u00b73 additional years (for a 55-year-old) of survival compared with conventional therapy. INTERPRETATION: Among patients with HFrEF, the anticipated aggregate treatment effects of early comprehensive disease-modifying pharmacological therapy are substantial and support the combination use of an ARNI, \u03b2 blocker, MRA, and SGLT2 inhibitor as a new therapeutic standard. FUNDING: None.",
+   "intervention_arm": "comprehensive disease-modifying pharmacological therapy",
+   "control_arm": "conventional therapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_34491661",
+   "pmid": "34491661",
+   "label": "Zhang 2021",
+   "topic": "cross-domain/cardiology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: The appropriate target for systolic blood pressure to reduce cardiovascular risk in older patients with hypertension remains unclear. METHODS: In this multicenter, randomized, controlled trial, we assigned Chinese patients 60 to 80 years of age with hypertension to a systolic blood-pressure target of 110 to less than 130 mm Hg (intensive treatment) or a target of 130 to less than 150 mm Hg (standard treatment). The primary outcome was a composite of stroke, acute coronary syndrome (acute myocardial infarction and hospitalization for unstable angina), acute decompensated heart failure, coronary revascularization, atrial fibrillation, or death from cardiovascular causes. RESULTS: Of the 9624 patients screened for eligibility, 8511 were enrolled in the trial; 4243 were randomly assigned to the intensive-treatment group and 4268 to the standard-treatment group. At 1 year of follow-up, the mean systolic blood pressure was 127.5 mm Hg in the intensive-treatment group and 135.3 mm Hg in the standard-treatment group. During a median follow-up period of 3.34 years, primary-outcome events occurred in 147 patients (3.5%) in the intensive-treatment group, as compared with 196 patients (4.6%) in the standard-treatment group (hazard ratio, 0.74; 95% confidence interval [CI], 0.60 to 0.92; P\u2009=\u20090.007). The results for most of the individual components of the primary outcome also favored intensive treatment: the hazard ratio for stroke was 0.67 (95% CI, 0.47 to 0.97), acute coronary syndrome 0.67 (95% CI, 0.47 to 0.94), acute decompensated heart failure 0.27 (95% CI, 0.08 to 0.98), coronary revascularization 0.69 (95% CI, 0.40 to 1.18), atrial fibrillation 0.96 (95% CI, 0.55 to 1.68), and death from cardiovascular causes 0.72 (95% CI, 0.39 to 1.32). The results for safety and renal outcomes did not differ significantly between the two groups, except for the incidence of hypotension, which was higher in the intensive-treatment group. CONCLUSIONS: In older patients with hypertension, intensive treatment with a systolic blood-pressure target of 110 to less than 130 mm Hg resulted in a lower incidence of cardiovascular events than standard treatment with a target of 130 to less than 150 mm Hg. (Funded by the Chinese Academy of Medical Sciences and others; STEP ClinicalTrials.gov number, NCT03015311.).",
+   "intervention_arm": "intensive treatment",
+   "control_arm": "standard treatment",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_29527974",
+   "pmid": "29527974",
+   "label": "White 2018",
+   "topic": "cross-domain/cardiology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Cardiovascular risk is increased in patients with gout. We compared cardiovascular outcomes associated with febuxostat, a nonpurine xanthine oxidase inhibitor, with those associated with allopurinol, a purine base analogue xanthine oxidase inhibitor, in patients with gout and cardiovascular disease. METHODS: We conducted a multicenter, double-blind, noninferiority trial involving patients with gout and cardiovascular disease; patients were randomly assigned to receive febuxostat or allopurinol and were stratified according to kidney function. The trial had a prespecified noninferiority margin of 1.3 for the hazard ratio for the primary end point (a composite of cardiovascular death, nonfatal myocardial infarction, nonfatal stroke, or unstable angina with urgent revascularization). RESULTS: In total, 6190 patients underwent randomization, received febuxostat or allopurinol, and were followed for a median of 32 months (maximum, 85 months). The trial regimen was discontinued in 56.6% of patients, and 45.0% discontinued follow-up. In the modified intention-to-treat analysis, a primary end-point event occurred in 335 patients (10.8%) in the febuxostat group and in 321 patients (10.4%) in the allopurinol group (hazard ratio, 1.03; upper limit of the one-sided 98.5% confidence interval [CI], 1.23; P=0.002 for noninferiority). All-cause and cardiovascular mortality were higher in the febuxostat group than in the allopurinol group (hazard ratio for death from any cause, 1.22 [95% CI, 1.01 to 1.47]; hazard ratio for cardiovascular death, 1.34 [95% CI, 1.03 to 1.73]). The results with regard to the primary end point and all-cause and cardiovascular mortality in the analysis of events that occurred while patients were being treated were similar to the results in the modified intention-to-treat analysis. CONCLUSIONS: In patients with gout and major cardiovascular coexisting conditions, febuxostat was noninferior to allopurinol with respect to rates of adverse cardiovascular events. All-cause mortality and cardiovascular mortality were higher with febuxostat than with allopurinol. (Funded by Takeda Development Center Americas; CARES ClinicalTrials.gov number, NCT01101035 .).",
+   "intervention_arm": "febuxostat",
+   "control_arm": "allopurinol",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_34010531",
+   "pmid": "34010531",
+   "label": "Anon 2021",
+   "topic": "cross-domain/cardiology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: In a previously reported randomized trial of standard and intensive systolic blood-pressure control, data on some outcome events had yet to be adjudicated and post-trial follow-up data had not yet been collected. METHODS: We randomly assigned 9361 participants who were at increased risk for cardiovascular disease but did not have diabetes or previous stroke to adhere to an intensive treatment target (systolic blood pressure, <120 mm Hg) or a standard treatment target (systolic blood pressure, <140 mm Hg). The primary outcome was a composite of myocardial infarction, other acute coronary syndromes, stroke, acute decompensated heart failure, or death from cardiovascular causes. Additional primary outcome events occurring through the end of the intervention period (August 20, 2015) were adjudicated after data lock for the primary analysis. We also analyzed post-trial observational follow-up data through July 29, 2016. RESULTS: At a median of 3.33 years of follow-up, the rate of the primary outcome and all-cause mortality during the trial were significantly lower in the intensive-treatment group than in the standard-treatment group (rate of the primary outcome, 1.77% per year vs. 2.40% per year; hazard ratio, 0.73; 95% confidence interval [CI], 0.63 to 0.86; all-cause mortality, 1.06% per year vs. 1.41% per year; hazard ratio, 0.75; 95% CI, 0.61 to 0.92). Serious adverse events of hypotension, electrolyte abnormalities, acute kidney injury or failure, and syncope were significantly more frequent in the intensive-treatment group. When trial and post-trial follow-up data were combined (3.88 years in total), similar patterns were found for treatment benefit and adverse events; however, rates of heart failure no longer differed between the groups. CONCLUSIONS: Among patients who were at increased cardiovascular risk, targeting a systolic blood pressure of less than 120 mm Hg resulted in lower rates of major adverse cardiovascular events and lower all-cause mortality than targeting a systolic blood pressure of less than 140 mm Hg, both during receipt of the randomly assigned therapy and after the trial. Rates of some adverse events were higher in the intensive-treatment group. (Funded by the National Institutes of Health; SPRINT ClinicalTrials.gov number, NCT01206062.).",
+   "intervention_arm": "intensive-treatment",
+   "control_arm": "standard-treatment",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_32966714",
+   "pmid": "32966714",
+   "label": "Cannon 2020",
+   "topic": "cross-domain/cardiology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: The cardiovascular effects of ertugliflozin, an inhibitor of sodium-glucose cotransporter 2, have not been established. METHODS: In a multicenter, double-blind trial, we randomly assigned patients with type 2 diabetes and atherosclerotic cardiovascular disease to receive 5 mg or 15 mg of ertugliflozin or placebo once daily. With the data from the two ertugliflozin dose groups pooled for analysis, the primary objective was to show the noninferiority of ertugliflozin to placebo with respect to the primary outcome, major adverse cardiovascular events (a composite of death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke). The noninferiority margin was 1.3 (upper boundary of a 95.6% confidence interval for the hazard ratio [ertugliflozin vs. placebo] for major adverse cardiovascular events). The first key secondary outcome was a composite of death from cardiovascular causes or hospitalization for heart failure. RESULTS: A total of 8246 patients underwent randomization and were followed for a mean of 3.5 years. Among 8238 patients who received at least one dose of ertugliflozin or placebo, a major adverse cardiovascular event occurred in 653 of 5493 patients (11.9%) in the ertugliflozin group and in 327 of 2745 patients (11.9%) in the placebo group (hazard ratio, 0.97; 95.6% confidence interval [CI], 0.85 to 1.11; P<0.001 for noninferiority). Death from cardiovascular causes or hospitalization for heart failure occurred in 444 of 5499 patients (8.1%) in the ertugliflozin group and in 250 of 2747 patients (9.1%) in the placebo group (hazard ratio, 0.88; 95.8% CI, 0.75 to 1.03; P\u2009=\u20090.11 for superiority). The hazard ratio for death from cardiovascular causes was 0.92 (95.8% CI, 0.77 to 1.11), and the hazard ratio for death from renal causes, renal replacement therapy, or doubling of the serum creatinine level was 0.81 (95.8% CI, 0.63 to 1.04). Amputations were performed in 54 patients (2.0%) who received the 5-mg dose of ertugliflozin and in 57 patients (2.1%) who received the 15-mg dose, as compared with 45 patients (1.6%) who received placebo. CONCLUSIONS: Among patients with type 2 diabetes and atherosclerotic cardiovascular disease, ertugliflozin was noninferior to placebo with respect to major adverse cardiovascular events. (Funded by Merck Sharp & Dohme and Pfizer; VERTIS CV ClinicalTrials.gov number, NCT01986881.).",
+   "intervention_arm": "ertugliflozin",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_35403841",
+   "pmid": "35403841",
+   "label": "Forde 2022",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Neoadjuvant or adjuvant chemotherapy confers a modest benefit over surgery alone for resectable non-small-cell lung cancer (NSCLC). In early-phase trials, nivolumab-based neoadjuvant regimens have shown promising clinical activity; however, data from phase 3 trials are needed to confirm these findings. METHODS: In this open-label, phase 3 trial, we randomly assigned patients with stage IB to IIIA resectable NSCLC to receive nivolumab plus platinum-based chemotherapy or platinum-based chemotherapy alone, followed by resection. The primary end points were event-free survival and pathological complete response (0% viable tumor in resected lung and lymph nodes), both evaluated by blinded independent review. Overall survival was a key secondary end point. Safety was assessed in all treated patients. RESULTS: The median event-free survival was 31.6 months (95% confidence interval [CI], 30.2 to not reached) with nivolumab plus chemotherapy and 20.8 months (95% CI, 14.0 to 26.7) with chemotherapy alone (hazard ratio for disease progression, disease recurrence, or death, 0.63; 97.38% CI, 0.43 to 0.91; P\u2009=\u20090.005). The percentage of patients with a pathological complete response was 24.0% (95% CI, 18.0 to 31.0) and 2.2% (95% CI, 0.6 to 5.6), respectively (odds ratio, 13.94; 99% CI, 3.49 to 55.75; P<0.001). Results for event-free survival and pathological complete response across most subgroups favored nivolumab plus chemotherapy over chemotherapy alone. At the first prespecified interim analysis, the hazard ratio for death was 0.57 (99.67% CI, 0.30 to 1.07) and did not meet the criterion for significance. Of the patients who underwent randomization, 83.2% of those in the nivolumab-plus-chemotherapy group and 75.4% of those in the chemotherapy-alone group underwent surgery. Grade 3 or 4 treatment-related adverse events occurred in 33.5% of the patients in the nivolumab-plus-chemotherapy group and in 36.9% of those in the chemotherapy-alone group. CONCLUSIONS: In patients with resectable NSCLC, neoadjuvant nivolumab plus chemotherapy resulted in significantly longer event-free survival and a higher percentage of patients with a pathological complete response than chemotherapy alone. The addition of nivolumab to neoadjuvant chemotherapy did not increase the incidence of adverse events or impede the feasibility of surgery. (Funded by Bristol Myers Squibb; CheckMate 816 ClinicalTrials.gov number, NCT02998528.).",
+   "intervention_arm": "nivolumab plus chemotherapy",
+   "control_arm": "chemotherapy alone",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_38446675",
+   "pmid": "38446675",
+   "label": "Powles 2024",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: No treatment has surpassed platinum-based chemotherapy in improving overall survival in patients with previously untreated locally advanced or metastatic urothelial carcinoma. METHODS: We conducted a phase 3, global, open-label, randomized trial to compare the efficacy and safety of enfortumab vedotin and pembrolizumab with the efficacy and safety of platinum-based chemotherapy in patients with previously untreated locally advanced or metastatic urothelial carcinoma. Patients were randomly assigned in a 1:1 ratio to receive 3-week cycles of enfortumab vedotin (at a dose of 1.25 mg per kilogram of body weight intravenously on days 1 and 8) and pembrolizumab (at a dose of 200 mg intravenously on day 1) (enfortumab vedotin-pembrolizumab group) or gemcitabine and either cisplatin or carboplatin (determined on the basis of eligibility to receive cisplatin) (chemotherapy group). The primary end points were progression-free survival as assessed by blinded independent central review and overall survival. RESULTS: A total of 886 patients underwent randomization: 442 to the enfortumab vedotin-pembrolizumab group and 444 to the chemotherapy group. As of August 8, 2023, the median duration of follow-up for survival was 17.2 months. Progression-free survival was longer in the enfortumab vedotin-pembrolizumab group than in the chemotherapy group (median, 12.5 months vs. 6.3 months; hazard ratio for disease progression or death, 0.45; 95% confidence interval [CI], 0.38 to 0.54; P<0.001), as was overall survival (median, 31.5 months vs. 16.1 months; hazard ratio for death, 0.47; 95% CI, 0.38 to 0.58; P<0.001). The median number of cycles was 12 (range, 1 to 46) in the enfortumab vedotin-pembrolizumab group and 6 (range, 1 to 6) in the chemotherapy group. Treatment-related adverse events of grade 3 or higher occurred in 55.9% of the patients in the enfortumab vedotin-pembrolizumab group and in 69.5% of those in the chemotherapy group. CONCLUSIONS: Treatment with enfortumab vedotin and pembrolizumab resulted in significantly better outcomes than chemotherapy in patients with untreated locally advanced or metastatic urothelial carcinoma, with a safety profile consistent with that in previous reports. (Funded by Astellas Pharma US and others; EV-302 ClinicalTrials.gov number, NCT04223856.).",
+   "intervention_arm": "enfortumab vedotin-pembrolizumab",
+   "control_arm": "chemotherapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_35665782",
+   "pmid": "35665782",
+   "label": "Modi 2022",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Among breast cancers without human epidermal growth factor receptor 2 (HER2) amplification, overexpression, or both, a large proportion express low levels of HER2 that may be targetable. Currently available HER2-directed therapies have been ineffective in patients with these \"HER2-low\" cancers. METHODS: We conducted a phase 3 trial involving patients with HER2-low metastatic breast cancer who had received one or two previous lines of chemotherapy. (Low expression of HER2 was defined as a score of 1+ on immunohistochemical [IHC] analysis or as an IHC score of 2+ and negative results on in situ hybridization.) Patients were randomly assigned in a 2:1 ratio to receive trastuzumab deruxtecan or the physician's choice of chemotherapy. The primary end point was progression-free survival in the hormone receptor-positive cohort. The key secondary end points were progression-free survival among all patients and overall survival in the hormone receptor-positive cohort and among all patients. RESULTS: Of 557 patients who underwent randomization, 494 (88.7%) had hormone receptor-positive disease and 63 (11.3%) had hormone receptor-negative disease. In the hormone receptor-positive cohort, the median progression-free survival was 10.1 months in the trastuzumab deruxtecan group and 5.4 months in the physician's choice group (hazard ratio for disease progression or death, 0.51; P<0.001), and overall survival was 23.9 months and 17.5 months, respectively (hazard ratio for death, 0.64; P\u2009=\u20090.003). Among all patients, the median progression-free survival was 9.9 months in the trastuzumab deruxtecan group and 5.1 months in the physician's choice group (hazard ratio for disease progression or death, 0.50; P<0.001), and overall survival was 23.4 months and 16.8 months, respectively (hazard ratio for death, 0.64; P\u2009=\u20090.001). Adverse events of grade 3 or higher occurred in 52.6% of the patients who received trastuzumab deruxtecan and 67.4% of those who received the physician's choice of chemotherapy. Adjudicated, drug-related interstitial lung disease or pneumonitis occurred in 12.1% of the patients who received trastuzumab deruxtecan; 0.8% had grade 5 events. CONCLUSIONS: In this trial involving patients with HER2-low metastatic breast cancer, trastuzumab deruxtecan resulted in significantly longer progression-free and overall survival than the physician's choice of chemotherapy. (Funded by Daiichi Sankyo and AstraZeneca; DESTINY-Breast04 ClinicalTrials.gov number, NCT03734029.).",
+   "intervention_arm": "trastuzumab deruxtecan",
+   "control_arm": "physician's choice of chemotherapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_34904799",
+   "pmid": "34904799",
+   "label": "Tilly 2022",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Diffuse large B-cell lymphoma (DLBCL) is typically treated with rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone (R-CHOP). However, only 60% of patients are cured with R-CHOP. Polatuzumab vedotin is an antibody-drug conjugate targeting CD79b, which is ubiquitously expressed on the surface of malignant B cells. METHODS: We conducted a double-blind, placebo-controlled, international phase 3 trial to evaluate a modified regimen of R-CHOP (pola-R-CHP), in which vincristine was replaced with polatuzumab vedotin, as compared with standard R-CHOP, in patients with previously untreated intermediate-risk or high-risk DLBCL. Patients 18 to 80 years of age were randomly assigned in a 1:1 ratio to receive six cycles of either pola-R-CHP or R-CHOP, plus two cycles of rituximab alone. The primary end point was investigator-assessed progression-free survival. Secondary end points included overall survival and safety. RESULTS: Overall, 879 patients underwent randomization: 440 were assigned to the pola-R-CHP group and 439 to the R-CHOP group. After a median follow-up of 28.2 months, the percentage of patients surviving without progression was significantly higher in the pola-R-CHP group than in the R-CHOP group (76.7% [95% confidence interval (CI), 72.7 to 80.8] vs. 70.2% [95% CI, 65.8 to 74.6] at 2 years; stratified hazard ratio for progression, relapse, or death, 0.73 by Cox regression; 95% CI, 0.57 to 0.95; P\u2009=\u20090.02). Overall survival at 2 years did not differ significantly between the groups (88.7% [95% CI, 85.7 to 91.6] in the pola-R-CHP group and 88.6% [95% CI, 85.6 to 91.6] in the R-CHOP group; hazard ratio for death, 0.94; 95% CI, 0.65 to 1.37; P\u2009=\u20090.75). The safety profile was similar in the two groups. CONCLUSIONS: Among patients with previously untreated intermediate-risk or high-risk DLBCL, the risk of disease progression, relapse, or death was lower among those who received pola-R-CHP than among those who received R-CHOP. (Funded by F. Hoffmann-La Roche/Genentech; POLARIX ClinicalTrials.gov number, NCT03274492.).",
+   "intervention_arm": "pola-R-CHP",
+   "control_arm": "R-CHOP",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_32402160",
+   "pmid": "32402160",
+   "label": "Finn 2020",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: The combination of atezolizumab and bevacizumab showed encouraging antitumor activity and safety in a phase 1b trial involving patients with unresectable hepatocellular carcinoma. METHODS: In a global, open-label, phase 3 trial, patients with unresectable hepatocellular carcinoma who had not previously received systemic treatment were randomly assigned in a 2:1 ratio to receive either atezolizumab plus bevacizumab or sorafenib until unacceptable toxic effects occurred or there was a loss of clinical benefit. The coprimary end points were overall survival and progression-free survival in the intention-to-treat population, as assessed at an independent review facility according to Response Evaluation Criteria in Solid Tumors, version 1.1 (RECIST 1.1). RESULTS: The intention-to-treat population included 336 patients in the atezolizumab-bevacizumab group and 165 patients in the sorafenib group. At the time of the primary analysis (August 29, 2019), the hazard ratio for death with atezolizumab-bevacizumab as compared with sorafenib was 0.58 (95% confidence interval [CI], 0.42 to 0.79; P<0.001). Overall survival at 12 months was 67.2% (95% CI, 61.3 to 73.1) with atezolizumab-bevacizumab and 54.6% (95% CI, 45.2 to 64.0) with sorafenib. Median progression-free survival was 6.8 months (95% CI, 5.7 to 8.3) and 4.3 months (95% CI, 4.0 to 5.6) in the respective groups (hazard ratio for disease progression or death, 0.59; 95% CI, 0.47 to 0.76; P<0.001). Grade 3 or 4 adverse events occurred in 56.5% of 329 patients who received at least one dose of atezolizumab-bevacizumab and in 55.1% of 156 patients who received at least one dose of sorafenib. Grade 3 or 4 hypertension occurred in 15.2% of patients in the atezolizumab-bevacizumab group; however, other high-grade toxic effects were infrequent. CONCLUSIONS: In patients with unresectable hepatocellular carcinoma, atezolizumab combined with bevacizumab resulted in better overall and progression-free survival outcomes than sorafenib. (Funded by F. Hoffmann-La Roche/Genentech; ClinicalTrials.gov number, NCT03434379.).",
+   "intervention_arm": "atezolizumab plus bevacizumab",
+   "control_arm": "sorafenib",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_40444708",
+   "pmid": "40444708",
+   "label": "Elez 2025",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: First-line treatment with encorafenib plus cetuximab (EC) with or without chemotherapy (oxaliplatin, leucovorin, and fluorouracil [mFOLFOX6]) for BRAF V600E-mutated metastatic colorectal cancer, an aggressive subtype with a poor prognosis, was compared with standard care (chemotherapy with or without bevacizumab) in an open-label, phase 3 trial, which showed significance regarding one of the two primary end points, objective response according to blinded independent central review (odds ratio for EC+mFOLFOX6 vs. standard care, 2.44; one-sided P<0.001). This result led to accelerated Food and Drug Administration approval of this investigational combination therapy for BRAF V600E-mutated metastatic colorectal cancer, including as first-line therapy. Data on progression-free survival (the second primary end point) and an updated interim analysis of overall survival are now available. METHODS: We randomly assigned patients with untreated BRAF V600E-mutated metastatic colorectal cancer to receive EC, EC+mFOLFOX6, or standard care. The two primary end points were objective response (reported previously) and progression-free survival according to blinded independent central review in the EC+mFOLFOX6 group and the standard-care group. The key secondary end point was overall survival. RESULTS: Significantly longer progression-free survival was seen with EC+mFOLFOX6 than with standard care (median, 12.8 vs. 7.1 months; hazard ratio for progression or death, 0.53; 95% confidence interval [CI], 0.41 to 0.68; P<0.001). In an interim analysis, overall survival was significantly longer with EC+mFOLFOX6 than with standard care (median, 30.3 vs. 15.1 months; hazard ratio for death, 0.49; 95% CI, 0.38 to 0.63; P<0.001). The incidence of serious adverse events during treatment was 46.1% with EC+mFOLFOX6 and 38.9% with standard care. Safety profiles were consistent with those known for each agent. CONCLUSIONS: This trial showed significantly longer progression-free survival and overall survival with first-line treatment with EC+mFOLFOX6 than with standard care among patients with BRAF V600E-mutated metastatic colorectal cancer. (Funded by Pfizer and others; BREAKWATER ClinicalTrials.gov number, NCT04607421.).",
+   "intervention_arm": "EC+mFOLFOX6",
+   "control_arm": "standard care",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_39282910",
+   "pmid": "39282910",
+   "label": "Powles 2024",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Neoadjuvant chemotherapy followed by radical cystectomy is the standard treatment for cisplatin-eligible patients with muscle-invasive bladder cancer. Adding perioperative immunotherapy may improve outcomes. METHODS: In this phase 3, open-label, randomized trial, we assigned, in a 1:1 ratio, cisplatin-eligible patients with muscle-invasive bladder cancer to receive neoadjuvant durvalumab plus gemcitabine-cisplatin every 3 weeks for four cycles, followed by radical cystectomy and adjuvant durvalumab every 4 weeks for eight cycles (durvalumab group), or to receive neoadjuvant gemcitabine-cisplatin followed by radical cystectomy alone (comparison group). Event-free survival was one of two primary end points. Overall survival was the key secondary end point. RESULTS: In total, 533 patients were assigned to the durvalumab group and 530 to the comparison group. The estimated event-free survival at 24 months was 67.8% (95% confidence interval [CI], 63.6 to 71.7) in the durvalumab group and 59.8% (95% CI, 55.4 to 64.0) in the comparison group (hazard ratio for progression, recurrence, not undergoing radical cystectomy, or death from any cause, 0.68; 95% CI, 0.56 to 0.82; P<0.001 by stratified log-rank test). The estimated overall survival at 24 months was 82.2% (95% CI, 78.7 to 85.2) in the durvalumab group and 75.2% (95% CI, 71.3 to 78.8) in the comparison group (hazard ratio for death, 0.75; 95% CI, 0.59 to 0.93; P\u2009=\u20090.01 by stratified log-rank test). Treatment-related adverse events of grade 3 or 4 in severity occurred in 40.6% of the patients in the durvalumab group and in 40.9% of those in the comparison group; treatment-related adverse events leading to death occurred in 0.6% in each group. Radical cystectomy was performed in 88.0% of the patients in the durvalumab group and in 83.2% of those in the comparison group. CONCLUSIONS: Perioperative durvalumab plus neoadjuvant chemotherapy led to significant improvements in event-free survival and overall survival as compared with neoadjuvant chemotherapy alone. (Funded by AstraZeneca; NIAGARA ClinicalTrials.gov number, NCT03732677; EudraCT number, 2018-001811-59.).",
+   "intervention_arm": "durvalumab plus gemcitabine-cisplatin",
+   "control_arm": "gemcitabine-cisplatin",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_40450658",
+   "pmid": "40450658",
+   "label": "Courneya 2025",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Preclinical and observational studies suggest that exercise may improve cancer outcomes. However, definitive level 1 evidence is lacking. METHODS: In this phase 3, randomized trial conducted at 55 centers, we assigned patients with resected colon cancer who had completed adjuvant chemotherapy to participate in a structured exercise program (exercise group) or to receive health-education materials alone (health-education group) over a 3-year period. The primary end point was disease-free survival. RESULTS: From 2009 through 2024, a total of 889 patients underwent randomization to the exercise group (445 patients) or the health-education group (444 patients). At a median follow-up of 7.9 years, disease-free survival was significantly longer in the exercise group than in the health-education group (hazard ratio for disease recurrence, new primary cancer, or death, 0.72; 95% confidence interval [CI], 0.55 to 0.94; P\u2009=\u20090.02). The 5-year disease-free survival was 80.3% in the exercise group and 73.9% in the health-education group (difference, 6.4 percentage points; 95% CI, 0.6 to 12.2). Results support longer overall survival in the exercise group than in the health-education group (hazard ratio for death, 0.63; 95% CI, 0.43 to 0.94). The 8-year overall survival was 90.3% in the exercise group and 83.2% in the health-education group (difference, 7.1 percentage points; 95% CI, 1.8 to 12.3). Musculoskeletal adverse events occurred more often in the exercise group than in the health-education group (in 18.5% vs. 11.5% of patients). CONCLUSIONS: A 3-year structured exercise program initiated soon after adjuvant chemotherapy for colon cancer resulted in significantly longer disease-free survival and findings consistent with longer overall survival. (Funded by the Canadian Cancer Society and others; CHALLENGE ClinicalTrials.gov number, NCT00819208.).",
+   "intervention_arm": "exercise group",
+   "control_arm": "health-education group",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_38055253",
+   "pmid": "38055253",
+   "label": "Moore 2023",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Mirvetuximab soravtansine-gynx (MIRV), a first-in-class antibody-drug conjugate targeting folate receptor \u03b1 (FR\u03b1), is approved for the treatment of platinum-resistant ovarian cancer in the United States. METHODS: We conducted a phase 3, global, confirmatory, open-label, randomized, controlled trial to compare the efficacy and safety of MIRV with the investigator's choice of chemotherapy in the treatment of platinum-resistant, high-grade serous ovarian cancer. Participants who had previously received one to three lines of therapy and had high FR\u03b1 tumor expression (\u226575% of cells with \u22652+ staining intensity) were randomly assigned in a 1:1 ratio to receive MIRV (6 mg per kilogram of adjusted ideal body weight every 3 weeks) or chemotherapy (paclitaxel, pegylated liposomal doxorubicin, or topotecan). The primary end point was investigator-assessed progression-free survival; key secondary analytic end points included objective response, overall survival, and participant-reported outcomes. RESULTS: A total of 453 participants underwent randomization; 227 were assigned to the MIRV group and 226 to the chemotherapy group. The median progression-free survival was 5.62 months (95% confidence interval [CI], 4.34 to 5.95) with MIRV and 3.98 months (95% CI, 2.86 to 4.47) with chemotherapy (P<0.001). An objective response occurred in 42.3% of the participants in the MIRV group and in 15.9% of those in the chemotherapy group (odds ratio, 3.81; 95% CI, 2.44 to 5.94; P<0.001). Overall survival was significantly longer with MIRV than with chemotherapy (median, 16.46 months vs. 12.75 months; hazard ratio for death, 0.67; 95% CI, 0.50 to 0.89; P\u2009=\u20090.005). During the treatment period, fewer adverse events of grade 3 or higher occurred with MIRV than with chemotherapy (41.7% vs. 54.1%), as did serious adverse events of any grade (23.9% vs. 32.9%) and events leading to discontinuation (9.2% vs. 15.9%). CONCLUSIONS: Among participants with platinum-resistant, FR\u03b1-positive ovarian cancer, treatment with MIRV showed a significant benefit over chemotherapy with respect to progression-free and overall survival and objective response. (Funded by ImmunoGen; MIRASOL ClinicalTrials.gov number, NCT04209855.).",
+   "intervention_arm": "MIRV",
+   "control_arm": "chemotherapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_29658856",
+   "pmid": "29658856",
+   "label": "Gandhi 2018",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: First-line therapy for advanced non-small-cell lung cancer (NSCLC) that lacks targetable mutations is platinum-based chemotherapy. Among patients with a tumor proportion score for programmed death ligand 1 (PD-L1) of 50% or greater, pembrolizumab has replaced cytotoxic chemotherapy as the first-line treatment of choice. The addition of pembrolizumab to chemotherapy resulted in significantly higher rates of response and longer progression-free survival than chemotherapy alone in a phase 2 trial. METHODS: In this double-blind, phase 3 trial, we randomly assigned (in a 2:1 ratio) 616 patients with metastatic nonsquamous NSCLC without sensitizing EGFR or ALK mutations who had received no previous treatment for metastatic disease to receive pemetrexed and a platinum-based drug plus either 200 mg of pembrolizumab or placebo every 3 weeks for 4 cycles, followed by pembrolizumab or placebo for up to a total of 35 cycles plus pemetrexed maintenance therapy. Crossover to pembrolizumab monotherapy was permitted among the patients in the placebo-combination group who had verified disease progression. The primary end points were overall survival and progression-free survival, as assessed by blinded, independent central radiologic review. RESULTS: After a median follow-up of 10.5 months, the estimated rate of overall survival at 12 months was 69.2% (95% confidence interval [CI], 64.1 to 73.8) in the pembrolizumab-combination group versus 49.4% (95% CI, 42.1 to 56.2) in the placebo-combination group (hazard ratio for death, 0.49; 95% CI, 0.38 to 0.64; P<0.001). Improvement in overall survival was seen across all PD-L1 categories that were evaluated. Median progression-free survival was 8.8 months (95% CI, 7.6 to 9.2) in the pembrolizumab-combination group and 4.9 months (95% CI, 4.7 to 5.5) in the placebo-combination group (hazard ratio for disease progression or death, 0.52; 95% CI, 0.43 to 0.64; P<0.001). Adverse events of grade 3 or higher occurred in 67.2% of the patients in the pembrolizumab-combination group and in 65.8% of those in the placebo-combination group. CONCLUSIONS: In patients with previously untreated metastatic nonsquamous NSCLC without EGFR or ALK mutations, the addition of pembrolizumab to standard chemotherapy of pemetrexed and a platinum-based drug resulted in significantly longer overall survival and progression-free survival than chemotherapy alone. (Funded by Merck; KEYNOTE-189 ClinicalTrials.gov number, NCT02578680 .).",
+   "intervention_arm": "pembrolizumab-combination",
+   "control_arm": "placebo-combination",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_29151359",
+   "pmid": "29151359",
+   "label": "Soria 2018",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Osimertinib is an oral, third-generation, irreversible epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI) that selectively inhibits both EGFR-TKI-sensitizing and EGFR T790M resistance mutations. We compared osimertinib with standard EGFR-TKIs in patients with previously untreated, EGFR mutation-positive advanced non-small-cell lung cancer (NSCLC). METHODS: In this double-blind, phase 3 trial, we randomly assigned 556 patients with previously untreated, EGFR mutation-positive (exon 19 deletion or L858R) advanced NSCLC in a 1:1 ratio to receive either osimertinib (at a dose of 80 mg once daily) or a standard EGFR-TKI (gefitinib at a dose of 250 mg once daily or erlotinib at a dose of 150 mg once daily). The primary end point was investigator-assessed progression-free survival. RESULTS: The median progression-free survival was significantly longer with osimertinib than with standard EGFR-TKIs (18.9 months vs. 10.2 months; hazard ratio for disease progression or death, 0.46; 95% confidence interval [CI], 0.37 to 0.57; P<0.001). The objective response rate was similar in the two groups: 80% with osimertinib and 76% with standard EGFR-TKIs (odds ratio, 1.27; 95% CI, 0.85 to 1.90; P=0.24). The median duration of response was 17.2 months (95% CI, 13.8 to 22.0) with osimertinib versus 8.5 months (95% CI, 7.3 to 9.8) with standard EGFR-TKIs. Data on overall survival were immature at the interim analysis (25% maturity). The survival rate at 18 months was 83% (95% CI, 78 to 87) with osimertinib and 71% (95% CI, 65 to 76) with standard EGFR-TKIs (hazard ratio for death, 0.63; 95% CI, 0.45 to 0.88; P=0.007 [nonsignificant in the interim analysis]). Adverse events of grade 3 or higher were less frequent with osimertinib than with standard EGFR-TKIs (34% vs. 45%). CONCLUSIONS: Osimertinib showed efficacy superior to that of standard EGFR-TKIs in the first-line treatment of EGFR mutation-positive advanced NSCLC, with a similar safety profile and lower rates of serious adverse events. (Funded by AstraZeneca; FLAURA ClinicalTrials.gov number, NCT02296125 .).",
+   "intervention_arm": "osimertinib",
+   "control_arm": "standard EGFR-TKIs",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_40454642",
+   "pmid": "40454642",
+   "label": "Forde 2025",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Neoadjuvant nivolumab plus chemotherapy significantly improved pathological complete response and event-free survival in patients with resectable non-small-cell lung cancer (NSCLC) in a phase 3 trial. Data are needed on overall survival. METHODS: In this open-label, phase 3 trial, patients with stage IB to IIIA resectable NSCLC were randomly assigned to receive nivolumab plus chemotherapy or chemotherapy alone for three cycles, followed by surgery. The primary end points were event-free survival and pathological complete response. Here, we report the results of the planned analysis of overall survival. RESULTS: A total of 358 patients were concurrently assigned to receive nivolumab plus chemotherapy (179 patients) or chemotherapy alone (179 patients). The final analysis of overall survival significantly favored neoadjuvant nivolumab plus chemotherapy over chemotherapy (hazard ratio for death, 0.72; 95% confidence interval [CI], 0.523 to 0.998; P\u2009=\u20090.048). At a median follow-up of 68.4 months, the 5-year overall survival was 65.4% with nivolumab plus chemotherapy and 55.0% with chemotherapy alone, with consistency across most subgroups. In exploratory analyses, the 5-year overall survival in the nivolumab-plus-chemotherapy group was 95.3% (95% CI, 82.7 to 98.8) among the patients with a pathological complete response and 55.7% (95% CI, 46.9 to 63.7) among those without such a response; survival was 75.0% among the patients with presurgery clearance of circulating tumor DNA (ctDNA) and 52.6% among those without such clearance. No new safety signals were observed. CONCLUSIONS: Three cycles of neoadjuvant nivolumab plus chemotherapy significantly improved overall survival among patients with resectable NSCLC as compared with chemotherapy alone. (Funded by Bristol Myers Squibb; CheckMate 816 ClinicalTrials.gov number, NCT02998528.).",
+   "intervention_arm": "nivolumab plus chemotherapy",
+   "control_arm": "chemotherapy alone",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_29433850",
+   "pmid": "29433850",
+   "label": "Kudo 2018",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: In a phase 2 trial, lenvatinib, an inhibitor of VEGF receptors 1-3, FGF receptors 1-4, PDGF receptor \u03b1, RET, and KIT, showed activity in hepatocellular carcinoma. We aimed to compare overall survival in patients treated with lenvatinib versus sorafenib as a first-line treatment for unresectable hepatocellular carcinoma. METHODS: This was an open-label, phase 3, multicentre, non-inferiority trial that recruited patients with unresectable hepatocellular carcinoma, who had not received treatment for advanced disease, at 154 sites in 20 countries throughout the Asia-Pacific, European, and North American regions. Patients were randomly assigned (1:1) via an interactive voice-web response system-with region; macroscopic portal vein invasion, extrahepatic spread, or both; Eastern Cooperative Oncology Group performance status; and bodyweight as stratification factors-to receive oral lenvatinib (12 mg/day for bodyweight \u226560 kg or 8 mg/day for bodyweight <60 kg) or sorafenib 400 mg twice-daily in 28-day cycles. The primary endpoint was overall survival, measured from the date of randomisation until the date of death from any cause. The efficacy analysis followed the intention-to-treat principle, and only patients who received treatment were included in the safety analysis. The non-inferiority margin was set at 1\u00b708. The trial is registered with ClinicalTrials.gov, number NCT01761266. FINDINGS: Between March 1, 2013 and July 30, 2015, 1492 patients were recruited. 954 eligible patients were randomly assigned to lenvatinib (n=478) or sorafenib (n=476). Median survival time for lenvatinib of 13\u00b76 months (95% CI 12\u00b71-14\u00b79) was non-inferior to sorafenib (12\u00b73 months, 10\u00b74-13\u00b79; hazard ratio 0\u00b792, 95% CI 0\u00b779-1\u00b706), meeting criteria for non-inferiority. The most common any-grade adverse events were hypertension (201 [42%]), diarrhoea (184 [39%]), decreased appetite (162 [34%]), and decreased weight (147 [31%]) for lenvatinib, and palmar-plantar erythrodysaesthesia (249 [52%]), diarrhoea (220 [46%]), hypertension (144 [30%]), and decreased appetite (127 [27%]) for sorafenib. INTERPRETATION: Lenvatinib was non-inferior to sorafenib in overall survival in untreated advanced hepatocellular carcinoma. The safety and tolerability profiles of lenvatinib were consistent with those previously observed. FUNDING: Eisai Inc.",
+   "intervention_arm": "lenvatinib",
+   "control_arm": "sorafenib",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_39282897",
+   "pmid": "39282897",
+   "label": "Wolchok 2025",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Previous results from this trial showed longer overall survival after treatment with nivolumab plus ipilimumab or with nivolumab monotherapy than with ipilimumab monotherapy in patients with advanced melanoma. Given that patients with advanced melanoma are living longer than 7.5 years, longer-term data were needed to address new clinically relevant questions. METHODS: We randomly assigned patients with previously untreated advanced melanoma, in a 1:1:1 ratio, to one of the following regimens: nivolumab (1 mg per kilogram of body weight) plus ipilimumab (3 mg per kilogram) every 3 weeks for four doses, followed by nivolumab (3 mg per kilogram) every 2 weeks; nivolumab (3 mg per kilogram) every 2 weeks plus placebo; or ipilimumab (3 mg per kilogram) every 3 weeks for four doses plus placebo. Treatment was continued until the occurrence of disease progression, unacceptable toxic effects, or withdrawal of consent. Randomization was stratified according to BRAF mutation status, metastasis stage, and programmed death ligand 1 expression. Here, we report the final, 10-year results of this trial, including results for overall survival and melanoma-specific survival, as well as durability of response. RESULTS: With a minimum follow-up of 10 years, median overall survival was 71.9 months with nivolumab plus ipilimumab, 36.9 months with nivolumab, and 19.9 months with ipilimumab. The hazard ratio for death was 0.53 (95% confidence interval [CI], 0.44 to 0.65) for nivolumab plus ipilimumab as compared with ipilimumab and was 0.63 (95% CI, 0.52 to 0.76) for nivolumab as compared with ipilimumab. Median melanoma-specific survival was more than 120 months with nivolumab plus ipilimumab (not reached, with 37% of the patients alive at the end of the trial), 49.4 months with nivolumab, and 21.9 months with ipilimumab. Among patients who had been alive and progression-free at 3 years, 10-year melanoma-specific survival was 96% with nivolumab plus ipilimumab, 97% with nivolumab, and 88% with ipilimumab. CONCLUSIONS: The final trial results showed a continued, ongoing survival benefit with nivolumab plus ipilimumab and with nivolumab monotherapy, as compared with ipilimumab monotherapy, in patients with advanced melanoma. (Funded by Bristol Myers Squibb and others; CheckMate 067 ClinicalTrials.gov number, NCT01844505.).",
+   "intervention_arm": "nivolumab plus ipilimumab",
+   "control_arm": "ipilimumab",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_33882206",
+   "pmid": "33882206",
+   "label": "Bardia 2021",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Patients with metastatic triple-negative breast cancer have a poor prognosis. Sacituzumab govitecan is an antibody-drug conjugate composed of an antibody targeting the human trophoblast cell-surface antigen 2 (Trop-2), which is expressed in the majority of breast cancers, coupled to SN-38 (topoisomerase I inhibitor) through a proprietary hydrolyzable linker. METHODS: In this randomized, phase 3 trial, we evaluated sacituzumab govitecan as compared with single-agent chemotherapy of the physician's choice (eribulin, vinorelbine, capecitabine, or gemcitabine) in patients with relapsed or refractory metastatic triple-negative breast cancer. The primary end point was progression-free survival (as determined by blinded independent central review) among patients without brain metastases. RESULTS: A total of 468 patients without brain metastases were randomly assigned to receive sacituzumab govitecan (235 patients) or chemotherapy (233 patients). The median age was 54 years; all the patients had previous use of taxanes. The median progression-free survival was 5.6 months (95% confidence interval [CI], 4.3 to 6.3; 166 events) with sacituzumab govitecan and 1.7 months (95% CI, 1.5 to 2.6; 150 events) with chemotherapy (hazard ratio for disease progression or death, 0.41; 95% CI, 0.32 to 0.52; P<0.001). The median overall survival was 12.1 months (95% CI, 10.7 to 14.0) with sacituzumab govitecan and 6.7 months (95% CI, 5.8 to 7.7) with chemotherapy (hazard ratio for death, 0.48; 95% CI, 0.38 to 0.59; P<0.001). The percentage of patients with an objective response was 35% with sacituzumab govitecan and 5% with chemotherapy. The incidences of key treatment-related adverse events of grade 3 or higher were neutropenia (51% with sacituzumab govitecan and 33% with chemotherapy), leukopenia (10% and 5%), diarrhea (10% and <1%), anemia (8% and 5%), and febrile neutropenia (6% and 2%). There were three deaths owing to adverse events in each group; no deaths were considered to be related to sacituzumab govitecan treatment. CONCLUSIONS: Progression-free and overall survival were significantly longer with sacituzumab govitecan than with single-agent chemotherapy among patients with metastatic triple-negative breast cancer. Myelosuppression and diarrhea were more frequent with sacituzumab govitecan. (Funded by Immunomedics; ASCENT ClinicalTrials.gov number, NCT02574455; EudraCT number, 2017-003019-21.).",
+   "intervention_arm": "sacituzumab govitecan",
+   "control_arm": "single-agent chemotherapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_36972026",
+   "pmid": "36972026",
+   "label": "Mirza 2023",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Dostarlimab is an immune-checkpoint inhibitor that targets the programmed cell death 1 receptor. The combination of chemotherapy and immunotherapy may have synergistic effects in the treatment of endometrial cancer. METHODS: We conducted a phase 3, global, double-blind, randomized, placebo-controlled trial. Eligible patients with primary advanced stage III or IV or first recurrent endometrial cancer were randomly assigned in a 1:1 ratio to receive either dostarlimab (500 mg) or placebo, plus carboplatin (area under the concentration-time curve, 5 mg per milliliter per minute) and paclitaxel (175 mg per square meter of body-surface area), every 3 weeks (six cycles), followed by dostarlimab (1000 mg) or placebo every 6 weeks for up to 3 years. The primary end points were progression-free survival as assessed by the investigator according to Response Evaluation Criteria in Solid Tumors (RECIST), version 1.1, and overall survival. Safety was also assessed. RESULTS: Of the 494 patients who underwent randomization, 118 (23.9%) had mismatch repair-deficient (dMMR), microsatellite instability-high (MSI-H) tumors. In the dMMR-MSI-H population, estimated progression-free survival at 24 months was 61.4% (95% confidence interval [CI], 46.3 to 73.4) in the dostarlimab group and 15.7% (95% CI, 7.2 to 27.0) in the placebo group (hazard ratio for progression or death, 0.28; 95% CI, 0.16 to 0.50; P<0.001). In the overall population, progression-free survival at 24 months was 36.1% (95% CI, 29.3 to 42.9) in the dostarlimab group and 18.1% (95% CI, 13.0 to 23.9) in the placebo group (hazard ratio, 0.64; 95% CI, 0.51 to 0.80; P<0.001). Overall survival at 24 months was 71.3% (95% CI, 64.5 to 77.1) with dostarlimab and 56.0% (95% CI, 48.9 to 62.5) with placebo (hazard ratio for death, 0.64; 95% CI, 0.46 to 0.87). The most common adverse events that occurred or worsened during treatment were nausea (53.9% of the patients in the dostarlimab group and 45.9% of those in the placebo group), alopecia (53.5% and 50.0%), and fatigue (51.9% and 54.5%). Severe and serious adverse events were more frequent in the dostarlimab group than in the placebo group. CONCLUSIONS: Dostarlimab plus carboplatin-paclitaxel significantly increased progression-free survival among patients with primary advanced or recurrent endometrial cancer, with a substantial benefit in the dMMR-MSI-H population. (Funded by GSK; RUBY ClinicalTrials.gov number, NCT03981796.).",
+   "intervention_arm": "dostarlimab",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_34534429",
+   "pmid": "34534429",
+   "label": "Colombo 2021",
+   "topic": "cross-domain/oncology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Pembrolizumab has efficacy in programmed death ligand 1 (PD-L1)-positive metastatic or unresectable cervical cancer that has progressed during chemotherapy. We assessed the relative benefit of adding pembrolizumab to chemotherapy with or without bevacizumab. METHODS: In a double-blind, phase 3 trial, we randomly assigned patients with persistent, recurrent, or metastatic cervical cancer in a 1:1 ratio to receive pembrolizumab (200 mg) or placebo every 3 weeks for up to 35 cycles plus platinum-based chemotherapy and, per investigator discretion, bevacizumab. The dual primary end points were progression-free survival and overall survival, each tested sequentially in patients with a PD-L1 combined positive score of 1 or more, in the intention-to-treat population, and in patients with a PD-L1 combined positive score of 10 or more. The combined positive score is defined as the number of PD-L1-staining cells divided by the total number of viable tumor cells, multiplied by 100. All results are from the protocol-specified first interim analysis. RESULTS: In 548 patients with a PD-L1 combined positive score of 1 or more, median progression-free survival was 10.4 months in the pembrolizumab group and 8.2 months in the placebo group (hazard ratio for disease progression or death, 0.62; 95% confidence interval [CI], 0.50 to 0.77; P<0.001). In 617 patients in the intention-to-treat population, progression-free survival was 10.4 months and 8.2 months, respectively (hazard ratio, 0.65; 95% CI, 0.53 to 0.79; P<0.001). In 317 patients with a PD-L1 combined positive score of 10 or more, progression-free survival was 10.4 months and 8.1 months, respectively (hazard ratio, 0.58; 95% CI, 0.44 to 0.77; P<0.001). Overall survival at 24 months was 53.0% in the pembrolizumab group and 41.7% in the placebo group (hazard ratio for death, 0.64; 95% CI, 0.50 to 0.81; P<0.001), 50.4% and 40.4% (hazard ratio, 0.67; 95% CI, 0.54 to 0.84; P<0.001), and 54.4% and 44.6% (hazard ratio, 0.61; 95% CI, 0.44 to 0.84; P\u2009=\u20090.001), respectively. The most common grade 3 to 5 adverse events were anemia (30.3% in the pembrolizumab group and 26.9% in the placebo group) and neutropenia (12.4% and 9.7%, respectively). CONCLUSIONS: Progression-free and overall survival were significantly longer with pembrolizumab than with placebo among patients with persistent, recurrent, or metastatic cervical cancer who were also receiving chemotherapy with or without bevacizumab. (Funded by Merck Sharp and Dohme; KEYNOTE-826 ClinicalTrials.gov number, NCT03635567.).",
+   "intervention_arm": "pembrolizumab",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_41201837",
+   "pmid": "41201837",
+   "label": "Lok 2026",
+   "topic": "cross-domain/stroke_neuro",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Cardiovascular disease is the leading cause of death in patients receiving hemodialysis, yet effective preventive therapies remain limited. Supplementation with n-3 polyunsaturated fatty acids, especially eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA), may have cardiovascular benefits in the general population, but efficacy among patients receiving hemodialysis is uncertain. METHODS: In a double-blind, randomized, placebo-controlled trial conducted at 26 sites in Canada and Australia, we assigned adult patients receiving maintenance hemodialysis to daily supplementation with fish oil (4 g of n-3 polyunsaturated fatty acids [1.6 g of EPA and 0.8 g of DHA]) or corn-oil placebo. The primary end point was a composite of all serious cardiovascular events including sudden and nonsudden cardiac death, fatal and nonfatal myocardial infarction, peripheral vascular disease leading to amputation, and fatal and nonfatal stroke. Secondary end points included extension of the primary end point to include noncardiac causes of death, the individual components of the primary end point, and a first cardiovascular event or death from any cause. RESULTS: Between November 28, 2013, and July 22, 2019, a total of 1228 participants underwent randomization; 610 were assigned to the fish-oil group and 618 to the placebo group. During 3.5 years of follow-up, the rate of serious cardiovascular events was significantly lower in the fish-oil group than in the placebo group (0.31 vs. 0.61 per 1000 patient-days; hazard ratio, 0.57; 95% confidence interval [CI], 0.47 to 0.70; P<0.001). The rate of the extended primary end point that included noncardiac causes of death appeared to be lower in the fish-oil group than in the placebo group, with a hazard ratio of 0.77 (95% CI, 0.65 to 0.90). The hazard ratio for cardiac death was 0.55 (95% CI, 0.40 to 0.75); for fatal and nonfatal myocardial infarction, 0.56 (95% CI, 0.40 to 0.80); for peripheral vascular disease leading to amputation, 0.57 (95% CI, 0.38 to 0.86); for fatal and nonfatal stroke, 0.37 (95% CI, 0.18 to 0.76); and for a first cardiovascular event or death from any cause, 0.73 (95% CI, 0.61 to 0.87). Adherence to the trial regimen and the incidence of adverse events did not differ meaningfully between the groups. CONCLUSIONS: The rate of serious cardiovascular events among participants receiving maintenance hemodialysis was lower with daily supplementation with n-3 fatty acids than with placebo. (Supported by the Heart and Stroke Foundation of Canada and others; PISCES ClinicalTrials.gov number, ISRCTN00691795.).",
+   "intervention_arm": "fish-oil",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_32865380",
+   "pmid": "32865380",
+   "label": "Nidorf 2020",
+   "topic": "cross-domain/stroke_neuro",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Evidence from a recent trial has shown that the antiinflammatory effects of colchicine reduce the risk of cardiovascular events in patients with recent myocardial infarction, but evidence of such a risk reduction in patients with chronic coronary disease is limited. METHODS: In a randomized, controlled, double-blind trial, we assigned patients with chronic coronary disease to receive 0.5 mg of colchicine once daily or matching placebo. The primary end point was a composite of cardiovascular death, spontaneous (nonprocedural) myocardial infarction, ischemic stroke, or ischemia-driven coronary revascularization. The key secondary end point was a composite of cardiovascular death, spontaneous myocardial infarction, or ischemic stroke. RESULTS: A total of 5522 patients underwent randomization; 2762 were assigned to the colchicine group and 2760 to the placebo group. The median duration of follow-up was 28.6 months. A primary end-point event occurred in 187 patients (6.8%) in the colchicine group and in 264 patients (9.6%) in the placebo group (incidence, 2.5 vs. 3.6 events per 100 person-years; hazard ratio, 0.69; 95% confidence interval [CI], 0.57 to 0.83; P<0.001). A key secondary end-point event occurred in 115 patients (4.2%) in the colchicine group and in 157 patients (5.7%) in the placebo group (incidence, 1.5 vs. 2.1 events per 100 person-years; hazard ratio, 0.72; 95% CI, 0.57 to 0.92; P\u2009=\u20090.007). The incidence rates of spontaneous myocardial infarction or ischemia-driven coronary revascularization (composite end point), cardiovascular death or spontaneous myocardial infarction (composite end point), ischemia-driven coronary revascularization, and spontaneous myocardial infarction were also significantly lower with colchicine than with placebo. The incidence of death from noncardiovascular causes was higher in the colchicine group than in the placebo group (incidence, 0.7 vs. 0.5 events per 100 person-years; hazard ratio, 1.51; 95% CI, 0.99 to 2.31). CONCLUSIONS: In a randomized trial involving patients with chronic coronary disease, the risk of cardiovascular events was significantly lower among those who received 0.5 mg of colchicine once daily than among those who received placebo. (Funded by the National Health Medical Research Council of Australia and others; LoDoCo2 Australian New Zealand Clinical Trials Registry number, ACTRN12614000093684.).",
+   "intervention_arm": "colchicine",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_39908448",
+   "pmid": "39908448",
+   "label": "Goyal 2025",
+   "topic": "cross-domain/stroke_neuro",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Whether the large effect size of endovascular thrombectomy (EVT) for stroke due to large-vessel occlusion applies to stroke due to medium-vessel occlusion is unclear. METHODS: In a multicenter, prospective, randomized, open-label trial with blinded outcome evaluation, we assigned patients with acute ischemic stroke due to medium-vessel occlusion who presented within 12 hours from the time that they were last known to be well and who had favorable baseline noninvasive brain imaging to receive EVT plus usual care or usual care alone. The primary outcome was the modified Rankin scale score (range, 0 [no symptoms] to 6 [death]) at 90 days, reported as the percentage of patients with a score of 0 or 1. RESULTS: A total of 530 patients from five countries were enrolled between April 2022 and June 2024, with 255 patients assigned to the EVT group and 275 to the usual-care group. Most patients (84.7%) had primary occlusions in a middle-cerebral-artery branch. A modified Rankin scale score of 0 or 1 at 90 days occurred in 106 of 255 patients (41.6%) in the EVT group and in 118 of 274 (43.1%) in the usual-care group (adjusted rate ratio, 0.95; 95% confidence interval [CI], 0.79 to 1.15; P\u2009=\u20090.61). Mortality at 90 days was 13.3% in the EVT group and 8.4% in the usual-care group (adjusted hazard ratio, 1.82; 95% CI, 1.06 to 3.12). Symptomatic intracranial hemorrhage occurred in 14 of 257 patients (5.4%) in the EVT group and in 6 of 272 (2.2%) in the usual-care group. CONCLUSIONS: Endovascular treatment for acute ischemic stroke due to medium-vessel occlusion within 12 hours did not lead to better outcomes at 90 days than usual care. (Funded by the Canadian Institutes for Health Research and Medtronic; ESCAPE-MeVO ClinicalTrials.gov number, NCT05151172.).",
+   "intervention_arm": "EVT plus usual care",
+   "control_arm": "usual care alone",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_30874766",
+   "pmid": "30874766",
+   "label": "Packer 2019",
+   "topic": "cross-domain/stroke_neuro",
+   "class": "under_determined",
+   "abstract": "IMPORTANCE: Catheter ablation is effective in restoring sinus rhythm in atrial fibrillation (AF), but its effects on long-term mortality and stroke risk are uncertain. OBJECTIVE: To determine whether catheter ablation is more effective than conventional medical therapy for improving outcomes in AF. DESIGN, SETTING, AND PARTICIPANTS: The Catheter Ablation vs Antiarrhythmic Drug Therapy for Atrial Fibrillation trial is an investigator-initiated, open-label, multicenter, randomized trial involving 126 centers in 10 countries. A total of 2204 symptomatic patients with AF aged 65 years and older or younger than 65 years with 1 or more risk factors for stroke were enrolled from November 2009 to April 2016, with follow-up through December 31, 2017. INTERVENTIONS: The catheter ablation group (n\u2009=\u20091108) underwent pulmonary vein isolation, with additional ablative procedures at the discretion of site investigators. The drug therapy group (n\u2009=\u20091096) received standard rhythm and/or rate control drugs guided by contemporaneous guidelines. MAIN OUTCOMES AND MEASURES: The primary end point was a composite of death, disabling stroke, serious bleeding, or cardiac arrest. Among 13 prespecified secondary end points, 3 are included in this report: all-cause mortality; total mortality or cardiovascular hospitalization; and AF recurrence. RESULTS: Of the 2204 patients randomized (median age, 68 years; 37.2% female; 42.9% had paroxysmal AF and 57.1% had persistent AF), 89.3% completed the trial. Of the patients assigned to catheter ablation, 1006 (90.8%) underwent the procedure. Of the patients assigned to drug therapy, 301 (27.5%) ultimately received catheter ablation. In the intention-to-treat analysis, over a median follow-up of 48.5 months, the primary end point occurred in 8.0% (n\u2009=\u200989) of patients in the ablation group vs 9.2% (n\u2009=\u2009101) of patients in the drug therapy group (hazard ratio [HR], 0.86 [95% CI, 0.65-1.15]; P\u2009=\u2009.30). Among the secondary end points, outcomes in the ablation group vs the drug therapy group, respectively, were 5.2% vs 6.1% for all-cause mortality (HR, 0.85 [95% CI, 0.60-1.21]; P\u2009=\u2009.38), 51.7% vs 58.1% for death or cardiovascular hospitalization (HR, 0.83 [95% CI, 0.74-0.93]; P\u2009=\u2009.001), and 49.9% vs 69.5% for AF recurrence (HR, 0.52 [95% CI, 0.45-0.60]; P\u2009<\u2009.001). CONCLUSIONS AND RELEVANCE: Among patients with AF, the strategy of catheter ablation, compared with medical therapy, did not significantly reduce the primary composite end point of death, disabling stroke, serious bleeding, or cardiac arrest. However, the estimated treatment effect of catheter ablation was affected by lower-than-expected event rates and treatment crossovers, which should be considered in interpreting the results of the trial. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT00911508.",
+   "intervention_arm": "catheter ablation",
+   "control_arm": "drug therapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_32586585",
+   "pmid": "32586585",
+   "label": "Osmancik 2020",
+   "topic": "cross-domain/stroke_neuro",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Percutaneous left atrial appendage closure (LAAC) is noninferior to vitamin K antagonists (VKAs) for preventing atrial fibrillation (AF)-related stroke. However, direct oral anticoagulants (DOACs) have an improved safety profile over VKAs, and their effect on cardiovascular and neurological outcomes relative to LAAC is unknown. OBJECTIVES: This study sought to compare DOACs with LAAC in high-risk patients with AF. METHODS: Left Atrial Appendage Closure vs. Novel Anticoagulation Agents in Atrial Fibrillation (PRAGUE-17) was a multicenter, randomized, noninferiority trial comparing LAAC with DOACs. Patients were eligible to be enrolled if they had nonvalvular AF; were indicated for oral anticoagulation (OAC); and had a history of bleeding requiring intervention or hospitalization, a history of a cardioembolic event while taking an OAC, and/or a CHA2DS2-VASc of\u00a0\u22653 and HAS-BLED of >2. Patients were randomized to receive LAAC or DOAC. The primary composite outcome was stroke, transient ischemic attack, systemic embolism, cardiovascular death, major or nonmajor clinically relevant bleeding, or procedure-/device-related complications. The primary analysis was by modified intention to treat. RESULTS: A high-risk patient cohort (CHA2DS2-VASc: 4.7 \u00b1 1.5) was randomized to receive LAAC (n\u00a0=\u00a0201) or DOAC (n\u00a0=\u00a0201). LAAC was successful in 181 of 201 (90.0%) patients. In the DOAC group, apixaban was most frequently used (192 of 201; 95.5%). At a median 19.9\u00a0months of follow-up, the annual rates of the primary outcome were 10.99% with LAAC and 13.42% with DOAC (subdistribution hazard ratio [sHR]: 0.84; 95% confidence interval [CI]: 0.53 to 1.31; p\u00a0=\u00a00.44; p\u00a0=\u00a00.004 for noninferiority). There were no differences between groups for the components of the composite endpoint: all-stroke/TIA (sHR: 1.00; 95%\u00a0CI: 0.40 to 2.51), clinically significant bleeding (sHR: 0.81; 95%\u00a0CI: 0.44 to 1.52), and cardiovascular death (sHR: 0.75; 95%\u00a0CI: 0.34 to 1.62). Major LAAC-related complications occurred in 9 (4.5%) patients. CONCLUSIONS: Among patients at high risk for stroke and increased risk of bleeding, LAAC was noninferior to DOAC in preventing major AF-related cardiovascular, neurological, and bleeding events. (Left Atrial Appendage Closure vs. Novel\u00a0Anticoagulation Agents in Atrial Fibrillation [PRAGUE-17]; NCT02426944).",
+   "intervention_arm": "LAAC",
+   "control_arm": "DOAC",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_40098564",
+   "pmid": "40098564",
+   "label": "Jabaudon 2025",
+   "topic": "cross-domain/respiratory",
+   "class": "under_determined",
+   "abstract": "IMPORTANCE: Whether the use of inhaled or intravenous sedation affects outcomes differentially in mechanically ventilated adults with acute respiratory distress syndrome (ARDS) is unknown. OBJECTIVE: To determine the efficacy and safety of inhaled sevoflurane compared with intravenous propofol for sedation in patients with ARDS. DESIGN, SETTING, AND PARTICIPANTS: Phase 3 randomized, open-label, assessor-blinded clinical trial conducted from May 2020 to October 2023 with 90-day follow-up. Adults with early moderate to severe ARDS (defined by a ratio of Pao2 to the fraction of inspired oxygen of <150 mm Hg with a positive end-expiratory pressure of \u22658 cm H2O) were enrolled in 37 French intensive care units. INTERVENTIONS: Patients were randomized to a strategy of inhaled sedation with sevoflurane (intervention group) or to a strategy of intravenous sedation with propofol (control group) for up to 7 days. MAIN OUTCOMES AND MEASURES: The primary end point was the number of ventilator-free days at 28 days; the key secondary end point was 90-day survival. RESULTS: Of 687 patients enrolled (mean [SD] age, 65 [12] years; 30% female), 346 were randomized to sevoflurane and 341 to propofol. The median total duration of sedation was 7 days (IQR, 4 to 7) in both groups. The number of ventilator-free days through day 28 was 0.0 days (IQR, 0.0 to 11.9) in the sevoflurane group and 0.0 days (IQR, 0.0 to 18.7) in the propofol group (median difference, -2.1 [95% CI, -3.6 to -0.7]; standardized hazard ratio, 0.76 [95% CI, 0.50 to 0.97]). The 90-day survival rates were 47.1% and 55.7% in the sevoflurane and propofol groups, respectively (hazard ratio, 1.31 [95% CI, 1.05 to 1.62]). Among 4 secondary outcomes, sevoflurane was associated with higher 7-day mortality (19.4% vs 13.5%, respectively; relative risk, 1.44 [95% CI, 1.02 to 2.03]) and fewer intensive care unit-free days through day 28 (median, 0.0 [IQR, 0.0 to 6.0] vs 0.0 [IQR, 0.0 to 15.0]; median difference, -2.5 [95% CI, -3.7 to -1.4]) compared with propofol. CONCLUSIONS AND RELEVANCE: Among patients with moderate to severe ARDS, inhaled sedation with sevoflurane resulted in fewer ventilator-free days at day 28 and lower 90-day survival than sedation with propofol. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT04235608.",
+   "intervention_arm": "sevoflurane",
+   "control_arm": "propofol",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_33476593",
+   "pmid": "33476593",
+   "label": "Paz-Ares 2021",
+   "topic": "cross-domain/infectious",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: First-line nivolumab plus ipilimumab has shown improved overall survival in patients with advanced non-small-cell lung cancer (NSCLC). We aimed to investigate whether the addition of a limited course (two cycles) of chemotherapy to this combination would further enhance the clinical benefit. METHODS: This randomised, open-label, phase 3 trial was done at 103 hospitals in 19 countries. Eligible patients were aged 18 years or older with treatment-naive, histologically confirmed stage IV or recurrent NSCLC, and an Eastern Cooperative Oncology Group performance status of 0-1. Patients were randomly assigned (1:1) by an interactive web response system via permuted blocks (block size of four) to nivolumab (360 mg intravenously every 3 weeks) plus ipilimumab (1 mg/kg intravenously every 6 weeks) combined with histology-based, platinum doublet chemotherapy (intravenously every 3 weeks for two cycles; experimental group), or chemotherapy alone (every 3 weeks for four cycles; control group). Randomisation was stratified by tumour histology, sex, and PD-L1 expression. The primary endpoint was overall survival in all randomly assigned patients. Safety was analysed in all treated patients. Results reported here are from a pre-planned interim analysis (when the study met its primary endpoint) and an exploratory longer-term follow-up analysis. This study is active but no longer recruiting patients, and is registered with ClinicalTrials.gov, number NCT03215706. FINDINGS: Between Aug 24, 2017, and Jan 30, 2019, 1150 patients were enrolled and 719 (62\u00b75%) randomly assigned to nivolumab plus ipilimumab with two cycles of chemotherapy (n=361 [50%]) or four cycles of chemotherapy alone (n=358 [50%]). At the pre-planned interim analysis (median follow-up 9\u00b77 months [IQR 6\u00b74-12\u00b78]), overall survival in all randomly assigned patients was significantly longer in the experimental group than in the control group (median 14\u00b71 months [95% CI 13\u00b72-16\u00b72] vs 10\u00b77 months [9\u00b75-12\u00b74]; hazard ratio [HR] 0\u00b769 [96\u00b771% CI 0\u00b755-0\u00b787]; p=0\u00b700065). With 3\u00b75 months longer median follow-up (median 13\u00b72 months [IQR 6\u00b74-17\u00b70]), median overall survival was 15\u00b76 months (95% CI 13\u00b79-20\u00b70) in the experimental group versus 10\u00b79 months (9\u00b75-12\u00b76) in the control group (HR 0\u00b766 [95% CI 0\u00b755-0\u00b780]). The most common grade 3-4 treatment-related adverse events were neutropenia (in 24 [7%] patients in the experimental group vs 32 [9%] in the control group), anaemia (21 [6%] vs 50 [14%]), diarrhoea (14 [4%] vs two [1%]), increased lipase (22 [6%] vs three [1%]), and asthenia (tjree [1%] vs eight [2%]). Serious treatment-related adverse events of any grade occurred in 106 (30%) patients in the experimental group and 62 (18%) in the control group. Seven (2%) deaths in the experimental group (acute kidney failure, diarrhoea, hepatotoxicity, hepatitis, pneumonitis, sepsis with acute renal insufficiency, and thrombocytopenia; one patient each) and six (2%) deaths in the control group (anaemia, febrile neutropenia, pancytopenia, pulmonary sepsis, respiratory failure, and sepsis; one patient each) were treatment related. INTERPRETATION: Nivolumab plus ipilimumab with two cycles of chemotherapy provided a significant improvement in overall survival versus chemotherapy alone and had a favourable risk-benefit profile. These data support this regimen as a new first-line treatment option for patients with advanced NSCLC. FUNDING: Bristol Myers Squibb.",
+   "intervention_arm": "nivolumab plus ipilimumab with two cycles of chemotherapy",
+   "control_arm": "chemotherapy alone",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_40473449",
+   "pmid": "40473449",
+   "label": "Paz-Ares 2025",
+   "topic": "cross-domain/respiratory",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Despite improved efficacy with first-line immune checkpoint inhibitors plus platinum-based chemotherapy for extensive-stage small-cell lung cancer (ES-SCLC), survival remains poor. In this study, we aimed to compare lurbinectedin plus atezolizumab and atezolizumab alone as maintenance therapies in patients with ES-SCLC without progression after induction therapy with atezolizumab, carboplatin, and etoposide. METHODS: IMforte was a randomised, open-label, phase 3 trial done at 96 hospitals and medical centres in 13 countries (Belgium, Germany, Greece, Hungary, Italy, Mexico, Poland, South Korea, Spain, Taiwan, T\u00fcrkiye, the UK, and the USA). Eligible patients were aged 18 years or older with treatment-naive ES-SCLC. Patients received four 21-day cycles of induction treatment (atezolizumab, carboplatin, and etoposide). After completing induction treatment, eligible patients without disease progression were randomly assigned (1:1) using permuted blocks (Interactive Voice/Web Response System) to receive maintenance treatment intravenously every 3 weeks with lurbinectedin (3\u00b72 mg/m2; with granulocyte colony-stimulating factor prophylaxis) plus atezolizumab (1200 mg) or atezolizumab (1200 mg). The two primary endpoints were independent review facility-assessed (IRF) progression-free survival and overall survival, measured from randomisation into the maintenance phase. Efficacy endpoints were assessed in the full analysis set, which included all patients who were randomly assigned to maintenance phase treatment, regardless of whether they received their assigned study treatment. Safety was assessed in all patients who received at least one dose of lurbinectedin or atezolizumab, and was analysed according to the treatment received. This study is registered with ClinicalTrials.gov, NCT05091567, and is closed for recruitment. FINDINGS: Between Nov 17, 2021, and Jan 11, 2024, 895 patients were screened for enrolment, of whom 660 (74%) were enrolled into the induction phase. Between May 24, 2022, and April 30, 2024, 483 (73%) of 660 patients entered the maintenance phase and were randomly assigned to lurbinectedin plus atezolizumab (n=242) or atezolizumab (n=241). At the data cutoff (July 29, 2024), IRF progression-free survival was longer in the lurbinectedin plus atezolizumab group than the atezolizumab group (stratified hazard ratio [HR] 0\u00b754 [95% CI 0\u00b743-0\u00b767]; p<0\u00b70001), as was overall survival (stratified HR 0\u00b773 [0\u00b757-0\u00b795]; p=0\u00b7017). 92 (38%) of 242 patients in the lurbinectedin plus atezolizumab group and 53 (22%) of 240 patients in the atezolizumab group had grade 3-4 adverse events. The most common grade 3-4 events in the lurbinectedin plus atezolizumab group were anaemia (20 [8%] of 242 patients), decreased neutrophil count (18 [7%] patients), and decreased platelet count (18 [7%] patients) and the most common events in the atezolizumab group were hyponatremia (five [2%] of 240 patients), dyspnoea (four [2%] patients), and pneumonia (four [2%] patients). Grade 5 adverse events occurred in 12 (5%) of 242 patients in the lurbinectedin plus atezolizumab group and six (3%) of 240 patients in the atezolizumab group. The incidence of myelosuppressive toxicities (eg, neutropenia and leukopenia) was higher in the lurbinectedin plus atezolizumab group than the atezolizumab group. INTERPRETATION: IRF progression-free survival and overall survival were longer in the lurbinectedin plus atezolizumab group than the atezolizumab group for patients with ES-SCLC, albeit with a higher incidence of adverse events. Lurbinectedin plus atezolizumab represents a novel therapeutic option for first-line maintenance treatment in this setting. FUNDING: F Hoffmann-La Roche and Jazz Pharmaceuticals.",
+   "intervention_arm": "lurbinectedin plus atezolizumab",
+   "control_arm": "atezolizumab",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_37116523",
+   "pmid": "37116523",
+   "label": "Erba 2023",
+   "topic": "cross-domain/respiratory",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Patients with acute myeloid leukaemia (AML) positive for internal tandem duplication (ITD) mutations of FLT3 have poor outcomes. Quizartinib, an oral, highly potent, selective, type 2 FLT3 inhibitor, plus chemotherapy showed antitumour activity with an acceptable safety profile in patients with FLT3-ITD-positive newly diagnosed AML. The aim of the study was to compare the effect of quizartinib versus placebo on overall survival in patients with FLT3-ITD-positive newly diagnosed AML aged 18-75 years. METHODS: We conducted a randomised, double-blind, placebo-controlled, phase 3 trial comparing quizartinib and placebo in combination with chemotherapy in induction and consolidation, followed by quizartinib or placebo single-agent continuation, in patients with FLT3-ITD-positive newly diagnosed AML at 193 hospitals and clinics in 26 countries in Europe; North America; and Asia, Australia, and South America. Patients aged 18-75 years were eligible. Patients were randomly assigned (1:1) to the quizartinib group or the placebo group by an independent biostatistician through an interactive web and voice response system, stratified by region, age, and white blood cell count at diagnosis. Patients, investigators, funders, and contract research organisations were masked to treatments assigned. Induction therapy comprised a standard 7\u2009+\u20093 induction regimen of cytarabine 100 mg/m2 per day (or 200 mg/m2 per day allowed if institutional or local standard) by continuous intravenous infusion from day 1 to day 7 and anthracycline (daunorubicin 60 mg/m2 per day or idarubicin 12 mg/m2 per day) by intravenous infusion on days 1, 2, and 3, then quizartinib 40 mg orally or placebo once per day, starting on day 8, for 14 days. Patients with complete remission or complete remission with incomplete neutrophil or platelet recovery received standard consolidation with high-dose cytarabine plus quizartinib (40 mg per day orally) or placebo, allogeneic haematopoietic cell transplantation (allo-HCT), or both as consolidation therapy, followed by continuation of single-agent quizartinib or placebo for up to 3 years. The primary outcome was overall survival, defined as time from randomisation until death from any cause and assessed in the intention-to-treat population. Safety was evaluated in all patients who received at least one dose of quizartinib or placebo. This study is registered with ClinicalTrials.gov (NCT02668653). FINDINGS: Between Sept 27, 2016, and Aug 14, 2019, 3468 patients with AML were screened and 539 patients (294 [55%] male patients and 245 [45%] female patients) with FLT3-ITD-positive AML were included and randomly assigned to the quizartinib group (n=268) or placebo group (n=271). 148 (55%) of 268 patients in the quizartinib group and 168 (62%) of 271 patients in the placebo group discontinued the study, primarily because of death (133 [90%] of 148 in the quizartinib group vs 158 [94%] of 168 in the placebo group) or withdrawal of consent (13 [9%] of 148 in the quizartinib group vs 9 [5%] of 168 in the placebo group). Median age was 56 years (range 20-75, IQR 46\u00b70-65\u00b70). At a median follow-up of 39\u00b72 months (IQR 31\u00b79-45\u00b78), median overall survival was 31\u00b79 months (95% CI 21\u00b70-not estimable) for quizartinib versus 15\u00b71 months (13\u00b72-26\u00b72) for placebo (hazard ratio 0\u00b778, 95% CI 0\u00b762-0\u00b798, p=0\u00b7032). Similar proportions of patients in the quizartinib and placebo groups had at least one adverse event (264 [100%] of 265 in the quizartinib group and 265 [99%] of 268 in the placebo group) and one grade 3 or higher adverse event (244 [92%] of 265 in the quizartinib group and 240 [90%] of 268 in the placebo group). The most common grade 3 or 4 adverse events were febrile neutropenia, hypokalaemia, and pneumonia in both groups and neutropenia in the quizartinib group. INTERPRETATION: The addition of quizartinib to standard chemotherapy with or without allo-HCT, followed by continuation monotherapy for up to 3 years, resulted in improved overall survival in adults aged 18-75 years with FLT3-ITD-positive newly diagnosed AML. Based on the results from the QuANTUM-First trial, quizartinib provides a new, effective, and generally well tolerated treatment option for adult patients with FLT3-ITD-positive newly diagnosed AML. FUNDING: Daiichi Sankyo.",
+   "intervention_arm": "quizartinib",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_31733140",
+   "pmid": "31733140",
+   "label": "Tardif 2019",
+   "topic": "cross-domain/respiratory",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Experimental and clinical evidence supports the role of inflammation in atherosclerosis and its complications. Colchicine is an orally administered, potent antiinflammatory medication that is indicated for the treatment of gout and pericarditis. METHODS: We performed a randomized, double-blind trial involving patients recruited within 30 days after a myocardial infarction. The patients were randomly assigned to receive either low-dose colchicine (0.5 mg once daily) or placebo. The primary efficacy end point was a composite of death from cardiovascular causes, resuscitated cardiac arrest, myocardial infarction, stroke, or urgent hospitalization for angina leading to coronary revascularization. The components of the primary end point and safety were also assessed. RESULTS: A total of 4745 patients were enrolled; 2366 patients were assigned to the colchicine group, and 2379 to the placebo group. Patients were followed for a median of 22.6 months. The primary end point occurred in 5.5% of the patients in the colchicine group, as compared with 7.1% of those in the placebo group (hazard ratio, 0.77; 95% confidence interval [CI], 0.61 to 0.96; P\u2009=\u20090.02). The hazard ratios were 0.84 (95% CI, 0.46 to 1.52) for death from cardiovascular causes, 0.83 (95% CI, 0.25 to 2.73) for resuscitated cardiac arrest, 0.91 (95% CI, 0.68 to 1.21) for myocardial infarction, 0.26 (95% CI, 0.10 to 0.70) for stroke, and 0.50 (95% CI, 0.31 to 0.81) for urgent hospitalization for angina leading to coronary revascularization. Diarrhea was reported in 9.7% of the patients in the colchicine group and in 8.9% of those in the placebo group (P\u2009=\u20090.35). Pneumonia was reported as a serious adverse event in 0.9% of the patients in the colchicine group and in 0.4% of those in the placebo group (P\u2009=\u20090.03). CONCLUSIONS: Among patients with a recent myocardial infarction, colchicine at a dose of 0.5 mg daily led to a significantly lower risk of ischemic cardiovascular events than placebo. (Funded by the Government of Quebec and others; COLCOT ClinicalTrials.gov number, NCT02551094.).",
+   "intervention_arm": "colchicine",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_32469182",
+   "pmid": "32469182",
+   "label": "Shitara 2020",
+   "topic": "cross-domain/respiratory",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Trastuzumab deruxtecan (DS-8201) is an antibody-drug conjugate consisting of an anti-HER2 (human epidermal growth factor receptor 2) antibody, a cleavable tetrapeptide-based linker, and a cytotoxic topoisomerase I inhibitor. The drug may have efficacy in patients with HER2-positive advanced gastric cancer. METHODS: In an open-label, randomized, phase 2 trial, we evaluated trastuzumab deruxtecan as compared with chemotherapy in patients with HER2-positive advanced gastric cancer. Patients with centrally confirmed HER2-positive gastric or gastroesophageal junction adenocarcinoma that had progressed while they were receiving at least two previous therapies, including trastuzumab, were randomly assigned in a 2:1 ratio to receive trastuzumab deruxtecan (6.4 mg per kilogram of body weight every 3 weeks) or physician's choice of chemotherapy. The primary end point was the objective response, according to independent central review. Secondary end points included overall survival, response duration, progression-free survival, confirmed response (response persisting \u22654 weeks), and safety. RESULTS: Of 187 treated patients, 125 received trastuzumab deruxtecan and 62 chemotherapy (55 received irinotecan and 7 paclitaxel). An objective response was reported in 51% of the patients in the trastuzumab deruxtecan group, as compared with 14% of those in the physician's choice group (P<0.001). Overall survival was longer with trastuzumab deruxtecan than with chemotherapy (median, 12.5 vs. 8.4 months; hazard ratio for death, 0.59; 95% confidence interval, 0.39 to 0.88; P\u2009=\u20090.01, which crossed the prespecified O'Brien-Fleming boundary [0.0202 on the basis of number of deaths]). The most common adverse events of grade 3 or higher were a decreased neutrophil count (in 51% of the trastuzumab deruxtecan group and 24% of the physician's choice group), anemia (38% and 23%, respectively), and decreased white-cell count (21% and 11%). A total of 12 patients had trastuzumab deruxtecan-related interstitial lung disease or pneumonitis (grade 1 or 2 in 9 patients and grade 3 or 4 in 3), as adjudicated by an independent committee. One drug-related death (due to pneumonia) was noted in the trastuzumab deruxtecan group; no drug-related deaths occurred in the physician's choice group. CONCLUSIONS: Therapy with trastuzumab deruxtecan led to significant improvements in response and overall survival, as compared with standard therapies, among patients with HER2-positive gastric cancer. Myelosuppression and interstitial lung disease were the notable toxic effects. (Funded by Daiichi Sankyo; DESTINY-Gastric01 ClinicalTrials.gov number, NCT03329690.).",
+   "intervention_arm": "trastuzumab deruxtecan",
+   "control_arm": "chemotherapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_37272535",
+   "pmid": "37272535",
+   "label": "Tsuboi 2023",
+   "topic": "cross-domain/respiratory",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Among patients with resected, epidermal growth factor receptor (EGFR)-mutated, stage IB to IIIA non-small-cell lung cancer (NSCLC), adjuvant osimertinib therapy, with or without previous adjuvant chemotherapy, resulted in significantly longer disease-free survival than placebo in the ADAURA trial. We report the results of the planned final analysis of overall survival. METHODS: In this phase 3, double-blind trial, we randomly assigned eligible patients in a 1:1 ratio to receive osimertinib (80 mg once daily) or placebo until disease recurrence was observed, the trial regimen was completed (3 years), or a discontinuation criterion was met. The primary end point was investigator-assessed disease-free survival among patients with stage II to IIIA disease. Secondary end points included disease-free survival among patients with stage IB to IIIA disease, overall survival, and safety. RESULTS: Of 682 patients who underwent randomization, 339 received osimertinib and 343 received placebo. Among patients with stage II to IIIA disease, the 5-year overall survival was 85% in the osimertinib group and 73% in the placebo group (overall hazard ratio for death, 0.49; 95.03% confidence interval [CI], 0.33 to 0.73; P<0.001). In the overall population (patients with stage IB to IIIA disease), the 5-year overall survival was 88% in the osimertinib group and 78% in the placebo group (overall hazard ratio for death, 0.49; 95.03% CI, 0.34 to 0.70; P<0.001). One new serious adverse event, pneumonia related to coronavirus disease 2019, was reported after the previously published data-cutoff date (the event was not considered by the investigator to be related to the trial regimen, and the patient fully recovered). Adjuvant osimertinib had a safety profile consistent with that in the primary analysis. CONCLUSIONS: Adjuvant osimertinib provided a significant overall survival benefit among patients with completely resected, EGFR-mutated, stage IB to IIIA NSCLC. (Funded by AstraZeneca; ADAURA ClinicalTrials.gov number, NCT02511106.).",
+   "intervention_arm": "osimertinib",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_37499670",
+   "pmid": "37499670",
+   "label": "Qin 2023",
+   "topic": "cross-domain/respiratory",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Immunotherapy with immune checkpoint inhibitors combined with an anti-angiogenic tyrosine-kinase inhibitor (TKI) has been shown to improve overall survival versus anti-angiogenic therapy alone in advanced solid tumours, but not in hepatocellular carcinoma. Therefore, a clinical study was conducted to compare the efficacy and safety of the anti-PD-1 antibody camrelizumab plus the VEGFR2-targeted TKI rivoceranib (also known as apatinib) versus sorafenib as first-line treatment for unresectable hepatocellular carcinoma. METHODS: This randomised, open-label, international phase 3 trial (CARES-310) was done at 95 study sites across 13 countries and regions worldwide. Patients with unresectable or metastatic hepatocellular carcinoma who had not previously received any systemic treatment were randomly assigned (1:1) to receive either camrelizumab 200 mg intravenously every 2 weeks plus rivoceranib 250 mg orally once daily or sorafenib 400 mg orally twice daily. Randomisation was done via a centralised interactive response system. The primary endpoints were progression-free survival, as assessed by the blinded independent review committee per Response Evaluation Criteria in Solid Tumours version 1.1, and overall survival in the intention-to-treat population. Safety was assessed in all patients who received at least one dose of the study drugs. We report the findings from the prespecified primary analysis for progression-free survival and interim analysis for overall survival. This study is registered with ClinicalTrials.gov (NCT03764293). FINDINGS: Between June 28, 2019, and March 24, 2021, 543 patients were randomly assigned to the camrelizumab-rivoceranib (n=272) or sorafenib (n=271) group. At the primary analysis for progression-free survival (May 10, 2021), median follow-up was 7\u00b78 months (IQR 4\u00b71-10\u00b76). Median progression-free survival was significantly improved with camrelizumab-rivoceranib versus sorafenib (5\u00b76 months [95% CI 5\u00b75-6\u00b73] vs 3\u00b77 months [2\u00b78-3\u00b77]; hazard ratio [HR] 0\u00b752 [95% CI 0\u00b741-0\u00b765]; one-sided p<0\u00b70001). At the interim analysis for overall survival (Feb 8, 2022), median follow-up was 14\u00b75 months (IQR 9\u00b71-18\u00b77). Median overall survival was significantly extended with camrelizumab-rivoceranib versus sorafenib (22\u00b71 months [95% CI 19\u00b71-27\u00b72] vs 15\u00b72 months [13\u00b70-18\u00b75]; HR 0\u00b762 [95% CI 0\u00b749-0\u00b780]; one-sided p<0\u00b70001). The most common grade 3 or 4 treatment-related adverse events were hypertension (102 [38%] of 272 patients in the camrelizumab-rivoceranib group vs 40 [15%] of 269 patients in the sorafenib group), palmar-plantar erythrodysaesthesia syndrome (33 [12%] vs 41 [15%]), increased aspartate aminotransferase (45 [17%] vs 14 [5%]), and increased alanine aminotransferase (35 [13%] vs eight [3%]). Treatment-related serious adverse events were reported in 66 (24%) patients in the camrelizumab-rivoceranib group and 16 (6%) in the sorafenib group. Treatment-related death occurred in two patients: one patient in the camrelizumab-rivoceranib group (ie, multiple organ dysfunction syndrome) and one patient in the sorafenib group (ie, respiratory failure and circulatory collapse). INTERPRETATION: Camrelizumab plus rivoceranib showed a statistically significant and clinically meaningful benefit in progression-free survival and overall survival compared with sorafenib for patients with unresectable hepatocellular carcinoma, presenting as a new and effective first-line treatment option for this population. FUNDING: Jiangsu Hengrui Pharmaceuticals and Elevar Therapeutics.",
+   "intervention_arm": "camrelizumab plus rivoceranib",
+   "control_arm": "sorafenib",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_38785209",
+   "pmid": "38785209",
+   "label": "Perkovic 2024",
+   "topic": "cross-domain/nephrology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Patients with type 2 diabetes and chronic kidney disease are at high risk for kidney failure, cardiovascular events, and death. Whether treatment with semaglutide would mitigate these risks is unknown. METHODS: We randomly assigned patients with type 2 diabetes and chronic kidney disease (defined by an estimated glomerular filtration rate [eGFR] of 50 to 75 ml per minute per 1.73 m2 of body-surface area and a urinary albumin-to-creatinine ratio [with albumin measured in milligrams and creatinine measured in grams] of >300 and <5000 or an eGFR of 25 to <50 ml per minute per 1.73 m2 and a urinary albumin-to-creatinine ratio of >100 and <5000) to receive subcutaneous semaglutide at a dose of 1.0 mg weekly or placebo. The primary outcome was major kidney disease events, a composite of the onset of kidney failure (dialysis, transplantation, or an eGFR of <15 ml per minute per 1.73 m2), at least a 50% reduction in the eGFR from baseline, or death from kidney-related or cardiovascular causes. Prespecified confirmatory secondary outcomes were tested hierarchically. RESULTS: Among the 3533 participants who underwent randomization (1767 in the semaglutide group and 1766 in the placebo group), median follow-up was 3.4 years, after early trial cessation was recommended at a prespecified interim analysis. The risk of a primary-outcome event was 24% lower in the semaglutide group than in the placebo group (331 vs. 410 first events; hazard ratio, 0.76; 95% confidence interval [CI], 0.66 to 0.88; P\u2009=\u20090.0003). Results were similar for a composite of the kidney-specific components of the primary outcome (hazard ratio, 0.79; 95% CI, 0.66 to 0.94) and for death from cardiovascular causes (hazard ratio, 0.71; 95% CI, 0.56 to 0.89). The results for all confirmatory secondary outcomes favored semaglutide: the mean annual eGFR slope was less steep (indicating a slower decrease) by 1.16 ml per minute per 1.73 m2 in the semaglutide group (P<0.001), the risk of major cardiovascular events 18% lower (hazard ratio, 0.82; 95% CI, 0.68 to 0.98; P\u2009=\u20090.029), and the risk of death from any cause 20% lower (hazard ratio, 0.80; 95% CI, 0.67 to 0.95, P\u2009=\u20090.01). Serious adverse events were reported in a lower percentage of participants in the semaglutide group than in the placebo group (49.6% vs. 53.8%). CONCLUSIONS: Semaglutide reduced the risk of clinically important kidney outcomes and death from cardiovascular causes in patients with type 2 diabetes and chronic kidney disease. (Funded by Novo Nordisk; FLOW ClinicalTrials.gov number, NCT03819153.).",
+   "intervention_arm": "semaglutide",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_33338413",
+   "pmid": "33338413",
+   "label": "Wheeler 2021",
+   "topic": "cross-domain/nephrology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Dapagliflozin reduces the risk of kidney failure and heart failure in patients with chronic kidney disease. We aimed to investigate the effects of dapagliflozin on kidney, cardiovascular, and mortality outcomes according to presence or absence of type 2 diabetes and according to underlying cause of chronic kidney disease, reported as diabetic nephropathy, chronic glomerulonephritides, ischaemic or hypertensive chronic kidney disease, or chronic kidney disease of other or unknown cause. METHODS: DAPA-CKD was a multicentre, double-blind, placebo-controlled, randomised trial done at 386 study sites in 21 countries, in which participants with a urinary albumin-to-creatinine ratio of 200-5000 mg/g and an estimated glomerular filtration rate (eGFR) of 25-75 mL/min per 1\u00b773m2 were randomly assigned (1:1) to dapagliflozin 10 mg once daily or matching placebo, as an adjunct to standard care. The primary outcome was a composite of sustained decline in eGFR of at least 50%, end-stage kidney disease, or kidney-related or cardiovascular death. Secondary efficacy outcomes were a kidney-specific composite (the same as the primary outcome but excluding cardiovascular death), a composite of cardiovascular death or hospital admission for heart failure, and all-cause mortality. In this study, we conducted a prespecified subgroup analysis of the DAPA-CKD primary and secondary endpoints by presence or absence of type 2 diabetes and by aetiology of chronic kidney disease. DAPA-CKD is registered with ClinicalTrials.gov, NCT03036150. FINDINGS: The study took place between Feb 2, 2017, and June 12, 2020. 4304 participants were randomly assigned (2152 to dapagliflozin and 2152 to placebo) and were followed up for a median of 2\u00b74 years (IQR 2\u00b70-2\u00b77). Overall, 2906 (68%) participants had a diagnosis of type 2 diabetes, of whom 396 (14%) had chronic kidney disease ascribed to causes other than diabetic nephropathy. The relative risk reduction for the primary composite outcome with dapagliflozin was consistent in participants with type 2 diabetes (hazard ratio [HR] 0\u00b764, 95% CI 0\u00b752-0\u00b779) and those without diabetes (0\u00b750, 0\u00b735-0\u00b772; pinteraction=0\u00b724). Similar findings were seen for the secondary outcomes: kidney-specific composite outcome (0\u00b757 [0\u00b745-0\u00b773] vs 0\u00b751 [0\u00b734-0\u00b775]; Pinteraction=0\u00b757), cardiovascular death or hospital admission for heart failure (0\u00b770 [0\u00b753-0\u00b792] vs 0\u00b779 [0\u00b740-1\u00b755]; Pinteraction=0\u00b778), and all-cause mortality (0\u00b774 [0\u00b756-0\u00b798] vs 0\u00b752 [0\u00b729-0\u00b793]; Pinteraction=0\u00b725). The effect of dapagliflozin on the primary outcome was also consistent among patients with diabetic nephropathy (n=2510; HR 0\u00b763, 95% CI 0\u00b751-0\u00b778), glomerulonephritides (n=695; 0\u00b743, 0\u00b726-0\u00b771), ischaemic or hypertensive chronic kidney disease (n=687; 0\u00b775, 0\u00b744-1\u00b726), and chronic kidney disease of other or unknown cause (n=412; 0\u00b758, 0\u00b729-1\u00b719; Pinteraction=0\u00b753), with similar consistency seen across the secondary outcomes. The proportions of participants in the dapagliflozin and placebo groups who had serious adverse events or discontinued study drug due to adverse events did not vary between those with and those without type 2 diabetes. INTERPRETATION: Dapagliflozin reduces the risks of major adverse kidney and cardiovascular events and all-cause mortality in patients with diabetic and non-diabetic chronic kidney disease. FUNDING: AstraZeneca.",
+   "intervention_arm": "dapagliflozin",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_33812488",
+   "pmid": "33812488",
+   "label": "Gaudry 2021",
+   "topic": "cross-domain/nephrology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Delaying renal replacement therapy (RRT) for some time in critically ill patients with severe acute kidney injury and no severe complication is safe and allows optimisation of the use of medical devices. Major uncertainty remains concerning the duration for which RRT can be postponed without risk. Our aim was to test the hypothesis that a more-delayed initiation strategy would result in more RRT-free days, compared with a delayed strategy. METHODS: This was an unmasked, multicentre, prospective, open-label, randomised, controlled trial done in 39 intensive care units in France. We monitored critically ill patients with severe acute kidney injury (defined as Kidney Disease: Improving Global Outcomes stage 3) until they had oliguria for more than 72 h or a blood urea nitrogen concentration higher than 112 mg/dL. Patients were then randomly assigned (1:1) to either a strategy (delayed strategy) in which RRT was started just after randomisation or to a more-delayed strategy. With the more-delayed strategy, RRT initiation was postponed until mandatory indication (noticeable hyperkalaemia or metabolic acidosis or pulmonary oedema) or until blood urea nitrogen concentration reached 140 mg/dL. The primary outcome was the number of days alive and free of RRT between randomisation and day 28 and was done in the intention-to-treat population. The study is registered with ClinicalTrial.gov, NCT03396757 and is completed. FINDINGS: Between May 7, 2018, and Oct 11, 2019, of 5336 patients assessed, 278 patients underwent randomisation; 137 were assigned to the delayed strategy and 141 to the more-delayed strategy. The number of complications potentially related to acute kidney injury or to RRT were similar between groups. The median number of RRT-free days was 12 days (IQR 0-25) in the delayed strategy and 10 days (IQR 0-24) in the more-delayed strategy (p=0\u00b793). In a multivariable analysis, the hazard ratio for death at 60 days was 1\u00b765 (95% CI 1\u00b709-2\u00b750, p=0\u00b7018) with the more-delayed versus the delayed strategy. The number of complications potentially related to acute kidney injury or renal replacement therapy did not differ between groups. INTERPRETATION: In severe acute kidney injury patients with oliguria for more than 72 h or blood urea nitrogen concentration higher than 112 mg/dL and no severe complication that would mandate immediate RRT, longer postponing of RRT initiation did not confer additional benefit and was associated with potential harm. FUNDING: Programme Hospitalier de Recherche Clinique.",
+   "intervention_arm": "more-delayed strategy",
+   "control_arm": "delayed strategy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_39153816",
+   "pmid": "39153816",
+   "label": "Bels 2024",
+   "topic": "cross-domain/nephrology",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Increased protein provision might ameliorate muscle wasting and improve long-term outcomes in critically ill patients. The aim of the PRECISe trial was to assess whether higher enteral protein provision (ie, 2\u00b70 g/kg per day) would improve health-related quality of life and functional outcomes in critically ill patients who were mechanically ventilated compared with standard enteral protein provision (ie, 1\u00b73 g/kg per day). METHODS: The PRECISe trial was an investigator-initiated, double-blinded, multicentre, parallel-group, randomised controlled trial in five Dutch hospitals and five Belgian hospitals. Inclusion criteria were initiation of invasive mechanical ventilation within 24 h of intensive care unit (ICU) admission and an expected duration of invasive ventilation of 3 days or longer. Exclusion criteria were contraindications for enteral nutrition, moribund condition, BMI less than 18 kg/m2, kidney failure with a no dialysis code, or hepatic encephalopathy. Patients were randomly assigned to one of four randomisation labels, corresponding with two study groups (ie, standard or high protein; two labels per group) in a 1:1:1:1 ratio through an interactive web-response system. Randomisation was done via random permuted-block randomisation in varying block sizes of eight and 12, stratified by centre. Participants, care providers, investigators, outcome assessors, data analysts, and the independent data safety monitoring board were all blinded to group allocation. Patients received isocaloric enteral feeds that contained 1\u00b73 kcal/mL and 0\u00b706 g of protein/mL (ie, standard protein) or 1\u00b73 kcal/mL and 0\u00b710 g of protein/mL (ie, high protein). The study-nutrition intervention was limited to the time period during the patient's ICU stay in which they required enteral feeding, with a maximum of 90 days. The primary outcome was EuroQoL 5-Dimension 5-level (EQ-5D-5L) health utility score at 30 days, 90 days, and 180 days after randomisation, adjusted for baseline EQ-5D-5L health utility score. This trial was registered with ClinicalTrials.gov (NCT04633421) and is closed to new participants. FINDINGS: Between Nov 19, 2020, and April 14, 2023, 935 patients were randomly assigned. 335 (35\u00b78%) of 935 patients were female and 600 (64\u00b72%) were male. 465 (49\u00b77%) of 935 were assigned to the standard protein group and 470 (50\u00b73%) were assigned to the high protein group. 430 (92\u00b75%) of 465 patients in the standard protein group and 419 (89\u00b71%) of 470 patients in the high protein group were assessed for the primary outcome. The primary outcome, EQ-5D-5L health utility score during 180 days after randomisation (assessed at 30 days, 90 days, and 180 days), was lower in patients allocated to the high protein group than in those allocated to the standard protein group, with a mean difference of -0\u00b705 (95% CI -0\u00b710 to -0\u00b701; p=0\u00b7031). Regarding safety outcomes, the probability of mortality during the entire follow-up was 0\u00b738 (SE 0\u00b702) in the standard protein group and 0\u00b742 (0\u00b702) in the high protein group (hazard ratio 1\u00b714, 95% CI 0\u00b792 to 1\u00b740; p=0\u00b722). There was a higher incidence of symptoms of gastrointestinal intolerance in patients in the high protein group (odds ratio 1\u00b776, 95% CI 1\u00b706 to 2\u00b792; p=0\u00b7030). Incidence of other adverse events did not differ between groups. INTERPRETATION: High enteral protein provision compared with standard enteral protein provision resulted in worse health-related quality of life in critically ill patients and did not improve functional outcomes during 180 days after ICU admission. FUNDING: Netherlands Organisation for Healthcare Research and Development and Belgian Health Care Knowledge Centre.",
+   "intervention_arm": "high protein",
+   "control_arm": "standard protein",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_40388916",
+   "pmid": "40388916",
+   "label": "Walsh 2025",
+   "topic": "cross-domain/infectious",
+   "class": "under_determined",
+   "abstract": "IMPORTANCE: Whether \u03b12-adrenergic receptor agonist-based sedation, compared with propofol-based sedation, reduces time to extubation in patients receiving mechanical ventilation in the intensive care unit (ICU) is uncertain. OBJECTIVE: To evaluate whether dexmedetomidine- or clonidine-based sedation reduces duration of mechanical ventilation compared with propofol-based sedation (usual care). DESIGN, SETTING, AND PARTICIPANTS: Pragmatic, open-label randomized clinical trial conducted at 41 ICUs in the UK including adults who were within 48 hours of starting mechanical ventilation, were receiving propofol plus an opioid for sedation and analgesia, and were expected to require mechanical ventilation for 48 hours or longer. The median time from intubation to randomization was 21.0 (IQR, 13.2-31.3) hours. Recruitment occurred from December 2018 to October 2023; the last follow-up occurred on December 10, 2023. INTERVENTIONS: The bedside algorithms used targeted a Richmond Agitation-Sedation Scale score of -2 to 1 (unless clinicians requested deeper sedation). The algorithms supported uptitration in the dexmedetomidine- and clonidine-based sedation intervention groups and supported downtitration for propofol-based sedation followed by sedation primarily with the allocated sedation (dexmedetomidine or clonidine). If required, supplemental use of propofol was permitted. MAIN OUTCOMES AND MEASURES: The primary outcome was time from randomization to successful extubation. The secondary outcomes included mortality, sedation quality, rates of delirium, and cardiovascular adverse events. RESULTS: Among the 1404 patients in the analysis population (mean age, 59.2 [SD, 14.9] years; 901 [64%] were male; and the mean APACHE II score was 20.3 [SD, 8.2]), the subdistribution hazard ratio (HR) for time to successful extubation was 1.09 (95% CI, 0.96-1.25; P\u2009=\u2009.20) for dexmedetomidine (n\u2009=\u2009457) vs propofol (n\u2009=\u2009471) and was 1.05 (95% CI, 0.95-1.17; P\u2009=\u2009.34) for clonidine (n\u2009=\u2009476) vs propofol (n\u2009=\u2009471). The median time from randomization to successful extubation was 136 (95% CI, 117-150) hours for dexmedetomidine, 146 (95% CI, 124-168) hours for clonidine, and 162 (95% CI, 136-170) hours for propofol. In the predefined subgroup analyses, there were no interactions with age, sepsis status, median Sequential Organ Failure Assessment score, or median delirium risk score. Among the secondary outcomes, agitation occurred at a higher rate with dexmedetomidine vs propofol (risk ratio [RR], 1.54 [95% CI, 1.21-1.97]) and with clonidine vs propofol (RR, 1.55 [95% CI, 1.22-1.97]). Compared with propofol, the rates of severe bradycardia (heart rate <50/min) were higher with dexmedetomidine (RR, 1.62 [95% CI, 1.36-1.93]) and clonidine (RR, 1.58 [95% CI, 1.33-1.88]). Compared with propofol, mortality was similar over 180 days for dexmedetomidine (HR, 0.98 [95% CI, 0.77-1.24]) and clonidine (HR, 1.04 [95% CI, 0.82-1.31]). CONCLUSIONS AND RELEVANCE: In critically ill patients, neither dexmedetomidine nor clonidine was superior to propofol in reducing time to successful extubation. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT03653832.",
+   "intervention_arm": "dexmedetomidine or clonidine",
+   "control_arm": "propofol",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_39316666",
+   "pmid": "39316666",
+   "label": "Brown 2024",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "The ALPINE trial established the superiority of zanubrutinib over ibrutinib in patients with relapsed/refractory chronic lymphocytic leukemia and small lymphocytic lymphoma; here, we present data from the final comparative analysis with extended follow-up. Overall, 652 patients received zanubrutinib (n\u00a0=\u00a0327) or ibrutinib (n\u00a0=\u00a0325). At an overall median follow-up of 42.5 months, progression-free survival benefit with zanubrutinib vs ibrutinib was sustained (hazard ratio [HR], 0.68; 95% confidence interval [CI], 0.54-0.84), including in patients with del(17p)/TP53 mutation (HR, 0.51; 95% CI, 0.33-0.78) and across multiple sensitivity analyses. Overall response rate remained higher with zanubrutinib compared with ibrutinib (85.6% vs 75.4%); responses deepened over time with complete response/complete response with incomplete bone marrow recovery rates of 11.6% (zanubrutinib) and 7.7% (ibrutinib). Although median overall survival has not been reached in either treatment group, fewer zanubrutinib patients have died than ibrutinib patients (HR, 0.77 [95% CI, 0.55-1.06]). With median exposure time of 41.2 and 37.8 months in zanubrutinib and ibrutinib arms, respectively, the most common nonhematologic adverse events included COVID-19-related infection (46.0% vs 33.3%), diarrhea (18.8% vs 25.6%), upper respiratory tract infection (29.3% vs 19.8%), and hypertension (27.2% vs 25.3%). Cardiac events were lower with zanubrutinib (25.9% vs 35.5%) despite similar rates of hypertension. Incidence of atrial fibrillation/flutter was lower with zanubrutinib vs ibrutinib (7.1% vs 17.0%); no cardiac deaths were reported with zanubrutinib vs 6 cardiac deaths with ibrutinib. This analysis, at 42.5 months median follow-up, demonstrates that zanubrutinib remains more efficacious than ibrutinib with an improved overall safety/tolerability profile. This trial was registered at www.ClinicalTrials.gov as #NCT03734016.",
+   "intervention_arm": "zanubrutinib",
+   "control_arm": "ibrutinib",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_32445440",
+   "pmid": "32445440",
+   "label": "Beigel 2020",
+   "topic": "cross-domain/infectious",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Although several therapeutic agents have been evaluated for the treatment of coronavirus disease 2019 (Covid-19), no antiviral agents have yet been shown to be efficacious. METHODS: We conducted a double-blind, randomized, placebo-controlled trial of intravenous remdesivir in adults who were hospitalized with Covid-19 and had evidence of lower respiratory tract infection. Patients were randomly assigned to receive either remdesivir (200 mg loading dose on day 1, followed by 100 mg daily for up to 9 additional days) or placebo for up to 10 days. The primary outcome was the time to recovery, defined by either discharge from the hospital or hospitalization for infection-control purposes only. RESULTS: A total of 1062 patients underwent randomization (with 541 assigned to remdesivir and 521 to placebo). Those who received remdesivir had a median recovery time of 10 days (95% confidence interval [CI], 9 to 11), as compared with 15 days (95% CI, 13 to 18) among those who received placebo (rate ratio for recovery, 1.29; 95% CI, 1.12 to 1.49; P<0.001, by a log-rank test). In an analysis that used a proportional-odds model with an eight-category ordinal scale, the patients who received remdesivir were found to be more likely than those who received placebo to have clinical improvement at day 15 (odds ratio, 1.5; 95% CI, 1.2 to 1.9, after adjustment for actual disease severity). The Kaplan-Meier estimates of mortality were 6.7% with remdesivir and 11.9% with placebo by day 15 and 11.4% with remdesivir and 15.2% with placebo by day 29 (hazard ratio, 0.73; 95% CI, 0.52 to 1.03). Serious adverse events were reported in 131 of the 532 patients who received remdesivir (24.6%) and in 163 of the 516 patients who received placebo (31.6%). CONCLUSIONS: Our data show that remdesivir was superior to placebo in shortening the time to recovery in adults who were hospitalized with Covid-19 and had evidence of lower respiratory tract infection. (Funded by the National Institute of Allergy and Infectious Diseases and others; ACTT-1 ClinicalTrials.gov number, NCT04280705.).",
+   "intervention_arm": "remdesivir",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_38134948",
+   "pmid": "38134948",
+   "label": "Shitara 2024",
+   "topic": "cross-domain/infectious",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: The benefit of combination neoadjuvant and adjuvant chemotherapy and immune checkpoint inhibition in patients with locally advanced, resectable gastric or gastro-oesophageal adenocarcinoma is unknown. We assess the antitumor activity of neoadjuvant and adjuvant pembrolizumab plus chemotherapy in patients with locally advanced resectable gastric or gastro-oesophageal adenocarcinoma. METHODS: The KEYNOTE-585 study is a multicentre, randomised, placebo-controlled, double-blind, phase 3 study done at 143 medical centres in 24 countries. Eligible patients were aged 18 years or older with untreated, locally advanced, resectable gastric or gastro-oesophageal adenocarcinoma, and an Eastern Cooperative Oncology Group performance status 0-1. Patients were randomly assigned (1:1) by an interactive voice response system and integrated web response system to neoadjuvant pembrolizumab 200 mg intravenously or placebo (saline) plus cisplatin-based doublet chemotherapy (main cohort) every 3 weeks for 3 cycles, followed by surgery, adjuvant pembrolizumab or placebo plus chemotherapy for 3 cycles, then adjuvant pembrolizumab or placebo for 11 cycles. A small cohort was also randomly assigned (1:1) to pembrolizumab or placebo plus fluorouracil, docetaxel, and oxaliplatin (FLOT)-based chemotherapy (FLOT cohort) every 2 weeks for four cycles, followed by surgery, adjuvant pembrolizumab, or placebo plus FLOT for four cycles, then adjuvant pembrolizumab or placebo for 11 cycles. Patients were stratified by geographic region, tumour stage, and chemotherapy backbone. Primary endpoints were pathological complete response (reviewed centrally), event-free survival (reviewed by the investigator), and overall survival in the intention-to-treat population, and safety assessed in all patients who received at least one dose of study treatment. The study is registered at ClinicalTrials.gov, NCT03221426, and is closed to accrual. FINDINGS: Between Oct 9, 2017, and Jan 25, 2021, of 1254 patients screened, 804 were randomly assigned to the main cohort, of whom 402 were assigned to the pembrolizumab plus cisplatin-based chemotherapy group and 402 to the placebo plus cisplatin-based chemotherapy group, and 203 to the FLOT cohort, of whom 100 were assigned to the pembrolizumab plus FLOT group and 103 to placebo plus FLOT group. In the main cohort of 804 participants, 575 (72%) were male and 229 (28%) were female. In the main cohort, after median follow-up of 47\u00b77 months (IQR 38\u00b70-54\u00b78), pembrolizumab was superior to placebo for pathological complete response (52 [12\u00b79%; 95% CI 9\u00b78-16\u00b76] of 402 vs eight [2\u00b70%; 0\u00b79-3\u00b79] of 402; difference 10\u00b79%, 95% CI 7\u00b75 to 14\u00b78; p<0\u00b700001). Median event-free survival was longer with pembrolizumab versus placebo (44\u00b74 months, 95% CI 33\u00b70 to not reached vs 25\u00b73 months, 20\u00b76 to 33\u00b79; hazard ratio [HR] 0\u00b781, 95% CI 0\u00b767 to 0\u00b799; p=0\u00b70198) but did not meet the threshold for statistical significance (p=0\u00b70178). Median overall survival was 60\u00b77 months (95% CI 51\u00b75 to not reached) in the pembrolizumab group versus 58\u00b70 months (41\u00b75 to not reached) in the placebo group (HR 0\u00b790, 95% CI 0\u00b773 to 1\u00b712; p=0\u00b7174). Grade 3 or worse adverse events of any cause occurred in 312 (78%) of 399 patients in the pembrolizumab group and 297 (74%) of 400 patients in the placebo group; the most common were nausea (240 [60%] vs 247 [62%]), anaemia (168 [42%] vs 158 [40%]), and decreased appetite (163 [41%] vs 172 [43%]). Treatment-related serious adverse events were reported in 102 (26%) and 97 (24%) patients. Treatment-related adverse events that led to death occurred in four (1%) patients in the pembrolizumab group (interstitial ischaemia, pneumonia, decreased appetite, and acute kidney injury [n=1 each]) and two (<1%) patients in the placebo group (neutropenic sepsis and neutropenic colitis [n=1 each]). INTERPRETATION: Although neoadjuvant and adjuvant pembrolizumab versus placebo improved the pathological complete response, it did not translate to significant improvement in event-free survival in patients with untreated, locally advanced resectable gastric or gastro-oesophageal cancer. FUNDING: Merck Sharp & Dohme.",
+   "intervention_arm": "pembrolizumab plus chemotherapy",
+   "control_arm": "placebo plus chemotherapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_33651090",
+   "pmid": "33651090",
+   "label": "Brown 2021",
+   "topic": "cross-domain/infectious",
+   "class": "under_determined",
+   "abstract": "IMPORTANCE: Standard chemotherapy for first relapse of B-cell acute lymphoblastic leukemia (B-ALL) in children, adolescents, and young adults is associated with high rates of severe toxicities, subsequent relapse, and death, especially for patients with early relapse (high risk) or late relapse with residual disease after reinduction chemotherapy (intermediate risk). Blinatumomab, a bispecific CD3 to CD19 T cell-engaging antibody construct, is efficacious in relapsed/refractory B-ALL and has a favorable toxicity profile. OBJECTIVE: To determine whether substituting blinatumomab for intensive chemotherapy in consolidation therapy would improve survival in children, adolescents, and young adults with high- and intermediate-risk first relapse of B-ALL. DESIGN, SETTING, AND PARTICIPANTS: This trial was a randomized phase 3 clinical trial conducted by the Children's Oncology Group at 155 hospitals in the US, Canada, Australia, and New Zealand with enrollment from December 2014 to September 2019 and follow-up until September 30, 2020. Eligible patients included those aged 1 to 30 years with B-ALL first relapse, excluding those with Down syndrome, Philadelphia chromosome-positive ALL, prior hematopoietic stem cell transplant, or prior blinatumomab treatment (n\u2009=\u2009669). INTERVENTIONS: All patients received a 4-week reinduction chemotherapy course, followed by randomized assignment to receive 2 cycles of blinatumomab (n\u2009=\u2009105) or 2 cycles of multiagent chemotherapy (n\u2009=\u2009103), each followed by transplant. MAIN OUTCOME AND MEASURES: The primary end point was disease-free survival and the secondary end point was overall survival, both from the time of randomization. The threshold for statistical significance was set at a 1-sided P <.025. RESULTS: Among 208 randomized patients (median age, 9 years; 97 [47%] females), 118 (57%) completed the randomized therapy. Randomization was terminated at the recommendation of the data and safety monitoring committee without meeting stopping rules for efficacy or futility; at that point, 80 of 131 planned events occurred. With 2.9 years of median follow-up, 2-year disease-free survival was 54.4% for the blinatumomab group vs 39.0% for the chemotherapy group (hazard ratio for disease progression or mortality, 0.70 [95% CI, 0.47-1.03]); 1-sided P\u2009=\u2009.03). Two-year overall survival was 71.3% for the blinatumomab group vs 58.4% for the chemotherapy group (hazard ratio for mortality, 0.62 [95% CI, 0.39-0.98]; 1-sided P\u2009=\u2009.02). Rates of notable serious adverse events included infection (15%), febrile neutropenia (5%), sepsis (2%), and mucositis (1%) for the blinatumomab group and infection (65%), febrile neutropenia (58%), sepsis (27%), and mucositis (28%) for the chemotherapy group. CONCLUSIONS AND RELEVANCE: Among children, adolescents, and young adults with high- and intermediate-risk first relapse of B-ALL, postreinduction treatment with blinatumomab compared with chemotherapy, followed by transplant, did not result in a statistically significant difference in disease-free survival. However, study interpretation is limited by early termination with possible underpowering for the primary end point. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT02101853.",
+   "intervention_arm": "blinatumomab",
+   "control_arm": "chemotherapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_35030335",
+   "pmid": "35030335",
+   "label": "Kang 2022",
+   "topic": "cross-domain/infectious",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: The additive or synergistic sustained antitumour effect of immune checkpoint inhibitors in combination with oxaliplatin-based chemotherapy has previously been reported. We investigated the efficacy of nivolumab plus oxaliplatin-based chemotherapy versus placebo plus oxaliplatin-based chemotherapy as first-line therapy for patients with HER2-negative, unresectable advanced or recurrent gastric or gastro-oesophageal junction cancer. METHODS: We did a randomised, multicentre, double-blind, placebo-controlled, phase 2-3 trial (ATTRACTION-4) at 130 centres (hospitals, cancer centres, and medical centres) across Japan, South Korea, and Taiwan. We enrolled patients aged 20 years and older with previously untreated (except for neoadjuvant or adjuvant chemotherapy completed \u2265180 days before recurrence), HER2-negative, unresectable, advanced or recurrent gastric or gastro-oesophageal junction cancer (regardless of PD-L1 expression), at least one measurable lesion per Response Evaluation Criteria in Solid Tumours guidelines (version 1.1), and a baseline Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1. Patients were randomly assigned (1:1) to chemotherapy every 3 weeks (intravenous oxaliplatin 130 mg/m2 on day 1 plus either oral S-1 40 mg/m2 [SOX] or oral capecitabine 1000 mg/m2 [CAPOX], twice daily on days 1-14), in addition to either 360 mg nivolumab intravenously every 3 weeks (nivolumab plus chemotherapy group) or placebo (placebo plus chemotherapy group). Randomisation was done using an interactive web response system with block sizes of four and stratified by intensity of PD-L1 expression, ECOG performance status score, disease status, and geographical region. Patients, investigators, and the study sponsor were masked to treatment assignment. The primary endpoints were centrally assessed progression-free survival and overall survival in the intention-to-treat population, which included all randomly assigned patients. Safety was assessed in all patients who received at least one dose of the assigned treatment. This trial is registered with ClinicalTrials.gov, NCT02746796. Trial recruitment is complete and follow-up is ongoing. FINDINGS: Between March 23, 2017, and May 10, 2018, 724 patients were randomly assigned to treatment: 362 patients to the nivolumab plus chemotherapy group and 362 to the placebo plus chemotherapy group. At the time of data cutoff on Oct 31, 2018, with a median follow-up of 11\u00b76 months (IQR 8\u00b77-14\u00b71), median progression-free survival at a prespecified interim analysis was 10\u00b745 months (95% CI 8\u00b744-14\u00b775) in the nivolumab plus chemotherapy group and 8\u00b734 months (6\u00b797-9\u00b740) in the placebo plus chemotherapy group (hazard ratio [HR] 0\u00b768; 98\u00b751% CI 0\u00b751-0\u00b790; p=0\u00b70007). At the time of data cutoff on Jan 31, 2020, with a median follow-up of 26\u00b76 months (IQR 24\u00b71-29\u00b70), median overall survival at the final analysis was 17\u00b745 months (95% CI 15\u00b767-20\u00b783) in the nivolumab plus chemotherapy group and 17\u00b715 months (15\u00b718-19\u00b765) in the placebo plus chemotherapy group (HR 0\u00b790; 95% CI 0\u00b775-1\u00b708; p=0\u00b726). The most common treatment-related grade 3-4 adverse events were neutrophil count decreased (71 [20%] of 359 patients in the nivolumab plus chemotherapy group vs 57 [16%] of 358 patients in the placebo plus chemotherapy group) and platelet count decreased (34 [9%] vs 33 [9%]). Treatment-related serious adverse events of any grade were observed in 88 (25%) patients in the nivolumab plus chemotherapy group and in 51 (14%) in the placebo plus chemotherapy group, of which the most common was decreased appetite (18 [5%] vs ten [3%]). Six treatment-related deaths occurred: three in the nivolumab plus chemotherapy group (one each of febrile neutropenia, hepatic failure, and sudden death) and three in the placebo plus chemotherapy group (one each of sepsis, haemolytic anaemia, and interstitial lung disease). INTERPRETATION: Nivolumab combined with oxaliplatin-based chemotherapy significantly improved progression-free survival, but not overall survival, in Asian patients with untreated, HER2-negative, unresectable advanced or recurrent gastric or gastro-oesophageal junction cancer, and could potentially be a new first-line treatment option for these patients. FUNDING: Ono Pharmaceutical and Bristol-Myers Squibb.",
+   "intervention_arm": "nivolumab plus chemotherapy",
+   "control_arm": "placebo plus chemotherapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_33285097",
+   "pmid": "33285097",
+   "label": "Goldman 2021",
+   "topic": "cross-domain/infectious",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: First-line durvalumab plus etoposide with either cisplatin or carboplatin (platinum-etoposide) showed a significant improvement in overall survival versus platinum-etoposide alone in patients with extensive-stage small-cell lung cancer (ES-SCLC) in the CASPIAN study. Here we report updated results, including the primary analysis for overall survival with durvalumab plus tremelimumab plus platinum-etoposide versus platinum-etoposide alone. METHODS: CASPIAN is an ongoing, open-label, sponsor-blind, randomised, controlled phase 3 trial at 209 cancer treatment centres in 23 countries worldwide. Eligible patients were aged 18 years or older (20 years in Japan) and had treatment-naive, histologically or cytologically documented ES-SCLC, with a WHO performance status of 0 or 1. Patients were randomly assigned (1:1:1) in blocks of six, stratified by planned platinum, using an interactive voice-response or web-response system to receive intravenous durvalumab plus tremelimumab plus platinum-etoposide, durvalumab plus platinum-etoposide, or platinum-etoposide alone. In all groups, patients received etoposide 80-100 mg/m2 on days 1-3 of each cycle with investigator's choice of either carboplatin area under the curve 5-6 mg/mL/min or cisplatin 75-80 mg/m2 on day 1 of each cycle. Patients in the platinum-etoposide group received up to six cycles of platinum-etoposide every 3 weeks and optional prophylactic cranial irradiation (investigator's discretion). Patients in the immunotherapy groups received four cycles of platinum-etoposide plus durvalumab 1500 mg with or without tremelimumab 75 mg every 3 weeks followed by maintenance durvalumab 1500 mg every 4 weeks. The two primary endpoints were overall survival for durvalumab plus platinum-etoposide versus platinum-etoposide and for durvalumab plus tremelimumab plus platinum-etoposide versus platinum-etoposide in the intention-to-treat population. Safety was assessed in all patients who received at least one dose of study treatment. This study is registered at ClinicalTrials.gov, NCT03043872. FINDINGS: Between March 27, 2017, and May 29, 2018, 972 patients were screened and 805 were randomly assigned (268 to durvalumab plus tremelimumab plus platinum-etoposide, 268 to durvalumab plus platinum-etoposide, and 269 to platinum-etoposide). As of Jan 27, 2020, the median follow-up was 25\u00b71 months (IQR 22\u00b73-27\u00b79). Durvalumab plus tremelimumab plus platinum-etoposide was not associated with a significant improvement in overall survival versus platinum-etoposide (hazard ratio [HR] 0\u00b782 [95% CI 0\u00b768-1\u00b700]; p=0\u00b7045); median overall survival was 10\u00b74 months (95% CI 9\u00b76-12\u00b70) versus 10\u00b75 months (9\u00b73-11\u00b72). Durvalumab plus platinum-etoposide showed sustained improvement in overall survival versus platinum-etoposide (HR 0\u00b775 [95% CI 0\u00b762-0\u00b791]; nominal p=0\u00b70032); median overall survival was 12\u00b79 months (95% CI 11\u00b73-14\u00b77) versus 10\u00b75 months (9\u00b73-11\u00b72). The most common any-cause grade 3 or worse adverse events were neutropenia (85 [32%] of 266 patients in the durvalumab plus tremelimumab plus platinum-etoposide group, 64 [24%] of 265 patients in the durvalumab plus platinum-etoposide group, and 88 [33%] of 266 patients in the platinum-etoposide group) and anaemia (34 [13%], 24 [9%], and 48 [18%]). Any-cause serious adverse events were reported in 121 (45%) patients in the durvalumab plus tremelimumab plus platinum-etoposide group, 85 (32%) in the durvalumab plus platinum-etoposide group, and 97 (36%) in the platinum-etoposide group. Treatment-related deaths occurred in 12 (5%) patients in the durvalumab plus tremelimumab plus platinum-etoposide group (death, febrile neutropenia, and pulmonary embolism [n=2 each]; enterocolitis, general physical health deterioration and multiple organ dysfunction syndrome, pneumonia, pneumonitis and hepatitis, respiratory failure, and sudden death [n=1 each]), six (2%) patients in the durvalumab plus platinum-etoposide group (cardiac arrest, dehydration, hepatotoxicity, interstitial lung disease, pancytopenia, and sepsis [n=1 each]), and two (1%) in the platinum-etoposide group (pancytopenia and thrombocytopenia [n=1 each]). INTERPRETATION: First-line durvalumab plus platinum-etoposide showed sustained overall survival improvement versus platinum-etoposide but the addition of tremelimumab to durvalumab plus platinum-etoposide did not significantly improve outcomes versus platinum-etoposide. These results support the use of durvalumab plus platinum-etoposide as a new standard of care for the first-line treatment of ES-SCLC. FUNDING: AstraZeneca.",
+   "intervention_arm": "durvalumab plus tremelimumab plus platinum-etoposide",
+   "control_arm": "platinum-etoposide",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_38884347",
+   "pmid": "38884347",
+   "label": "Anon 2024",
+   "topic": "cross-domain/infectious",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Evidence-based practices for reducing opioid-related overdose deaths include overdose education and naloxone distribution, the use of medications for the treatment of opioid use disorder, and prescription opioid safety. Data are needed on the effectiveness of a community-engaged intervention to reduce opioid-related overdose deaths through enhanced uptake of these practices. METHODS: In this community-level, cluster-randomized trial, we randomly assigned 67 communities in Kentucky, Massachusetts, New York, and Ohio to receive the intervention (34 communities) or a wait-list control (33 communities), stratified according to state. The trial was conducted within the context of both the coronavirus disease 2019 (Covid-19) pandemic and a national surge in the number of fentanyl-related overdose deaths. The trial groups were balanced within states according to urban or rural classification, previous overdose rate, and community population. The primary outcome was the number of opioid-related overdose deaths among community adults. RESULTS: During the comparison period from July 2021 through June 2022, the population-averaged rates of opioid-related overdose deaths were similar in the intervention group and the control group (47.2 deaths per 100,000 population vs. 51.7 per 100,000 population), for an adjusted rate ratio of 0.91 (95% confidence interval, 0.76 to 1.09; P\u2009=\u20090.30). The effect of the intervention on the rate of opioid-related overdose deaths did not differ appreciably according to state, urban or rural category, age, sex, or race or ethnic group. Intervention communities implemented 615 evidence-based practice strategies from the 806 strategies selected by communities (254 involving overdose education and naloxone distribution, 256 involving the use of medications for opioid use disorder, and 105 involving prescription opioid safety). Of these evidence-based practice strategies, only 235 (38%) had been initiated by the start of the comparison year. CONCLUSIONS: In this 12-month multimodal intervention trial involving community coalitions in the deployment of evidence-based practices to reduce opioid overdose deaths, death rates were similar in the intervention group and the control group in the context of the Covid-19 pandemic and the fentanyl-related overdose epidemic. (Funded by the National Institutes of Health; HCS ClinicalTrials.gov number, NCT04111939.).",
+   "intervention_arm": "community-engaged intervention",
+   "control_arm": "wait-list control",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_39047240",
+   "pmid": "39047240",
+   "label": "Litzow 2024",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Many older adults with B-cell precursor acute lymphoblastic leukemia (BCP-ALL) have a relapse despite having a measurable residual disease (MRD)-negative complete remission with combination chemotherapy. The addition of blinatumomab, a bispecific T-cell engager molecule that is approved for the treatment of relapsed, refractory, and MRD-positive BCP-ALL, may have efficacy in patients with MRD-negative remission. METHODS: In a phase 3 trial, we randomly assigned patients 30 to 70 years of age with BCR::ABL1-negative BCP-ALL (with :: indicating fusion) who had MRD-negative remission (defined as <0.01% leukemic cells in bone marrow as assessed on flow cytometry) after induction and intensification chemotherapy to receive four cycles of blinatumomab in addition to four cycles of consolidation chemotherapy or to receive four cycles of consolidation chemotherapy alone. The primary end point was overall survival, and relapse-free survival was a secondary end point. RESULTS: The data and safety monitoring committee reviewed the results from the third efficacy interim analysis and recommended that they be reported. Complete remission with or without full count recovery was observed in 395 of 488 enrolled patients (81%). Of the 224 patients with MRD-negative status, 112 were assigned to each group. The characteristics of the patients were balanced between the groups. At a median follow-up of 43 months, an advantage was observed in the blinatumomab group as compared with the chemotherapy-only group with regard to overall survival (at 3 years: 85% vs. 68%; hazard ratio for death, 0.41; 95% confidence interval [CI], 0.23 to 0.73; P\u2009=\u20090.002), and the 3-year relapse-free survival was 80% with blinatumomab and 64% with chemotherapy alone (hazard ratio for relapse or death, 0.53; 95% CI, 0.32 to 0.87). A higher incidence of neuropsychiatric events was reported in the blinatumomab group than in the chemotherapy-only group. CONCLUSIONS: The addition of blinatumomab to consolidation chemotherapy in adult patients in MRD-negative remission from BCP-ALL significantly improved overall survival. (Funded by the National Institutes of Health and others; E1910 ClinicalTrials.gov number, NCT02003222.).",
+   "intervention_arm": "blinatumomab plus consolidation chemotherapy",
+   "control_arm": "consolidation chemotherapy alone",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_32786187",
+   "pmid": "32786187",
+   "label": "DiNardo 2020",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Older patients with acute myeloid leukemia (AML) have a dismal prognosis, even after treatment with a hypomethylating agent. Azacitidine added to venetoclax had promising efficacy in a previous phase 1b study. METHODS: We randomly assigned previously untreated patients with confirmed AML who were ineligible for standard induction therapy because of coexisting conditions, because they were 75 years of age or older, or both to azacitidine plus either venetoclax or placebo. All patients received a standard dose of azacitidine (75 mg per square meter of body-surface area subcutaneously or intravenously on days 1 through 7 every 28-day cycle); venetoclax (target dose, 400 mg) or matching placebo was administered orally, once daily, in 28-day cycles. The primary end point was overall survival. RESULTS: The intention-to-treat population included 431 patients (286 in the azacitidine-venetoclax group and 145 in the azacitidine-placebo [control] group). The median age was 76 years in both groups (range, 49 to 91). At a median follow-up of 20.5 months, the median overall survival was 14.7 months in the azacitidine-venetoclax group and 9.6 months in the control group (hazard ratio for death, 0.66; 95% confidence interval, 0.52 to 0.85; P<0.001). The incidence of complete remission was higher with azacitidine-venetoclax than with the control regimen (36.7% vs. 17.9%; P<0.001), as was the composite complete remission (complete remission or complete remission with incomplete hematologic recovery) (66.4% vs. 28.3%; P<0.001). Key adverse events included nausea of any grade (in 44% of the patients in the azacitidine-venetoclax group and 35% of those in the control group) and grade 3 or higher thrombocytopenia (in 45% and 38%, respectively), neutropenia (in 42% and 28%), and febrile neutropenia (in 42% and 19%). Infections of any grade occurred in 85% of the patients in the azacitidine-venetoclax group and 67% of those in the control group, and serious adverse events occurred in 83% and 73%, respectively. CONCLUSIONS: In previously untreated patients who were ineligible for intensive chemotherapy, overall survival was longer and the incidence of remission was higher among patients who received azacitidine plus venetoclax than among those who received azacitidine alone. The incidence of febrile neutropenia was higher in the venetoclax-azacitidine group than in the control group. (Funded by AbbVie and Genentech; VIALE-A ClinicalTrials.gov number, NCT02993523.).",
+   "intervention_arm": "azacitidine-venetoclax",
+   "control_arm": "azacitidine-placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_40311141",
+   "pmid": "40311141",
+   "label": "Wang 2025",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "PURPOSE: The combination of the Bruton tyrosine kinase inhibitor ibrutinib with bendamustine-rituximab for first-line treatment of mantle cell lymphoma (MCL) prolonged progression-free survival (PFS), but without improvement in overall survival (OS), likely because of toxicity. Acalabrutinib was shown to be efficacious and less toxic than ibrutinib in a head-to-head trial in chronic lymphocytic leukemia and therefore might lead to better outcomes in MCL. METHODS: Patients 65 years and older with previously untreated MCL received acalabrutinib (100 mg twice daily) or placebo (until disease progression or unacceptable toxicity), plus six cycles of bendamustine (90 mg/m2 once daily; days 1 and 2) and rituximab (375 mg/m2 as a single dose; day 1) followed by rituximab maintenance in responding patients for 2 years. Crossover to acalabrutinib at disease progression was permitted. The primary end point was PFS per the independent review committee; overall response rate and OS were secondary end points. RESULTS: In total, 598 patients were randomly assigned, with 299 in each arm. At a median follow-up of 49.8 months using the reverse Kaplan-Meier method, the median PFS was 66.4 months in the acalabrutinib arm and 49.6 months in the placebo arm (hazard ratio [HR], 0.73 [95% CI, 0.57 to 0.94]; P = .0160). Benefit was seen across all subgroups, including those with high-risk features. Overall response/complete response rates were 91.0%/66.6% and 88.0%/53.5% in the acalabrutinib and placebo arms, respectively. OS was not significantly different (HR, 0.86 [95% CI, 0.65 to 1.13]; P = .27). Grade 3 or greater adverse events were reported in 88.9% and 88.2% in the acalabrutinib and placebo arms, respectively. CONCLUSION: The combination of acalabrutinib with bendamustine-rituximab significantly improved PFS. Clinical benefit of acalabrutinib with bendamustine-rituximab was achieved with manageable toxicity.",
+   "intervention_arm": "acalabrutinib plus bendamustine-rituximab",
+   "control_arm": "placebo plus bendamustine-rituximab",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_38343151",
+   "pmid": "38343151",
+   "label": "Pratz 2024",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "Venetoclax-azacitidine is approved for treatment of patients with newly diagnosed acute myeloid leukemia (AML) ineligible for intensive chemotherapy based on the interim overall survival (OS) analysis of the VIALE-A study (NCT02993523). Here, long-term follow-up is presented to address survival benefit and long-term outcomes with venetoclax-azacitidine. Patients with newly diagnosed AML who were ineligible for intensive chemotherapy were randomized 2:1 to receive venetoclax-azacitidine or placebo-azacitidine. OS was the primary endpoint; complete remission with/without blood count recovery (CR/CRi) was a key secondary endpoint. This final analysis was conducted when 100% of the predefined 360 OS events occurred. In VIALE-A, 431 patients were enrolled to venetoclax-azacitidine (n\u2009=\u2009286) or placebo-azacitidine (n\u2009=\u2009145). At 43.2\u2009months median follow-up, median OS was 14.7\u2009months (95% confidence interval [CI], 12.1-18.7) with venetoclax-azacitidine, and 9.6\u2009months (95% CI, 7.4-12.7) with placebo-azacitidine (hazard ratio, 0.58 [95% CI, 0.47-0.72], p\u2009<\u2009.001); the estimated 24-month OS rate was 37.5% and 16.9%, respectively. Median OS for patients with IDH1/2 mutations and those with measurable residual disease responses was reached in this final analysis. CR/CRi rate was similar to interim analysis. Any-grade hematologic and gastrointestinal adverse events were most common in venetoclax-azacitidine and placebo-azacitidine arms, including thrombocytopenia (47% and 42%) and neutropenia (43% and 29%). No new safety signals were identified. Long-term efficacy and safety confirm venetoclax-azacitidine is an improvement in standard-of-care for patients with AML who are not eligible for intensive chemotherapy because of advanced age or comorbidities.",
+   "intervention_arm": "venetoclax-azacitidine",
+   "control_arm": "placebo-azacitidine",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_28249141",
+   "pmid": "28249141",
+   "label": "Kantarjian 2017",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Blinatumomab, a bispecific monoclonal antibody construct that enables CD3-positive T cells to recognize and eliminate CD19-positive acute lymphoblastic leukemia (ALL) blasts, was approved for use in patients with relapsed or refractory B-cell precursor ALL on the basis of single-group trials that showed efficacy and manageable toxic effects. METHODS: In this multi-institutional phase 3 trial, we randomly assigned adults with heavily pretreated B-cell precursor ALL, in a 2:1 ratio, to receive either blinatumomab or standard-of-care chemotherapy. The primary end point was overall survival. RESULTS: Of the 405 patients who were randomly assigned to receive blinatumomab (271 patients) or chemotherapy (134 patients), 376 patients received at least one dose. Overall survival was significantly longer in the blinatumomab group than in the chemotherapy group. The median overall survival was 7.7 months in the blinatumomab group and 4.0 months in the chemotherapy group (hazard ratio for death with blinatumomab vs. chemotherapy, 0.71; 95% confidence interval [CI], 0.55 to 0.93; P=0.01). Remission rates within 12 weeks after treatment initiation were significantly higher in the blinatumomab group than in the chemotherapy group, both with respect to complete remission with full hematologic recovery (34% vs. 16%, P<0.001) and with respect to complete remission with full, partial, or incomplete hematologic recovery (44% vs. 25%, P<0.001). Treatment with blinatumomab resulted in a higher rate of event-free survival than that with chemotherapy (6-month estimates, 31% vs. 12%; hazard ratio for an event of relapse after achieving a complete remission with full, partial, or incomplete hematologic recovery, or death, 0.55; 95% CI, 0.43 to 0.71; P<0.001), as well as a longer median duration of remission (7.3 vs. 4.6 months). A total of 24% of the patients in each treatment group underwent allogeneic stem-cell transplantation. Adverse events of grade 3 or higher were reported in 87% of the patients in the blinatumomab group and in 92% of the patients in the chemotherapy group. CONCLUSIONS: Treatment with blinatumomab resulted in significantly longer overall survival than chemotherapy among adult patients with relapsed or refractory B-cell precursor ALL. (Funded by Amgen; TOWER ClinicalTrials.gov number, NCT02013167 .).",
+   "intervention_arm": "blinatumomab",
+   "control_arm": "chemotherapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_35443108",
+   "pmid": "35443108",
+   "label": "Montesinos 2022",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: The combination of ivosidenib - an inhibitor of mutant isocitrate dehydrogenase 1 (IDH1) - and azacitidine showed encouraging clinical activity in a phase 1b trial involving patients with newly diagnosed IDH1-mutated acute myeloid leukemia. METHODS: In this phase 3 trial, we randomly assigned patients with newly diagnosed IDH1-mutated acute myeloid leukemia who were ineligible for intensive induction chemotherapy to receive oral ivosidenib (500 mg once daily) and subcutaneous or intravenous azacitidine (75 mg per square meter of body-surface area for 7 days in 28-day cycles) or to receive matched placebo and azacitidine. The primary end point was event-free survival, defined as the time from randomization until treatment failure (i.e., the patient did not have complete remission by week 24), relapse from remission, or death from any cause, whichever occurred first. RESULTS: The intention-to-treat population included 146 patients: 72 in the ivosidenib-and-azacitidine group and 74 in the placebo-and-azacitidine group. At a median follow-up of 12.4 months, event-free survival was significantly longer in the ivosidenib-and-azacitidine group than in the placebo-and-azacitidine group (hazard ratio for treatment failure, relapse from remission, or death, 0.33; 95% confidence interval [CI], 0.16 to 0.69; P\u2009=\u20090.002). The estimated probability that a patient would remain event-free at 12 months was 37% in the ivosidenib-and-azacitidine group and 12% in the placebo-and-azacitidine group. The median overall survival was 24.0 months with ivosidenib and azacitidine and 7.9 months with placebo and azacitidine (hazard ratio for death, 0.44; 95% CI, 0.27 to 0.73; P\u2009=\u20090.001). Common adverse events of grade 3 or higher included febrile neutropenia (28% with ivosidenib and azacitidine and 34% with placebo and azacitidine) and neutropenia (27% and 16%, respectively); the incidence of bleeding events of any grade was 41% and 29%, respectively. The incidence of infection of any grade was 28% with ivosidenib and azacitidine and 49% with placebo and azacitidine. Differentiation syndrome of any grade occurred in 14% of the patients receiving ivosidenib and azacitidine and 8% of those receiving placebo and azacitidine. CONCLUSIONS: Ivosidenib and azacitidine showed significant clinical benefit as compared with placebo and azacitidine in this difficult-to-treat population. Febrile neutropenia and infections were less frequent in the ivosidenib-and-azacitidine group than in the placebo-and-azacitidine group, whereas neutropenia and bleeding were more frequent in the ivosidenib-and-azacitidine group. (Funded by Agios Pharmaceuticals and Servier Pharmaceuticals; AGILE ClinicalTrials.gov number, NCT03173248.).",
+   "intervention_arm": "ivosidenib and azacitidine",
+   "control_arm": "placebo and azacitidine",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_39082668",
+   "pmid": "39082668",
+   "label": "Al-Sawaf 2024",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "In the CLL14 study, patients with previously untreated chronic lymphocytic leukemia (CLL) and coexisting conditions were randomized to 12 cycles of venetoclax-obinutuzumab (Ven-Obi, n\u00a0=\u00a0216) or chlorambucil-obinutuzumab (Clb-Obi, n\u00a0=\u00a0216). Progression-free survival (PFS) was the primary end point. Key secondary end points included time-to-next-treatment (TTNT), rates of undetectable minimal residual disease (uMRD), overall survival (OS), and rates of adverse events. Patient reported outcomes of time until definitive deterioration (TUDD) in quality of life (QoL) were analyzed. At a median observation time of 76.4 months, PFS remained superior for Ven-Obi compared with Clb-Obi (median, 76.2 vs 36.4 months; hazard ratio [HR], 0.40; 95% confidence interval [CI], 0.31-0.52; P\u00a0< .0001). Likewise, TTNT was longer after Ven-Obi (6-year TTNT, 65.2% vs 37.1%; HR, 0.44; 95% CI, 0.33-0.58; P\u00a0< .0001). In the Ven-Obi arm, presence of del(17p), unmutated immunoglobulin heavy-chain variable region, and lymph node size of \u22655 cm were independent prognostic factors for shorter PFS. The 6-year OS rate was 78.7% in the Ven-Obi and 69.2% in the Clb-Obi arm (HR, 0.69; 95% CI, 0.48-1.01; P\u00a0=\u00a0.052). A significantly longer TUDD in global health status/QoL was observed in the Ven-Obi than in the Clb-Obi arm (median, 82.1 vs 65.1 months; HR, 0.70; 95% CI, 0.51-0.97). Follow-up-adjusted second primary malignancies incidence rates were 2.3 and 1.4 per 1000 patient-months in the Ven-Obi and Clb-Obi arm, respectively. The sustained long-term survival and QoL benefits support the use of 1-year fixed-duration Ven-Obi in CLL. This trial was registered at www.ClinicalTrials.gov as #NCT02242942.",
+   "intervention_arm": "Ven-Obi",
+   "control_arm": "Clb-Obi",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_31665578",
+   "pmid": "31665578",
+   "label": "Perl 2019",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Patients with relapsed or refractory acute myeloid leukemia (AML) with mutations in the FMS-like tyrosine kinase 3 gene (FLT3) infrequently have a response to salvage chemotherapy. Gilteritinib is an oral, potent, selective FLT3 inhibitor with single-agent activity in relapsed or refractory FLT3-mutated AML. METHODS: In a phase 3 trial, we randomly assigned adults with relapsed or refractory FLT3-mutated AML in a 2:1 ratio to receive either gilteritinib (at a dose of 120 mg per day) or salvage chemotherapy. The two primary end points were overall survival and the percentage of patients who had complete remission with full or partial hematologic recovery. Secondary end points included event-free survival (freedom from treatment failure [i.e., relapse or lack of remission] or death) and the percentage of patients who had complete remission. RESULTS: Of 371 eligible patients, 247 were randomly assigned to the gilteritinib group and 124 to the salvage chemotherapy group. The median overall survival in the gilteritinib group was significantly longer than that in the chemotherapy group (9.3 months vs. 5.6 months; hazard ratio for death, 0.64; 95% confidence interval [CI], 0.49 to 0.83; P<0.001). The median event-free survival was 2.8 months in the gilteritinib group and 0.7 months in the chemotherapy group (hazard ratio for treatment failure or death, 0.79; 95% CI, 0.58 to 1.09). The percentage of patients who had complete remission with full or partial hematologic recovery was 34.0% in the gilteritinib group and 15.3% in the chemotherapy group (risk difference, 18.6 percentage points; 95% CI, 9.8 to 27.4); the percentages with complete remission were 21.1% and 10.5%, respectively (risk difference, 10.6 percentage points; 95% CI, 2.8 to 18.4). In an analysis that was adjusted for therapy duration, adverse events of grade 3 or higher and serious adverse events occurred less frequently in the gilteritinib group than in the chemotherapy group; the most common adverse events of grade 3 or higher in the gilteritinib group were febrile neutropenia (45.9%), anemia (40.7%), and thrombocytopenia (22.8%). CONCLUSIONS: Gilteritinib resulted in significantly longer survival and higher percentages of patients with remission than salvage chemotherapy among patients with relapsed or refractory FLT3-mutated AML. (Funded by Astellas Pharma; ADMIRAL ClinicalTrials.gov number, NCT02421939.).",
+   "intervention_arm": "gilteritinib",
+   "control_arm": "salvage chemotherapy",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_39284381",
+   "pmid": "39284381",
+   "label": "Monk 2024",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: The phase III PRIMA/ENGOT-OV26/GOG-3012 trial met its primary endpoint. Niraparib first-line maintenance significantly prolonged progression-free survival (PFS) among patients with newly diagnosed advanced ovarian cancer that responded to first-line platinum-based chemotherapy, regardless of homologous recombination deficiency (HRD) status. Final overall survival (OS) results are reported. PATIENTS AND METHODS: Patients were randomized 2:1 to niraparib or placebo, stratified by response to first-line treatment, receipt of neoadjuvant chemotherapy, and tumor HRD status. After reaching 60% target maturity, OS was evaluated via a stratified log-rank test using randomization stratification factors and summarized using Kaplan-Meier methodology. OS testing was hierarchical [overall population first, then the homologous recombination-deficient (HRd) population]. Other secondary outcomes and long-term safety were assessed; an updated, ad hoc analysis of investigator-assessed PFS was also conducted (cut-off date, 8 April 2024). RESULTS: The median follow-up was 73.9 months. In the overall population, the OS hazard ratio was 1.01 [95% confidence interval (CI) 0.84-1.23; P\u00a0= 0.8834] for niraparib (n\u00a0= 487) versus placebo (n\u00a0= 246). In the HRd (n\u00a0=\u00a0373) and homologous recombination-proficient (n\u00a0= 249) populations, the OS hazard ratios were 0.95 (95% CI 0.70-1.29) and 0.93 (95% CI 0.69-1.26), respectively. Subsequent poly(ADP-ribose) polymerase inhibitor therapy was received by 11.7% and 15.8% of niraparib patients and 37.8% and 48.4% of placebo patients in the overall and HRd populations, respectively. The 5-year PFS rate numerically favored niraparib in the overall (niraparib, 22%; placebo, 12%) and HRd populations (niraparib, 35%; placebo, 16%). Myelodysplastic syndromes/acute myeloid leukemia incidence was <2.5% (niraparib, 2.3%; placebo, 1.6%). No new safety signals were observed. CONCLUSIONS: In patients with newly diagnosed advanced ovarian cancer at high risk of recurrence, there was no difference in OS between treatment arms. In the HRd population, patients alive at 5 years were two times as likely to be progression free with niraparib treatment than placebo. Long-term safety remained consistent with the established niraparib safety profile.",
+   "intervention_arm": "niraparib",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_40198878",
+   "pmid": "40198878",
+   "label": "Sharman 2025",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "Acalabrutinib is a Bruton tyrosine kinase inhibitor approved for the treatment of chronic lymphocytic leukemia. We present results from ELEVATE-TN after a median follow-up of 74.5 months. Overall, 535 patients were randomized (acalabrutinib-obinutuzumab, n = 179; acalabrutinib, n = 179; chlorambucil-obinutuzumab, n = 177). Median age was 70 years, 63.0% had unmutated immunoglobulin heavy chain variable region gene (uIGHV), 13.6% had del(17p) and/or mutated TP53, and 17% had complex karyotype (CK; \u22653 chromosomal abnormalities). Median progression-free survival (PFS) was not reached (NR) for acalabrutinib-obinutuzumab and acalabrutinib vs 27.8 months for chlorambucil-obinutuzumab (both P < .0001); estimated 72-month overall PFS rates were 78.0%, 61.5%, and 17.2%, respectively. Acalabrutinib-obinutuzumab resulted in improved PFS vs acalabrutinib monotherapy (hazard ratio [HR], 0.58; P = .0229). Patients with uIGHV, del(17p) and/or mutated TP53, or CK had significantly improved PFS with acalabrutinib \u00b1 obinutuzumab vs chlorambucil-obinutuzumab (P < .0001, P \u2264 .0009, and P < .0001 for both acalabrutinib-containing arms, respectively). Median overall survival (OS) was NR for all treatments, with significantly longer OS for acalabrutinib-obinutuzumab than chlorambucil-obinutuzumab (HR, 0.62; P = .0349). Estimated 72-month OS rates were 83.9%, 75.5%, and 74.7% for acalabrutinib-obinutuzumab, acalabrutinib, and chlorambucil-obinutuzumab, respectively. Adverse events (AEs) occurring after >4 years were mostly grade 1 to 2. Rates of AEs, serious AEs, and events of clinical interest were similar between acalabrutinib-containing arms and consistent with the known safety profiles of acalabrutinib and obinutuzumab. Efficacy and safety of acalabrutinib-containing arms were maintained, with longer PFS in both acalabrutinib arms than chlorambucil-obinutuzumab including in patients with high-risk features. This trial was registered at www.ClinicalTrials.gov as #NCT02475681.",
+   "intervention_arm": "acalabrutinib-obinutuzumab",
+   "control_arm": "chlorambucil-obinutuzumab",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_36228963",
+   "pmid": "36228963",
+   "label": "Geyer 2022",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: The randomized, double-blind OlympiA trial compared 1 year of the oral poly(adenosine diphosphate-ribose) polymerase inhibitor, olaparib, to matching placebo as adjuvant therapy for patients with pathogenic or likely pathogenic variants in germline BRCA1 or BRCA2 (gBRCA1/2pv) and high-risk, human epidermal growth factor receptor 2-negative, early breast cancer (EBC). The first pre-specified interim analysis (IA) previously demonstrated statistically significant improvement in invasive disease-free survival (IDFS) and distant disease-free survival (DDFS). The olaparib group had fewer deaths than the placebo group, but the difference did not reach statistical significance for overall survival (OS). We now report the pre-specified second IA of OS with updates of IDFS, DDFS, and safety. PATIENTS AND METHODS: One thousand eight hundred and thirty-six patients were randomly assigned to olaparib or placebo following (neo)adjuvant chemotherapy, surgery, and radiation therapy if indicated. Endocrine therapy was given concurrently with study medication for hormone receptor-positive cancers. Statistical significance for OS at this IA required P < 0.015. RESULTS: With a median follow-up of 3.5 years, the second IA of OS demonstrated significant improvement in the olaparib group relative to the placebo group [hazard ratio 0.68; 98.5% confidence interval (CI) 0.47-0.97; P\u00a0= 0.009]. Four-year OS was 89.8% in the olaparib group and 86.4% in the placebo group (\u0394 3.4%, 95% CI\u00a0-0.1% to 6.8%). Four-year IDFS for the olaparib group versus placebo group was 82.7% versus 75.4% (\u0394 7.3%, 95% CI 3.0% to 11.5%) and 4-year DDFS was 86.5% versus 79.1% (\u0394 7.4%, 95% CI 3.6% to 11.3%), respectively. Subset analyses for OS, IDFS, and DDFS demonstrated benefit across major subgroups. No new safety signals were identified including no new cases of acute myeloid leukemia or myelodysplastic syndrome. CONCLUSION: With 3.5 years of median follow-up, OlympiA demonstrates statistically significant improvement in OS with adjuvant olaparib compared with placebo for gBRCA1/2pv-associated EBC and maintained improvements in the previously reported, statistically significant endpoints of IDFS and DDFS with no new safety signals.",
+   "intervention_arm": "olaparib",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_40479620",
+   "pmid": "40479620",
+   "label": "Sharman 2025",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "PURPOSE: Pirtobrutinib, a noncovalent, Bruton tyrosine kinase inhibitor (BTKi), has shown clinical efficacy and a favorable safety profile. BRUIN CLL-321 was an open-label, randomized phase III study conducted exclusively in patients with R/R chronic lymphocytic leukemia (CLL)/small lymphocytic lymphoma (SLL) previously treated with cBTKi, and compared pirtobrutinib with investigator's choice (IC) of idelalisib/rituximab (IdelaR) or bendamustine/rituximab (BR). METHODS: Patients were randomly assigned 1:1 to receive pirtobrutinib (200 mg once daily) or IC of IdelaR or BR, and were stratified by previous use of venetoclax and del(17p). The primary end point was independent review committee-assessed progression-free survival (PFS). Secondary end points included time to next treatment or death (TTNT), overall survival (OS), and safety. The primary PFS end point was met at the time of the primary analysis (August 29, 2023), and updated results are reported from the final OS analysis (August 29, 2024). RESULTS: A total of 238 patients were randomly assigned to receive pirtobrutinib (n = 119) or IC (n = 119; IdelaR [n = 82], BR [n = 37]). The PFS hazard ratio (HR) was 0.54 ([95% CI, 0.39 to 0.75]; P = .0002), with a median PFS of 14 months (95% CI, 11.2 to 16.6) in the pirtobrutinib group and 8.7 months (95% CI, 8.1 to 10.4) with IC. The unadjusted OS HR was 1.09 ([95% CI, 0.68 to 1.75]; P = .7202), and 18-month OS rate was 73.4% (95% CI, 63.9 to 80.7) in the pirtobrutinib group and 70.8% (95% CI, 60.9 to 78.7) with IC. Median TTNT was 24 months (95% CI, 17.8 to 29.7) with pirtobrutinib versus 10.9 months (95% CI, 8.7 to 12.5) with IC (HR, 0.37 [95% CI, 0.25 to 0.52]). At a median follow-up of 17.2 months, grade \u22653 treatment-emergent adverse events (AEs) were lower with pirtobrutinib (57.7%) than IC (73.4%). Treatment discontinuation due to AE occurred in 20 (17.2%) patients receiving pirtobrutinib and 38 (34.9%) patients receiving IC. CONCLUSION: Pirtobrutinib improved PFS and TTNT, and demonstrated favorable tolerability, versus IdelaR/BR in exclusively cBTKi pretreated patients with CLL/SLL.",
+   "intervention_arm": "pirtobrutinib",
+   "control_arm": "investigator's choice (idelalisib/rituximab or bendamustine/rituximab)",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  },
+  {
+   "id": "cd_28644114",
+   "pmid": "28644114",
+   "label": "Stone 2017",
+   "topic": "cross-domain/transplant_heme",
+   "class": "under_determined",
+   "abstract": "BACKGROUND: Patients with acute myeloid leukemia (AML) and a FLT3 mutation have poor outcomes. We conducted a phase 3 trial to determine whether the addition of midostaurin - an oral multitargeted kinase inhibitor that is active in patients with a FLT3 mutation - to standard chemotherapy would prolong overall survival in this population. METHODS: We screened 3277 patients, 18 to 59 years of age, who had newly diagnosed AML for FLT3 mutations. Patients were randomly assigned to receive standard chemotherapy (induction therapy with daunorubicin and cytarabine and consolidation therapy with high-dose cytarabine) plus either midostaurin or placebo; those who were in remission after consolidation therapy entered a maintenance phase in which they received either midostaurin or placebo. Randomization was stratified according to subtype of FLT3 mutation: point mutation in the tyrosine kinase domain (TKD) or internal tandem duplication (ITD) mutation with either a high ratio (>0.7) or a low ratio (0.05 to 0.7) of mutant to wild-type alleles (ITD [high] and ITD [low], respectively). Allogeneic transplantation was allowed. The primary end point was overall survival. RESULTS: A total of 717 patients underwent randomization; 360 were assigned to the midostaurin group, and 357 to the placebo group. The FLT3 subtype was ITD (high) in 214 patients, ITD (low) in 341 patients, and TKD in 162 patients. The treatment groups were well balanced with respect to age, race, FLT3 subtype, cytogenetic risk, and blood counts but not with respect to sex (51.7% in the midostaurin group vs. 59.4% in the placebo group were women, P=0.04). Overall survival was significantly longer in the midostaurin group than in the placebo group (hazard ratio for death, 0.78; one-sided P=0.009), as was event-free survival (hazard ratio for event or death, 0.78; one-sided P=0.002). In both the primary analysis and an analysis in which data for patients who underwent transplantation were censored, the benefit of midostaurin was consistent across all FLT3 subtypes. The rate of severe adverse events was similar in the two groups. CONCLUSIONS: The addition of the multitargeted kinase inhibitor midostaurin to standard chemotherapy significantly prolonged overall and event-free survival among patients with AML and a FLT3 mutation. (Funded by the National Cancer Institute and Novartis; ClinicalTrials.gov number, NCT00651261 .).",
+   "intervention_arm": "midostaurin",
+   "control_arm": "placebo",
+   "claude_original": null,
+   "true": {
+    "intervention_events": null,
+    "intervention_n": null,
+    "control_events": null,
+    "control_n": null,
+    "basis": "Adjudicated under-determined: mortality effect estimate present, no per-arm death counts."
+   }
+  }
+ ]
+}

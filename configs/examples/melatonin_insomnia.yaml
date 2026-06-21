@@ -1,0 +1,160 @@
+# Living Systematic Review Configuration
+# Topic: Melatonin for primary sleep disorders
+# Reference: Ferracioli-Oda E, Qawasmi A, Bloch MH. PLoS ONE 2013;8(5):e63773
+#            (PMID 23691095; PMC3656905; doi:10.1371/journal.pone.0063773)
+#
+# SECOND OUT-OF-SAMPLE VALIDATION CONFIG (added per reviewer M1).
+# Authored ONCE from the eligibility criteria stated in the reference review's
+# Methods section. The reference review's included-study PMID list
+# (data/oos_melatonin_insomnia/ground_truth.json) was NOT consulted while writing
+# the search terms or screening criteria below. The screening prompt methodology
+# (triple-run, temperature 0.3, "when in doubt include", confidence
+# >0.95-to-exclude, criterion-level structured JSON) is locked and identical to
+# the development topic (statins for sepsis) and the first OOS topic
+# (corticosteroids for CAP). Only this YAML changed.
+#
+# This topic is deliberately STRUCTURALLY DIFFERENT from the two existing topics
+# (both adult critical-care/ID RCT-vs-placebo MORTALITY questions): here the
+# outcomes are CONTINUOUS (sleep-onset latency, total sleep time, sleep quality),
+# the population is OUTPATIENT and spans ADULTS AND CHILDREN, and eligibility is
+# messier (three conditions: primary insomnia, delayed sleep phase syndrome, REM
+# sleep behaviour disorder).
+
+review:
+  title: "Melatonin for primary sleep disorders: a living systematic review"
+  authors:
+    - "Hayden Farquhar"
+  affiliation: "Independent Researcher, Finley, NSW, Australia"
+
+# PICO framework — transcribed from Ferracioli-Oda et al. 2013 eligibility criteria
+pico:
+  population: "Adults or children diagnosed with a primary sleep disorder (DSM-IV), e.g. primary insomnia, delayed sleep phase syndrome, or REM sleep behaviour disorder"
+  intervention: "Exogenous melatonin (any dose, route, or formulation; immediate- or prolonged-release)"
+  comparator: "Placebo"
+  outcomes:
+    primary:
+      - "Sleep-onset latency"
+      - "Total sleep time"
+      - "Sleep quality"
+    secondary:
+      - "Sleep efficiency"
+      - "Wake after sleep onset"
+
+# PubMed search strategy — melatonin AND sleep-disorder population AND RCT filter.
+# Mirrors the reference review's own strategy ("Melatonin" AND "Sleep Disorder",
+# limited to RCTs) which returned 268 records to 2012; run to the present it will
+# also surface post-2012 melatonin sleep RCTs (the living-surveillance signal).
+search:
+  database: "pubmed"
+  intervention_terms:
+    mesh:
+      - '"Melatonin"[MeSH Terms]'
+    free_text:
+      - "melatonin[tiab]"
+
+  # Population scoped to (primary) sleep disorders. Broad sleep-disorder terms are
+  # used because the reference protocol's population spans primary insomnia, DSPS
+  # and RBD — not insomnia alone. Bare "sleep"[tiab] was deliberately NOT used
+  # (over-broad). Distinguishing PRIMARY from SECONDARY sleep disorders is left to
+  # screening (the protocol's defining eligibility distinction), not the search.
+  # This scoping was decided on search size/scope alone; the included-PMID list
+  # was not consulted.
+  population_terms:
+    mesh:
+      - '"Sleep Wake Disorders"[MeSH Terms]'
+      - '"Sleep Initiation and Maintenance Disorders"[MeSH Terms]'
+    free_text:
+      - "insomnia[tiab]"
+      - '"sleep disorder"[tiab]'
+      - '"sleep disorders"[tiab]'
+      - '"sleep onset"[tiab]'
+      - '"sleep latency"[tiab]'
+      - '"delayed sleep phase"[tiab]'
+
+  study_type_filter:
+    - '"randomized controlled trial"[pt]'
+    - '"controlled clinical trial"[pt]'
+    - "randomized[tiab]"
+    - "randomised[tiab]"
+    - "placebo[tiab]"
+    - '"clinical trial"[tiab]'
+
+# Screening criteria — transcribed from Ferracioli-Oda et al. 2013 eligibility criteria
+screening:
+  inclusion_criteria:
+    - criterion: "primary_rct"
+      description: "Primary, randomised, placebo-controlled trial. Must be a PRIMARY trial report — not a secondary analysis, post-hoc analysis, pooled/individual-patient meta-analysis, systematic review, or ancillary study of a previously published trial."
+    - criterion: "primary_sleep_disorder_population"
+      description: "Participants (adults OR children) diagnosed with a PRIMARY sleep disorder as defined by DSM-IV — primary insomnia, delayed sleep phase syndrome, REM sleep behaviour disorder, or similar. A primary sleep disorder is one NOT attributable to another medical, neurological, or psychiatric condition, substance use, shift work, or jet lag."
+    - criterion: "melatonin_intervention"
+      description: "The randomised intervention is EXOGENOUS MELATONIN (any dose, route, or formulation, immediate- or prolonged-release)."
+    - criterion: "placebo_comparator"
+      description: "Comparator is placebo."
+    - criterion: "sleep_outcome"
+      description: "Reports at least one of: sleep-onset latency, total sleep time, sleep quality, sleep efficiency, or wake after sleep onset."
+    - criterion: "sample_size"
+      description: "At least 10 participants for a parallel-group design, or at least 5 participants for a crossover design."
+
+  exclusion_criteria:
+    - criterion: "not_primary_rct"
+      description: "Observational studies, case reports, case series, systematic reviews, meta-analyses, editorials, letters, narrative reviews, non-randomised studies, non-placebo-controlled studies, AND secondary/post-hoc analyses of previously published trials."
+    - criterion: "secondary_sleep_disorder"
+      description: "Sleep disturbance that is SECONDARY to another condition — a medical/neurological disease (e.g., dementia, Parkinson's, cancer), a psychiatric disorder, substance use, shift work, or jet lag — i.e., NOT a primary sleep disorder."
+    - criterion: "wrong_intervention"
+      description: "Melatonin is not the randomised intervention: e.g., the trial randomises a melatonin-RECEPTOR AGONIST (ramelteon, agomelatine, tasimelteon) rather than melatonin itself, or another hypnotic, or melatonin is only background/co-intervention."
+    - criterion: "animal_study"
+      description: "Animal or in-vitro studies."
+    - criterion: "insufficient_size_or_data"
+      description: "Fewer than 10 participants (parallel) or 5 (crossover), or a conference abstract/record with no extractable sleep-outcome data."
+
+# Extraction configuration (not exercised in the out-of-sample SCREENING test;
+# the released extraction prompt is currently statin-specific)
+extraction:
+  mortality_timepoint_hierarchy: []
+  effect_measure: "WMD"
+
+# Model configuration — IDENTICAL to the development topic (locked methodology)
+models:
+  screening:
+    provider: "anthropic"
+    model: "claude-haiku-4-5-20251001"
+    temperature: 0.3
+    n_runs: 3
+  extraction:
+    provider: "anthropic"
+    model: "claude-sonnet-4-20250514"
+    temperature: 0.0
+
+# Schedule
+schedule:
+  frequency: "monthly"
+  cron: "0 6 1 * *"
+
+# Ground truth for OUT-OF-SAMPLE validation (all 19 included trials are
+# PubMed-indexed; see data/oos_melatonin_insomnia/ground_truth.json)
+validation:
+  reference_review:
+    title: "Meta-Analysis: Melatonin for the Treatment of Primary Sleep Disorders"
+    authors: ["Ferracioli-Oda E", "Qawasmi A", "Bloch MH"]
+    pmid: "23691095"
+    year: 2013
+  included_pmids:
+    - "21091391"   # Wade 2011
+    - "20561180"   # Kunz 2010
+    - "20668840"   # van Geijlswijk 2010
+    - "19584739"   # Luthringer 2009
+    - "19225268"   # Garzón 2009
+    - "18036082"   # Lemoine 2007
+    - "17875243"   # Wade 2007
+    - "16295212"   # Mundey 2005
+    - "14566165"   # Smits 2003
+    - "12790159"   # Almeida Montes 2002
+    - "11211063"   # Kayumov 2001
+    - "11292231"   # Smits 2001
+    - "11600532"   # Zhdanova 2001
+    - "9850013"    # Dawson 1998
+    - "9682186"    # Nagtegaal 1998
+    - "8795804"    # Ellis 1996
+    - "8552931"    # Haimov 1995
+    - "1674014"    # Dahlitz 1991
+    - "2306332"    # James 1989

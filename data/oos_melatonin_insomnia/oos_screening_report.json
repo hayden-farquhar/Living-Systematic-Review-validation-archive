@@ -1,0 +1,177 @@
+{
+  "timestamp": "2026-05-30T01:40:26.482937+00:00",
+  "config": "configs/examples/melatonin_insomnia.yaml",
+  "harness": "HardenedScreener (aborts on billing 400; retries 429/5xx; released decision logic otherwise)",
+  "n_billing_error_records": 0,
+  "reference_review": "Meta-Analysis: Melatonin for the Treatment of Primary Sleep Disorders",
+  "search": {
+    "query": "(\"Melatonin\"[MeSH Terms] OR melatonin[tiab]) AND (\"Sleep Wake Disorders\"[MeSH Terms] OR \"Sleep Initiation and Maintenance Disorders\"[MeSH Terms] OR insomnia[tiab] OR \"sleep disorder\"[tiab] OR \"sleep disorders\"[tiab] OR \"sleep onset\"[tiab] OR \"sleep latency\"[tiab] OR \"delayed sleep phase\"[tiab]) AND (\"randomized controlled trial\"[pt] OR \"controlled clinical trial\"[pt] OR randomized[tiab] OR randomised[tiab] OR placebo[tiab] OR \"clinical trial\"[tiab])",
+    "n_retrieved": 836,
+    "n_ground_truth_pubmed_indexed": 19,
+    "n_ground_truth_retrieved": 19,
+    "ground_truth_missed_by_search": [],
+    "ground_truth_retrieved_pmids": [
+      "11211063",
+      "11292231",
+      "11600532",
+      "12790159",
+      "14566165",
+      "16295212",
+      "1674014",
+      "17875243",
+      "18036082",
+      "19225268",
+      "19584739",
+      "20561180",
+      "20668840",
+      "21091391",
+      "2306332",
+      "8552931",
+      "8795804",
+      "9682186",
+      "9850013"
+    ]
+  },
+  "screening": {
+    "n_included_by_screener": 24,
+    "tp": 13,
+    "fp": 11,
+    "tn": 806,
+    "fn": 6,
+    "sensitivity": 0.6842105263157895,
+    "specificity": 0.9865361077111383,
+    "ppv": 0.5416666666666666,
+    "npv": 0.9926108374384236,
+    "accuracy": 0.9796650717703349,
+    "f1": 0.6046511627906976,
+    "cohens_kappa": 0.594360086767895,
+    "n_total": 836
+  },
+  "inter_rater_agreement": {
+    "pairwise_kappas": [
+      0.9588815384993736,
+      0.9790234355397194,
+      0.9790339569644374
+    ],
+    "mean_pairwise_kappa": 0.9723129770011768,
+    "min_pairwise_kappa": 0.9588815384993736,
+    "max_pairwise_kappa": 0.9790339569644374
+  },
+  "errors": {
+    "false_negatives": [
+      {
+        "pmid": "20561180",
+        "decision": "EXCLUDE",
+        "confidence": 0.9499999999999998,
+        "reasoning": "Majority vote: 3/3 runs \u2192 EXCLUDE (agreement: 100%). While this is a primary, randomised, double-blind, placebo-controlled trial of exogenous melatonin in REM sleep behaviour disorder (a primary sleep disorder), it fails the sample size criterion with only 8 participants in a crossover design. The inclusion criterion requires at least 5 participants for crossover designs, which is technically met; however, the critical issue is that the study does not report standard sleep outcomes (sleep-onset latency, total sleep time, sleep quality, sleep efficiency, or wake after sleep onset). Instead, it reports only REM sleep muscle atonia measures and clinical global impression, which do not align with the specified outcome measures for this review."
+      },
+      {
+        "pmid": "19225268",
+        "decision": "EXCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 EXCLUDE (agreement: 100%). While this is a randomized, double-blind, placebo-controlled trial with adequate sample size (n=22) and melatonin intervention reporting sleep quality outcomes, the population does not clearly meet the primary sleep disorder criterion. The abstract explicitly states the study 'discarding secondary insomnia,' which suggests participants may have secondary sleep disorders rather than primary sleep disorders as defined by DSM-IV. The lack of explicit DSM-IV diagnosis confirmation and the mention of excluding secondary insomnia creates substantial uncertainty about whether participants truly have primary sleep disorders."
+      },
+      {
+        "pmid": "16295212",
+        "decision": "EXCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 EXCLUDE (agreement: 100%). While this is a primary RCT of melatonin versus placebo in DSPS (a primary sleep disorder), the study reports only circadian phase outcomes (dim light melatonin onset) as the primary result. The abstract mentions 'changes in sleep time' only as a secondary, weaker relationship and does not explicitly report sleep-onset latency, total sleep time, sleep quality, sleep efficiency, or wake after sleep onset as measured outcomes. The sample size of 13 participants meets the minimum threshold for a parallel-group design, but the lack of clearly reported sleep-specific outcomes is a critical gap."
+      },
+      {
+        "pmid": "11600532",
+        "decision": "EXCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 2/3 runs \u2192 EXCLUDE (agreement: 67%). While this is a well-designed double-blind, placebo-controlled RCT with adequate sample size and appropriate melatonin intervention, it fails the primary sleep disorder population criterion. The study explicitly includes control subjects who 'slept normally' (n=15) alongside insomniacs, and critically, the abstract states 'their sleep was unaffected by any melatonin dose'\u2014indicating the control group did not have a diagnosed primary sleep disorder. The study population is mixed and does not clearly meet DSM-IV criteria for primary insomnia as the primary inclusion criterion."
+      },
+      {
+        "pmid": "1674014",
+        "decision": "EXCLUDE",
+        "confidence": 0.98,
+        "reasoning": "Majority vote: 3/3 runs \u2192 EXCLUDE (agreement: 100%). While this is a randomised, double-blind, placebo-controlled trial of melatonin in participants with delayed sleep phase syndrome (a primary sleep disorder), it fails the sample size criterion with only 8 participants in a crossover design, which requires a minimum of 5 participants. However, the critical issue is that the study reports sleep-onset latency and wake time but does NOT report total sleep time as a primary outcome\u2014it only mentions total sleep time as a secondary observation ('slightly less on melatonin'). More importantly, the abstract does not clearly report sleep quality or sleep efficiency. The sample size of 8 is borderline acceptable for a crossover design (\u22655 required), but the insufficient reporting of key sleep outcomes and the marginal sample size together warrant exclusion."
+      },
+      {
+        "pmid": "2306332",
+        "decision": "EXCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 EXCLUDE (agreement: 100%). While this is a randomized controlled trial with melatonin intervention in insomnia patients meeting sample size requirements, the abstract does not explicitly state that a placebo comparator was used. The phrase 'double-blind design' suggests blinding but does not confirm placebo control; the study may have used active comparators or other designs. Without explicit confirmation of placebo as the comparator, this criterion cannot be definitively met, and the exclusion criterion 'not_primary_rct' (lack of confirmed placebo control) applies with high confidence."
+      }
+    ],
+    "false_positives": [
+      {
+        "pmid": "36583881",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a double-blind randomized controlled trial comparing melatonin (3mg) to placebo in children (7-12 years) with primary insomnia (sleep initiation and maintenance difficulties). The study reports multiple relevant sleep outcomes (sleep onset latency, sleep duration, sleep quality) and includes 60 participants (30 per group), exceeding the minimum sample size requirement. All inclusion criteria are met and no exclusion criteria apply."
+      },
+      {
+        "pmid": "33806529",
+        "decision": "INCLUDE",
+        "confidence": 0.85,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a double-blind, placebo-controlled RCT of exogenous melatonin (2 mg) in women aged 55+ with insomnia (PSQI \u2265 5), meeting the core inclusion criteria. The study reports sleep quality as a primary outcome (PSQI improved in melatonin group, p=0.01), and the sample size (n=38) exceeds the minimum threshold. While the primary focus is cardiometabolic outcomes rather than sleep, the study clearly meets all inclusion criteria for this systematic review on melatonin for primary sleep disorders."
+      },
+      {
+        "pmid": "33157425",
+        "decision": "INCLUDE",
+        "confidence": 0.9499999999999998,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary, double-blind, randomised, placebo-controlled trial in middle-aged adults with primary insomnia (a DSM-IV primary sleep disorder). The intervention is exogenous melatonin (3 mg fast-release), the comparator is placebo, and multiple sleep outcomes are reported (sleep latency, sleep efficiency, wake after sleep onset, total sleep time, sleep quality via PSQI). The sample size (n=97) exceeds the minimum threshold of 10 participants for a parallel-group design."
+      },
+      {
+        "pmid": "32682347",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary RCT of exogenous melatonin (0.5 mg) versus placebo in adults with DSWPD (a primary sleep disorder per DSM-IV), with adequate sample size (n=104) and multiple sleep outcomes including sleep onset latency and sleep efficiency. The study meets all inclusion criteria and no exclusion criteria apply."
+      },
+      {
+        "pmid": "31019996",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary randomized, double-blind, placebo-controlled trial of prolonged-release melatonin in adults with idiopathic REM sleep behavior disorder (iRBD), a primary sleep disorder recognized in DSM-IV. The study meets all inclusion criteria: it is a primary RCT with 30 participants (exceeding the minimum of 10 for parallel design), uses exogenous melatonin as the intervention, includes placebo comparator, and reports sleep-related outcomes (RBDQ-KR, Pittsburgh Sleep Quality Index, sleep diary data on dream-enacting behaviors). No exclusion criteria apply."
+      },
+      {
+        "pmid": "29912983",
+        "decision": "INCLUDE",
+        "confidence": 0.9499999999999998,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary, double-blind, randomised, placebo-controlled trial of exogenous melatonin (0.5 mg fast-release) in adults with clinically diagnosed Delayed Sleep-Wake Phase Disorder (DSWPD), a primary sleep disorder. The study reports multiple sleep outcomes including actigraphic sleep onset time (primary), sleep efficiency, and subjective sleep measures, with adequate sample size (n=116 randomised). All inclusion criteria are met and no exclusion criteria apply."
+      },
+      {
+        "pmid": "20712869",
+        "decision": "INCLUDE",
+        "confidence": 0.9499999999999998,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary randomised placebo-controlled trial of prolonged-release melatonin in adults with primary insomnia (DSM-IV diagnosis), with a large sample size (791 participants) and multiple relevant sleep outcomes (sleep latency, PSQI, sleep quality measures). All inclusion criteria are met and no exclusion criteria apply."
+      },
+      {
+        "pmid": "20044310",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a randomized, double-blind, placebo-controlled crossover trial of exogenous melatonin (5mg) in adults with Delayed Sleep Phase Syndrome, a primary sleep disorder. The study reports sleep outcomes including sleep continuity improvements and meets all inclusion criteria with adequate sample size (n=20). The primary focus on depression is a secondary outcome, but sleep outcomes are clearly measured via polysomnography."
+      },
+      {
+        "pmid": "14715322",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a randomised, placebo-controlled trial of exogenous melatonin (2 mg controlled-release) in adults aged \u226555 years with primary insomnia. The study reports sleep outcomes assessed via the Leeds Sleep Evaluation Questionnaire and includes 372 participants with complete datasets, exceeding the minimum sample size requirement. The trial meets all inclusion criteria and no exclusion criteria definitively apply."
+      },
+      {
+        "pmid": "9485533",
+        "decision": "UNCERTAIN",
+        "confidence": 0.6166666666666667,
+        "reasoning": "Majority vote: 3/3 runs \u2192 UNCERTAIN (agreement: 100%). The study is a placebo-controlled, double-blind, crossover RCT of melatonin in age-related sleep-maintenance insomnia with reported sleep outcomes (sleep latency, total sleep time, sleep efficiency, wake after sleep onset), meeting most inclusion criteria. However, the sample size is not explicitly stated in the abstract, making it unclear whether the study meets the minimum threshold of 5 participants for a crossover design; this is the primary source of uncertainty. The population appears to represent a primary sleep disorder (age-related sleep-maintenance insomnia), and the intervention and comparator are appropriate."
+      },
+      {
+        "pmid": "1912128",
+        "decision": "INCLUDE",
+        "confidence": 0.85,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a double-blind, placebo-controlled trial of exogenous melatonin in patients with chronic insomnia, with 13 participants (exceeding the crossover threshold of 5). The study reports sleep outcomes (total sleep time and daytime alertness) and meets the primary inclusion criteria. The main uncertainty is whether the population is explicitly diagnosed with a DSM-IV primary sleep disorder versus simply 'chronic insomnia,' but the MeSH term 'Sleep Initiation and Maintenance Disorders' and clinical context strongly suggest a primary sleep disorder diagnosis."
+      }
+    ]
+  },
+  "cost": {
+    "total_api_calls": 2508,
+    "total_input_tokens": 4563357,
+    "total_output_tokens": 820509,
+    "total_cost_usd": 6.9327,
+    "model": "claude-haiku-4-5-20251001",
+    "n_runs_per_article": 3,
+    "temperature": 0.3
+  }
+}

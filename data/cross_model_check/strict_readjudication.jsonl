@@ -1,0 +1,75 @@
+{"id": "papazian_2013", "topic": "statins/sepsis (development)", "label": "Papazian 2013 (STATIN-VAP)", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "mathur_2013", "topic": "corticosteroids/meningitis", "label": "Mathur 2013 (neonatal meningitis)", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_483371", "topic": "corticosteroids/meningitis", "label": "Bademosi O 1979", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_12432041", "topic": "corticosteroids/meningitis", "label": "de Gans J 2002", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_7603807", "topic": "corticosteroids/meningitis", "label": "Kilpi T 1995", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_22346503", "topic": "corticosteroids/meningitis", "label": "King SM 1994", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_2644815", "topic": "corticosteroids/meningitis", "label": "Lebel MH 1989", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_12133656", "topic": "corticosteroids/meningitis", "label": "Molyneux EM 2002", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_18077808", "topic": "corticosteroids/meningitis", "label": "Nguyen TH 2007", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_2027357", "topic": "corticosteroids/meningitis", "label": "Odio CM 1991", "has_counts": true, "kind": "computable-percentage", "quote": "7 of the surviving 51 dexamethasone-treated children (14 percent) and 18 of 48 surviving controls (38 percent)", "error": null}
+{"id": "men_17968821", "topic": "corticosteroids/meningitis", "label": "Peltola H 2007", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_17921553", "topic": "corticosteroids/meningitis", "label": "Sankar J 2007", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_8102428", "topic": "corticosteroids/meningitis", "label": "Schaad UB 1993", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_10401941", "topic": "corticosteroids/meningitis", "label": "Thomas R 1999", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "men_7770303", "topic": "corticosteroids/meningitis", "label": "Wald ER 1995", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_32446323", "topic": "cross-domain/cardiology", "label": "Vaduganathan 2020", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_34491661", "topic": "cross-domain/cardiology", "label": "Zhang 2021", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_29527974", "topic": "cross-domain/cardiology", "label": "White 2018", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_34010531", "topic": "cross-domain/cardiology", "label": "Anon 2021", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_32966714", "topic": "cross-domain/cardiology", "label": "Cannon 2020", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_35403841", "topic": "cross-domain/oncology", "label": "Forde 2022", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_38446675", "topic": "cross-domain/oncology", "label": "Powles 2024", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_35665782", "topic": "cross-domain/oncology", "label": "Modi 2022", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_34904799", "topic": "cross-domain/oncology", "label": "Tilly 2022", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_32402160", "topic": "cross-domain/oncology", "label": "Finn 2020", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_40444708", "topic": "cross-domain/oncology", "label": "Elez 2025", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_39282910", "topic": "cross-domain/oncology", "label": "Powles 2024", "has_counts": true, "kind": "computable-percentage", "quote": "treatment-related adverse events leading to death occurred in 0.6% in each group", "error": null}
+{"id": "cd_40450658", "topic": "cross-domain/oncology", "label": "Courneya 2025", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_38055253", "topic": "cross-domain/oncology", "label": "Moore 2023", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_29658856", "topic": "cross-domain/oncology", "label": "Gandhi 2018", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_29151359", "topic": "cross-domain/oncology", "label": "Soria 2018", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_40454642", "topic": "cross-domain/oncology", "label": "Forde 2025", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_29433850", "topic": "cross-domain/oncology", "label": "Kudo 2018", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_39282897", "topic": "cross-domain/oncology", "label": "Wolchok 2025", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_33882206", "topic": "cross-domain/oncology", "label": "Bardia 2021", "has_counts": true, "kind": "treatment-related", "quote": "There were three deaths owing to adverse events in each group", "error": null}
+{"id": "cd_36972026", "topic": "cross-domain/oncology", "label": "Mirza 2023", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_34534429", "topic": "cross-domain/oncology", "label": "Colombo 2021", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_41201837", "topic": "cross-domain/stroke_neuro", "label": "Lok 2026", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_32865380", "topic": "cross-domain/stroke_neuro", "label": "Nidorf 2020", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_39908448", "topic": "cross-domain/stroke_neuro", "label": "Goyal 2025", "has_counts": true, "kind": "computable-percentage", "quote": "Mortality at 90 days was 13.3% in the EVT group and 8.4% in the usual-care group", "error": null}
+{"id": "cd_30874766", "topic": "cross-domain/stroke_neuro", "label": "Packer 2019", "has_counts": true, "kind": "computable-percentage", "quote": "5.2% vs 6.1% for all-cause mortality", "error": null}
+{"id": "cd_32586585", "topic": "cross-domain/stroke_neuro", "label": "Osmancik 2020", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_40098564", "topic": "cross-domain/respiratory", "label": "Jabaudon 2025", "has_counts": true, "kind": "computable-percentage", "quote": "sevoflurane was associated with higher 7-day mortality (19.4% vs 13.5%, respectively), 346 were randomized to sevoflurane and 341 to propofol", "error": null}
+{"id": "cd_33476593", "topic": "cross-domain/infectious", "label": "Paz-Ares 2021", "has_counts": true, "kind": "treatment-related", "quote": "Seven (2%) deaths in the experimental group ... and six (2%) deaths in the control group ... were treatment related.", "error": null}
+{"id": "cd_40473449", "topic": "cross-domain/respiratory", "label": "Paz-Ares 2025", "has_counts": true, "kind": "treatment-related", "quote": "Grade 5 adverse events occurred in 12 (5%) of 242 patients in the lurbinectedin plus atezolizumab group and six (3%) of 240 patients in the atezolizumab group.", "error": null}
+{"id": "cd_37116523", "topic": "cross-domain/respiratory", "label": "Erba 2023", "has_counts": true, "kind": "subgroup", "quote": "primarily because of death (133 [90%] of 148 in the quizartinib group vs 158 [94%] of 168 in the placebo group)", "error": null}
+{"id": "cd_31733140", "topic": "cross-domain/respiratory", "label": "Tardif 2019", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_32469182", "topic": "cross-domain/respiratory", "label": "Shitara 2020", "has_counts": true, "kind": "treatment-related", "quote": "One drug-related death (due to pneumonia) was noted in the trastuzumab deruxtecan group; no drug-related deaths occurred in the physician's choice group.", "error": null}
+{"id": "cd_37272535", "topic": "cross-domain/respiratory", "label": "Tsuboi 2023", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_37499670", "topic": "cross-domain/respiratory", "label": "Qin 2023", "has_counts": true, "kind": "treatment-related", "quote": "Treatment-related death occurred in two patients: one patient in the camrelizumab-rivoceranib group (ie, multiple organ dysfunction syndrome) and one patient in the sorafenib group (ie, respiratory failure and circulatory collapse).", "error": null}
+{"id": "cd_38785209", "topic": "cross-domain/nephrology", "label": "Perkovic 2024", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_33338413", "topic": "cross-domain/nephrology", "label": "Wheeler 2021", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_33812488", "topic": "cross-domain/nephrology", "label": "Gaudry 2021", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_39153816", "topic": "cross-domain/nephrology", "label": "Bels 2024", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_40388916", "topic": "cross-domain/infectious", "label": "Walsh 2025", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_39316666", "topic": "cross-domain/transplant_heme", "label": "Brown 2024", "has_counts": true, "kind": "subgroup", "quote": "no cardiac deaths were reported with zanubrutinib vs 6 cardiac deaths with ibrutinib", "error": null}
+{"id": "cd_32445440", "topic": "cross-domain/infectious", "label": "Beigel 2020", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_38134948", "topic": "cross-domain/infectious", "label": "Shitara 2024", "has_counts": true, "kind": "treatment-related", "quote": "Treatment-related adverse events that led to death occurred in four (1%) patients in the pembrolizumab group (interstitial ischaemia, pneumonia, decreased appetite, and acute kidney injury [n=1 each]) and two (<1%) patients in the placebo group (neutropenic sepsis and neutropenic colitis [n=1 each]).", "error": null}
+{"id": "cd_33651090", "topic": "cross-domain/infectious", "label": "Brown 2021", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_35030335", "topic": "cross-domain/infectious", "label": "Kang 2022", "has_counts": true, "kind": "treatment-related", "quote": "Six treatment-related deaths occurred: three in the nivolumab plus chemotherapy group (one each of febrile neutropenia, hepatic failure, and sudden death) and three in the placebo plus chemotherapy group (one each of sepsis, haemolytic anaemia, and interstitial lung disease).", "error": null}
+{"id": "cd_33285097", "topic": "cross-domain/infectious", "label": "Goldman 2021", "has_counts": true, "kind": "treatment-related", "quote": "Treatment-related deaths occurred in 12 (5%) patients in the durvalumab plus tremelimumab plus platinum-etoposide group ... six (2%) patients in the durvalumab plus platinum-etoposide group ... and two (1%) in the platinum-etoposide group", "error": null}
+{"id": "cd_38884347", "topic": "cross-domain/infectious", "label": "Anon 2024", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_39047240", "topic": "cross-domain/transplant_heme", "label": "Litzow 2024", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_32786187", "topic": "cross-domain/transplant_heme", "label": "DiNardo 2020", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_40311141", "topic": "cross-domain/transplant_heme", "label": "Wang 2025", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_38343151", "topic": "cross-domain/transplant_heme", "label": "Pratz 2024", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_28249141", "topic": "cross-domain/transplant_heme", "label": "Kantarjian 2017", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_35443108", "topic": "cross-domain/transplant_heme", "label": "Montesinos 2022", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_39082668", "topic": "cross-domain/transplant_heme", "label": "Al-Sawaf 2024", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_31665578", "topic": "cross-domain/transplant_heme", "label": "Perl 2019", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_39284381", "topic": "cross-domain/transplant_heme", "label": "Monk 2024", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_40198878", "topic": "cross-domain/transplant_heme", "label": "Sharman 2025", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_36228963", "topic": "cross-domain/transplant_heme", "label": "Geyer 2022", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_40479620", "topic": "cross-domain/transplant_heme", "label": "Sharman 2025", "has_counts": false, "kind": "none", "quote": null, "error": null}
+{"id": "cd_28644114", "topic": "cross-domain/transplant_heme", "label": "Stone 2017", "has_counts": false, "kind": "none", "quote": null, "error": null}

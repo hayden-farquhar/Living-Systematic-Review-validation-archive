@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-05-29T09:36:14.534176+00:00",
+  "topic": "statins for sepsis",
+  "query_matches_deployed_workflow": true,
+  "n_searched": 216,
+  "n_included": 13,
+  "baseline_k_included": 12,
+  "new_included_pmids": [
+    "21725239"
+  ],
+  "dropped_included_pmids": [],
+  "included_set_changed": true,
+  "screening_cost_usd": 1.7115,
+  "screening_api_calls": 648,
+  "model": "claude-haiku-4-5-20251001",
+  "conclusion": "New includable studies detected \u2014 full extraction + re-synthesis warranted"
+}

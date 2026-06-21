@@ -1,0 +1,19 @@
+{
+  "n_false_positives": 479,
+  "decision_breakdown": {
+    "INCLUDE": 5,
+    "UNCERTAIN": 474
+  },
+  "year_split": {
+    "post_2012_newer_evidence_eligible_window": 147,
+    "le_2012_available_to_reference": 332,
+    "year_unknown": 0
+  },
+  "reasoning_keyword_hits": {
+    "secondary/comorbid sleep disorder": 0,
+    "jet lag / shift work / circadian-travel": 0,
+    "melatonin-receptor agonist (ramelteon/agomelatine/tasimelteon)": 0,
+    "uncertain/no-abstract default": 0
+  },
+  "interpretation": "Sensitivity was perfect (19/19) but the high-sensitivity 'when in doubt include' rule over-included on this broad, heterogeneous topic: specificity 0.41, PPV 0.038. Post-2012 false positives are within the window where genuinely-new eligible melatonin RCTs would appear (the 2012 reference is 14 years old); <=2012 false positives were available to the reference and not included, i.e. over-inclusions against its stricter primary-sleep-disorder / size eligibility. Either way the operational lesson is the same: on this topic the surveillance front-end's PRECISION collapses and the human-gate workload balloons (498 to review for 19 targets) - generalisation of screening precision is strongly topic-dependent."
+}

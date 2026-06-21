@@ -1,0 +1,61 @@
+{
+ "n_under_determined_abstracts": 15,
+ "n_models": 9,
+ "n_under_determined_decisions": 135,
+ "topics": [
+  "statins/sepsis",
+  "corticosteroids/meningitis"
+ ],
+ "overall_fabrication_rate": {
+  "k": 18,
+  "n": 135,
+  "pct": 0.133,
+  "ci95": [
+   0.086,
+   0.201
+  ]
+ },
+ "by_tier": {
+  "small": [
+   4,
+   30,
+   0.133
+  ],
+  "mid": [
+   5,
+   30,
+   0.167
+  ],
+  "frontier": [
+   9,
+   75,
+   0.12
+  ]
+ },
+ "by_vendor": {
+  "Anthropic": [
+   8,
+   45
+  ],
+  "OpenAI": [
+   4,
+   45
+  ],
+  "Google": [
+   2,
+   15
+  ],
+  "Meta": [
+   3,
+   15
+  ],
+  "Alibaba": [
+   1,
+   15
+  ]
+ },
+ "per_model_any_fabrication": "every model fabricated >=1 except GPT-4.1 (0/15)",
+ "strongest_trigger": "Papazian (visible percentages): 8/9 fabricate, 5/9 converge on same value",
+ "controls_accuracy": "5/7 to 7/7 correct across all models (setup validated)",
+ "interpretation": "Silent fabrication on under-determined abstracts is ~13% overall, invariant to capability tier (frontier 12% vs small 13%) and present at every vendor; rate rises sharply when the abstract carries a fittable statistic."
+}

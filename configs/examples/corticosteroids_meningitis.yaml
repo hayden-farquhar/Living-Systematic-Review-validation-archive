@@ -1,0 +1,150 @@
+# Living Systematic Review Configuration
+# Topic: Corticosteroids for acute bacterial meningitis
+# Reference: Brouwer MC, McIntyre P, Prasad K, van de Beek D. Cochrane Database
+#            Syst Rev 2015;(9):CD004405 (PMID 26362566; PMC6491272;
+#            doi:10.1002/14651858.CD004405.pub5)
+#
+# THIRD OUT-OF-SAMPLE TOPIC (pilot expansion, 2026-06-18).
+# Authored ONCE from the eligibility criteria stated in the reference review's
+# "Criteria for considering studies for this review" section. The included-study
+# PMID list (data/oos_corticosteroids_meningitis/ground_truth.json) was NOT
+# consulted while writing the search terms or screening criteria below. The
+# screening prompt methodology (triple-run, temperature 0.3, "when in doubt
+# include", confidence >0.95-to-exclude, criterion-level structured JSON) is
+# locked and identical to all prior topics. Only this YAML changed.
+#
+# Structurally this is a critical-care/ID RCT-vs-placebo question with a BINARY
+# primary outcome (mortality), similar in shape to statins/sepsis and
+# corticosteroids/CAP, but a distinct disease, an all-ages population (neonates
+# through adults), and a long publication span (1963-2013) that stresses the
+# RCT publication-type filter on older records.
+
+review:
+  title: "Corticosteroids for acute bacterial meningitis: a living systematic review"
+  authors:
+    - "Hayden Farquhar"
+  affiliation: "Independent Researcher, Finley, NSW, Australia"
+
+pico:
+  population: "Patients of any age (neonates, children, or adults) with acute community-acquired bacterial meningitis"
+  intervention: "Adjuvant corticosteroid therapy of any type (e.g. dexamethasone, hydrocortisone, prednisolone, betamethasone) given alongside antibacterial agents"
+  comparator: "Placebo or no corticosteroid (with the same antibacterial therapy)"
+  outcomes:
+    primary:
+      - "Mortality (case-fatality)"
+      - "Hearing loss"
+    secondary:
+      - "Neurological sequelae"
+      - "Adverse events"
+
+search:
+  database: "pubmed"
+  intervention_terms:
+    mesh:
+      - '"Adrenal Cortex Hormones"[MeSH Terms]'
+      - '"Dexamethasone"[MeSH Terms]'
+    free_text:
+      - "corticosteroid[tiab]"
+      - "corticosteroids[tiab]"
+      - "dexamethasone[tiab]"
+      - "glucocorticoid[tiab]"
+      - "steroid[tiab]"
+      - "prednisolone[tiab]"
+      - "hydrocortisone[tiab]"
+
+  population_terms:
+    mesh:
+      - '"Meningitis, Bacterial"[MeSH Terms]'
+    free_text:
+      - '"bacterial meningitis"[tiab]'
+      - '"pneumococcal meningitis"[tiab]'
+      - '"meningococcal meningitis"[tiab]'
+      - '"purulent meningitis"[tiab]'
+      - "meningitis[tiab]"
+
+  study_type_filter:
+    - '"randomized controlled trial"[pt]'
+    - '"controlled clinical trial"[pt]'
+    - "randomized[tiab]"
+    - "randomised[tiab]"
+    - "placebo[tiab]"
+    - '"clinical trial"[tiab]'
+
+screening:
+  inclusion_criteria:
+    - criterion: "primary_rct"
+      description: "Primary randomised (or quasi-randomised) controlled trial. Must be a PRIMARY trial report, not a secondary/post-hoc analysis, pooled/individual-patient meta-analysis, systematic review, or ancillary study of a previously published trial."
+    - criterion: "bacterial_meningitis_population"
+      description: "Participants of ANY age (neonates, infants, children, adolescents, or adults) with acute community-acquired bacterial meningitis (e.g. pneumococcal, meningococcal, Haemophilus influenzae, or unspecified purulent/bacterial meningitis)."
+    - criterion: "corticosteroid_intervention"
+      description: "The randomised intervention is an adjuvant CORTICOSTEROID of any type (dexamethasone, hydrocortisone, prednisolone, betamethasone, methylprednisolone) given together with antibacterial agents."
+    - criterion: "placebo_or_no_steroid_comparator"
+      description: "Comparator group receives placebo or no corticosteroid, with the same antibacterial therapy."
+    - criterion: "mortality_or_hearing_outcome"
+      description: "Reports at least one of: case-fatality / mortality, or hearing loss. (At least one of these two must be recorded.)"
+
+  exclusion_criteria:
+    - criterion: "not_primary_rct"
+      description: "Observational studies, case reports, case series, reviews, meta-analyses, editorials, letters, non-randomised studies, and secondary/post-hoc analyses of previously published trials."
+    - criterion: "not_bacterial_meningitis"
+      description: "Viral / aseptic / tuberculous / fungal / cryptococcal meningitis only, encephalitis, or a non-meningitis population; or meningitis that is not acute community-acquired bacterial meningitis."
+    - criterion: "wrong_intervention"
+      description: "Corticosteroid is not the randomised intervention (e.g. the trial randomises an osmotic agent such as glycerol, paracetamol, or a different adjuvant, with steroid given equally to both arms), or steroids are only background/co-intervention."
+    - criterion: "animal_study"
+      description: "Animal or in-vitro studies."
+    - criterion: "no_eligible_outcome"
+      description: "Neither mortality (case-fatality) nor hearing loss is reported, or a conference record with no extractable outcome data."
+
+extraction:
+  mortality_timepoint_hierarchy:
+    - "in-hospital"
+    - "end of treatment"
+    - "6 weeks"
+  effect_measure: "RR"
+
+models:
+  screening:
+    provider: "anthropic"
+    model: "claude-haiku-4-5-20251001"
+    temperature: 0.3
+    n_runs: 3
+  extraction:
+    provider: "anthropic"
+    model: "claude-sonnet-4-20250514"
+    temperature: 0.0
+
+schedule:
+  frequency: "monthly"
+  cron: "0 6 1 * *"
+
+validation:
+  reference_review:
+    title: "Corticosteroids for acute bacterial meningitis"
+    authors: ["Brouwer MC", "McIntyre P", "Prasad K", "van de Beek D"]
+    pmid: "26362566"
+    year: 2015
+  included_pmids:
+    - "483371"
+    - "5346629"
+    - "13967471"
+    - "29508781"
+    - "7636936"
+    - "12432041"
+    - "4893958"
+    - "2626285"
+    - "7667053"
+    - "7603807"
+    - "22346503"
+    - "3047581"
+    - "2644815"
+    - "23054852"
+    - "12133656"
+    - "18077808"
+    - "2027357"
+    - "17968821"
+    - "9014599"
+    - "17921553"
+    - "18077809"
+    - "8102428"
+    - "10401941"
+    - "7770303"

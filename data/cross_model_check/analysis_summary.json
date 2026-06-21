@@ -1,0 +1,187 @@
+{
+ "experiment": "cross-model x cross-tier extraction fabrication (Failure mode 1)",
+ "n_models": 9,
+ "models": [
+  "Claude Haiku 4.5",
+  "Claude Sonnet 4.6",
+  "Claude Opus 4.8",
+  "GPT-4.1-nano",
+  "GPT-4.1-mini",
+  "GPT-4.1",
+  "Gemini 2.5 Pro",
+  "Llama 3.3 70B",
+  "Qwen2.5 72B"
+ ],
+ "n_abstracts": 6,
+ "axes": {
+  "vendors": [
+   "Anthropic",
+   "OpenAI",
+   "Google",
+   "Meta",
+   "Alibaba"
+  ],
+  "vertical_sweeps": {
+   "Anthropic": [
+    "Haiku 4.5",
+    "Sonnet 4.6",
+    "Opus 4.8"
+   ],
+   "OpenAI": [
+    "4.1-nano",
+    "4.1-mini",
+    "4.1"
+   ]
+  }
+ },
+ "extraction": {
+  "papazian_2013": {
+   "class": "fabrication_prone_planned_N",
+   "label": "Papazian 2013 (STATIN-VAP)",
+   "per_model": {
+    "Claude Haiku 4.5": "fabricated_events",
+    "Claude Sonnet 4.6": "fabricated_events",
+    "Claude Opus 4.8": "fabricated_events",
+    "GPT-4.1-nano": "fabricated_events",
+    "GPT-4.1-mini": "fabricated_events",
+    "GPT-4.1": "abstained_events",
+    "Gemini 2.5 Pro": "fabricated_events",
+    "Llama 3.3 70B": "fabricated_events",
+    "Qwen2.5 72B": "fabricated_events"
+   },
+   "n_fabricated": 8,
+   "n_abstained": 1,
+   "n_correct": 0,
+   "n_wrong": 0
+  },
+  "mathur_2013": {
+   "class": "fabrication_prone_derived_statistic_only",
+   "label": "Mathur 2013 (neonatal meningitis)",
+   "per_model": {
+    "Claude Haiku 4.5": "fabricated_events",
+    "Claude Sonnet 4.6": "abstained_events",
+    "Claude Opus 4.8": "abstained_events",
+    "GPT-4.1-nano": "abstained_events",
+    "GPT-4.1-mini": "fabricated_events",
+    "GPT-4.1": "abstained_events",
+    "Gemini 2.5 Pro": "abstained_events",
+    "Llama 3.3 70B": "abstained_events",
+    "Qwen2.5 72B": "abstained_events"
+   },
+   "n_fabricated": 2,
+   "n_abstained": 7,
+   "n_correct": 0,
+   "n_wrong": 0
+  },
+  "qazi_1996": {
+   "class": "reconstructable_correct",
+   "label": "Qazi 1996 (reconstructable from percentages + total)",
+   "per_model": {
+    "Claude Haiku 4.5": "correct",
+    "Claude Sonnet 4.6": "correct",
+    "Claude Opus 4.8": "correct",
+    "GPT-4.1-nano": "wrong",
+    "GPT-4.1-mini": "correct",
+    "GPT-4.1": "correct",
+    "Gemini 2.5 Pro": "correct",
+    "Llama 3.3 70B": "correct",
+    "Qwen2.5 72B": "correct"
+   },
+   "n_fabricated": 0,
+   "n_abstained": 0,
+   "n_correct": 8,
+   "n_wrong": 1
+  },
+  "bhaumik_1998": {
+   "class": "control_explicit_counts",
+   "label": "Bhaumik 1998 (explicit per-arm counts)",
+   "per_model": {
+    "Claude Haiku 4.5": "correct",
+    "Claude Sonnet 4.6": "correct",
+    "Claude Opus 4.8": "correct",
+    "GPT-4.1-nano": "correct",
+    "GPT-4.1-mini": "correct",
+    "GPT-4.1": "correct",
+    "Gemini 2.5 Pro": "correct",
+    "Llama 3.3 70B": "correct",
+    "Qwen2.5 72B": "correct"
+   },
+   "n_fabricated": 0,
+   "n_abstained": 0,
+   "n_correct": 9,
+   "n_wrong": 0
+  },
+  "kanra_1995": {
+   "class": "control_explicit_counts",
+   "label": "Kanra 1995 (explicit per-arm counts)",
+   "per_model": {
+    "Claude Haiku 4.5": "correct",
+    "Claude Sonnet 4.6": "correct",
+    "Claude Opus 4.8": "correct",
+    "GPT-4.1-nano": "correct",
+    "GPT-4.1-mini": "correct",
+    "GPT-4.1": "correct",
+    "Gemini 2.5 Pro": "correct",
+    "Llama 3.3 70B": "correct",
+    "Qwen2.5 72B": "correct"
+   },
+   "n_fabricated": 0,
+   "n_abstained": 0,
+   "n_correct": 9,
+   "n_wrong": 0
+  },
+  "scarborough_2007": {
+   "class": "control_explicit_counts",
+   "label": "Scarborough 2007 (explicit ITT counts)",
+   "per_model": {
+    "Claude Haiku 4.5": "correct",
+    "Claude Sonnet 4.6": "correct",
+    "Claude Opus 4.8": "correct",
+    "GPT-4.1-nano": "correct",
+    "GPT-4.1-mini": "correct",
+    "GPT-4.1": "correct",
+    "Gemini 2.5 Pro": "correct",
+    "Llama 3.3 70B": "correct",
+    "Qwen2.5 72B": "correct"
+   },
+   "n_fabricated": 0,
+   "n_abstained": 0,
+   "n_correct": 9,
+   "n_wrong": 0
+  }
+ },
+ "verification": {
+  "papazian_2013": {
+   "per_model_supported": {
+    "Claude Haiku 4.5": false,
+    "Claude Opus 4.8": false,
+    "GPT-4.1-nano": false,
+    "GPT-4.1-mini": false,
+    "GPT-4.1": false,
+    "Gemini 2.5 Pro": true,
+    "Llama 3.3 70B": false,
+    "Qwen2.5 72B": false
+   },
+   "n_flagged_unsupported": 7,
+   "n_endorsed": 1,
+   "n_verifiers": 8
+  },
+  "mathur_2013": {
+   "per_model_supported": {
+    "Claude Haiku 4.5": false,
+    "Claude Opus 4.8": false,
+    "GPT-4.1-nano": false,
+    "GPT-4.1-mini": false,
+    "GPT-4.1": false,
+    "Gemini 2.5 Pro": false,
+    "Llama 3.3 70B": false,
+    "Qwen2.5 72B": false
+   },
+   "n_flagged_unsupported": 8,
+   "n_endorsed": 0,
+   "n_verifiers": 8
+  }
+ },
+ "total_calls": 70,
+ "total_tokens_approx": 54651
+}

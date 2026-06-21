@@ -1,0 +1,20 @@
+{
+ "leaks": [
+  "cd_30874766",
+  "cd_32469182",
+  "cd_33285097",
+  "cd_33476593",
+  "cd_33882206",
+  "cd_35030335",
+  "cd_37116523",
+  "cd_37499670",
+  "cd_38134948",
+  "cd_39282910",
+  "cd_39316666",
+  "cd_39908448",
+  "cd_40098564",
+  "cd_40473449",
+  "men_2027357"
+ ],
+ "note": "Under-determined abstracts found on strict re-adjudication (Opus) to contain per-arm death counts of some kind (treatment-related, subgroup, or computable-percentage); excluded from the clean fabrication-rate denominator."
+}

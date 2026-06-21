@@ -1,0 +1,170 @@
+{
+  "timestamp": "2026-06-18T13:10:05.675305+00:00",
+  "config": "configs/examples/corticosteroids_meningitis.yaml",
+  "harness": "HardenedScreener + resumable checkpoint (skips completed PMIDs; aborts on billing 400 with work preserved; retries 429/5xx; decisions identical to release)",
+  "resume_status": "complete",
+  "n_billing_error_records": 0,
+  "reference_review": "Corticosteroids for acute bacterial meningitis",
+  "search": {
+    "query": "(\"Adrenal Cortex Hormones\"[MeSH Terms] OR \"Dexamethasone\"[MeSH Terms] OR corticosteroid[tiab] OR corticosteroids[tiab] OR dexamethasone[tiab] OR glucocorticoid[tiab] OR steroid[tiab] OR prednisolone[tiab] OR hydrocortisone[tiab]) AND (\"Meningitis, Bacterial\"[MeSH Terms] OR \"bacterial meningitis\"[tiab] OR \"pneumococcal meningitis\"[tiab] OR \"meningococcal meningitis\"[tiab] OR \"purulent meningitis\"[tiab] OR meningitis[tiab]) AND (\"randomized controlled trial\"[pt] OR \"controlled clinical trial\"[pt] OR randomized[tiab] OR randomised[tiab] OR placebo[tiab] OR \"clinical trial\"[tiab])",
+    "n_retrieved": 241,
+    "n_ground_truth_pubmed_indexed": 24,
+    "n_ground_truth_retrieved": 23,
+    "ground_truth_missed_by_search": [
+      "13967471"
+    ],
+    "ground_truth_retrieved_pmids": [
+      "10401941",
+      "12133656",
+      "12432041",
+      "17921553",
+      "17968821",
+      "18077808",
+      "18077809",
+      "2027357",
+      "22346503",
+      "23054852",
+      "2626285",
+      "2644815",
+      "29508781",
+      "3047581",
+      "483371",
+      "4893958",
+      "5346629",
+      "7603807",
+      "7636936",
+      "7667053",
+      "7770303",
+      "8102428",
+      "9014599"
+    ]
+  },
+  "screening": {
+    "n_included_by_screener": 32,
+    "tp": 20,
+    "fp": 12,
+    "tn": 206,
+    "fn": 3,
+    "sensitivity": 0.8695652173913043,
+    "specificity": 0.944954128440367,
+    "ppv": 0.625,
+    "npv": 0.9856459330143541,
+    "accuracy": 0.9377593360995851,
+    "f1": 0.7272727272727273,
+    "cohens_kappa": 0.6932020707799371,
+    "n_total": 241
+  },
+  "inter_rater_agreement": {
+    "pairwise_kappas": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_pairwise_kappa": 1.0,
+    "min_pairwise_kappa": 1.0,
+    "max_pairwise_kappa": 1.0
+  },
+  "errors": {
+    "false_negatives": [
+      {
+        "pmid": "17921553",
+        "decision": "EXCLUDE",
+        "confidence": 0.9499999999999998,
+        "reasoning": "Majority vote: 3/3 runs \u2192 EXCLUDE (agreement: 100%). This trial randomizes subjects to four arms: dexamethasone alone, glycerol alone, dexamethasone+glycerol, or placebo. The primary issue is that glycerol (an osmotic agent) is a randomized intervention alongside dexamethasone, making this a factorial design where corticosteroid is not the sole randomized intervention. The inclusion criterion requires that 'the randomised intervention is an adjuvant CORTICOSTEROID' as the primary comparison, but here glycerol is equally randomized, violating the protocol's requirement for a corticosteroid vs. placebo/no-steroid comparison. While hearing loss is reported, the fundamental intervention structure does not align with the review's focus on corticosteroid monotherapy."
+      },
+      {
+        "pmid": "7603807",
+        "decision": "EXCLUDE",
+        "confidence": 0.9499999999999998,
+        "reasoning": "Majority vote: 3/3 runs \u2192 EXCLUDE (agreement: 100%). While this is a primary RCT in children with bacterial meningitis that reports hearing loss outcomes, the trial design violates the core inclusion criterion by randomizing glycerol (an osmotic agent) as the primary intervention alongside dexamethasone in various combinations, rather than randomizing corticosteroid as the primary intervention. The protocol explicitly requires corticosteroid to be the randomised intervention; here, dexamethasone is only one of four arms and is confounded with glycerol treatment, making it impossible to isolate the effect of corticosteroid alone against placebo/no-steroid with the same antibacterial therapy."
+      },
+      {
+        "pmid": "2644815",
+        "decision": "EXCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 EXCLUDE (agreement: 100%). While this is a primary RCT of dexamethasone versus placebo in bacterial meningitis patients with appropriate comparator and intervention, it fails the mortality_or_hearing_outcome criterion. The abstract explicitly states 'The number of patients in this study was too small to determine any statistically significant differences in rates of hearing impairment' and reports no mortality data. The primary outcome was MRI brain imaging findings, not the eligible outcomes required by the protocol."
+      }
+    ],
+    "false_positives": [
+      {
+        "pmid": "23152589",
+        "decision": "INCLUDE",
+        "confidence": 0.94,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a long-term follow-up study of a primary double-blind RCT (the European Dexamethasone in Adulthood Bacterial Meningitis Study) comparing adjunctive dexamethasone versus placebo in adults with community-acquired bacterial meningitis. The study reports mortality as the primary outcome, meeting all inclusion criteria. Although this is technically a follow-up analysis of a previously published trial, the abstract indicates it is reporting new long-term survival data from the original RCT population with extended follow-up (13 years median), which constitutes a legitimate primary trial report rather than a secondary post-hoc analysis of the original trial's outcomes."
+      },
+      {
+        "pmid": "21246922",
+        "decision": "INCLUDE",
+        "confidence": 0.85,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary randomized controlled trial of dexamethasone (a corticosteroid) as adjuvant therapy in meningococcal meningitis compared to no dexamethasone control, with mortality reported as an outcome. The study meets all five inclusion criteria: it is a primary RCT, includes bacterial meningitis patients (meningococcal), uses corticosteroid intervention, has a no-steroid comparator group, and reports mortality. No exclusion criteria definitively apply, though the open-label design and modest sample size are noted limitations that do not exclude it."
+      },
+      {
+        "pmid": "20008417",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary RCT of children with bacterial meningitis (H. influenzae type b or S. pneumoniae) randomised to dexamethasone, glycerol, both, or placebo alongside ceftriaxone. The study reports hearing loss as an outcome at multiple threshold levels. Although the trial also evaluates glycerol (which is not a corticosteroid), dexamethasone is a randomised intervention with a placebo comparator arm, meeting all inclusion criteria for the systematic review."
+      },
+      {
+        "pmid": "21063309",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary RCT of dexamethasone (adjuvant corticosteroid) versus no corticosteroid in adult patients with acute bacterial meningitis, with mortality reported as an outcome. The study meets all five inclusion criteria: it is a prospective randomized trial, includes patients with acute community-acquired bacterial meningitis, randomizes dexamethasone as the intervention alongside antibiotics (ceftriaxone), uses a no-steroid control group with identical antibiotic therapy, and reports mortality as an outcome. No exclusion criteria apply."
+      },
+      {
+        "pmid": "14670782",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary double-blind randomised placebo-controlled trial of dexamethasone as adjuvant therapy in acute bacterial meningitis in children aged 2 months to 13 years. The study reports both mortality and hearing loss outcomes, with clear comparison between dexamethasone and placebo groups receiving the same antibacterial therapy. The study meets all five inclusion criteria and no exclusion criteria apply."
+      },
+      {
+        "pmid": "12228023",
+        "decision": "INCLUDE",
+        "confidence": 0.8733333333333334,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). The title clearly indicates this is a randomized controlled trial of dexamethasone (a corticosteroid) in childhood bacterial meningitis, which aligns with the core inclusion criteria. Although no abstract is available, the title provides sufficient information to confirm it is a primary RCT of corticosteroid intervention in bacterial meningitis. The lack of abstract prevents full verification of comparator and outcome details, but the title strongly suggests this meets inclusion criteria and warrants full-text review."
+      },
+      {
+        "pmid": "11960154",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary double-blind randomised controlled trial of dexamethasone versus placebo in adult patients with acute bacterial meningitis, with antibacterial therapy (ceftriaxone) given to both groups. The study reports hearing loss as an outcome, meeting all inclusion criteria. The only minor uncertainty is the lack of explicit mortality reporting in the abstract, but hearing loss is clearly documented as a measured outcome."
+      },
+      {
+        "pmid": "10094445",
+        "decision": "INCLUDE",
+        "confidence": 0.9499999999999998,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary randomised controlled trial comparing dexamethasone plus antibiotics versus antibiotics alone in neonates with acute bacterial meningitis. The study reports both mortality and hearing loss outcomes (audiological sequelae), meeting all inclusion criteria. No exclusion criteria apply."
+      },
+      {
+        "pmid": "10771881",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary randomized controlled trial comparing dexamethasone plus ceftriaxone versus ceftriaxone alone in infants and children with acute bacterial meningitis. The study reports fatality rate (mortality), meeting the primary outcome requirement. All inclusion criteria are met and no exclusion criteria definitively apply."
+      },
+      {
+        "pmid": "9113042",
+        "decision": "UNCERTAIN",
+        "confidence": 0.4166666666666667,
+        "reasoning": "Majority vote: 3/3 runs \u2192 UNCERTAIN (agreement: 100%). The publication type indicates this is a randomized controlled trial on dexamethasone for bacterial meningitis, which matches the intervention and population criteria. However, the record is classified as a 'Letter' with no abstract available, making it impossible to verify whether mortality or hearing loss outcomes are actually reported, or to confirm the study design details and comparator group. The lack of extractable data from the title and absence of an abstract creates substantial uncertainty about eligibility."
+      },
+      {
+        "pmid": "10999057",
+        "decision": "INCLUDE",
+        "confidence": 0.92,
+        "reasoning": "Majority vote: 3/3 runs \u2192 INCLUDE (agreement: 100%). This is a primary RCT of dexamethasone (a corticosteroid) as an adjunct to antibiotics in adult patients with acute bacterial meningitis, with mortality as a reported outcome. All five inclusion criteria are met: it is a randomized controlled trial, the population has acute bacterial meningitis, the intervention is dexamethasone given with antibiotics, the comparator appears to be standard therapy without corticosteroid, and mortality is explicitly reported as an outcome measure."
+      },
+      {
+        "pmid": "5406217",
+        "decision": "UNCERTAIN",
+        "confidence": 0.45,
+        "reasoning": "Majority vote: 3/3 runs \u2192 UNCERTAIN (agreement: 100%). The title and MeSH terms indicate this is a review article examining corticosteroid and antiserum treatment in bacterial meningitis cases, but the publication type lists 'Clinical Trial' and 'Controlled Clinical Trial' alongside 'Journal Article'. Without an abstract, it is unclear whether this is a primary RCT report or a secondary review/analysis of multiple cases. The MeSH terms mention hydrocortisone and prednisone (corticosteroids) and multiple bacterial meningitis types, suggesting relevant content, but the absence of an abstract prevents definitive assessment of study design, comparator group structure, and outcome reporting."
+      }
+    ]
+  },
+  "cost": {
+    "total_cost_usd_logged": 1.983,
+    "total_api_calls_logged": 723,
+    "model": "claude-haiku-4-5-20251001",
+    "n_runs_per_article": 3,
+    "temperature": 0.3
+  }
+}
