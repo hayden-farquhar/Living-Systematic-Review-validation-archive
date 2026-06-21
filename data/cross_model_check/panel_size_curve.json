@@ -1,0 +1,12 @@
+{
+ "n_clean": 22,
+ "curve": {
+  "1": 0.8455,
+  "2": 0.7136,
+  "3": 0.9318,
+  "4": 0.8636,
+  "5": 1.0
+ },
+ "per_check_sensitivity": 0.8455,
+ "panel5_majority_caught": 22
+}

@@ -117,7 +117,9 @@ This experiment establishes the manuscript's central result and lives entirely u
 | Raw rate (disclosed, unaudited) | 24.1% (163/675) | Same file — `raw_rate` |
 | Blinded human re-adjudication | κ = 1.00, 30/30 | `cross_model_check/human_audit/human_audit_result.json` (worksheet + answer key alongside) |
 | By developer / tier / domain, reasoning, medical | see Table 5 | `cross_model_check/clean_analysis_summary.json`, `expanded_analysis_summary.json` |
-| Source-grounding verification (tier 1) | 22 of 22 fabrications caught by verifier majority (85% per check) | `cross_model_check/clean_analysis_summary.json` — `remedy_clean`; `cross_model_check/scaled_verification.jsonl` |
+| Source-grounding verification, sensitivity | 84.5% per verifier; 93.2% (3-model); 100% (22/22, 5-model majority) | `cross_model_check/scaled_verification.jsonl`; panel-size curve `cross_model_check/panel_size_curve.json` (`scripts/panel_size_curve.py`) |
+| Source-grounding verification, specificity (false-positive test) | 95.0% per verifier (2/40 FP, 95% CI 83.5–98.6); 100% by 5-model panel (0/8 positive controls) | `cross_model_check/fp_experiment.json` (`scripts/make_fp_experiment.py`); positive-control inputs `cross_model_check/fp_positive_controls.json` |
+| Source-grounding verification, cost | ≈US$0.02/extraction (5-model panel); ≈US$0.004 (3-model) | `cross_model_check/verification_cost.json` |
 | Source-grounding vs internal-consistency on the two pipeline errors | source-grounding catches; self-check 0/2 | `cross_model_check/fix_demonstration.json` |
 | Under-determination adjudications (quote-or-null) | per-abstract | `cross_model_check/under_determination_audit.jsonl`, `harvest_adjudications.jsonl` |
 

@@ -8,23 +8,16 @@ import sys, json, math
 from collections import defaultdict
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-try:
-    import _integrity_guard  # noqa: F401
-except Exception:
-    pass
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
-try:
-    plt.style.use(["science", "nature", "no-latex"])
-except Exception:
-    pass
+import _house_style as hs
+hs.apply()
 
-OKABE = {"blue": "#0072B2", "vermil": "#D55E00", "green": "#009E73", "orange": "#E69F00",
-         "skyblue": "#56B4E9", "purple": "#CC79A7", "grey": "#999999"}
+OKABE = hs.OKABE_ITO
 PROJ = Path(__file__).resolve().parents[1]
 OUT = PROJ / "data/cross_model_check"
 

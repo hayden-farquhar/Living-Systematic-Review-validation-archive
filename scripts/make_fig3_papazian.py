@@ -23,6 +23,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import _house_style as hs
+hs.apply()
 
 from src.synthesise.meta_analysis import StudyEffect, compute_log_risk_ratio, run_meta_analysis
 
@@ -54,8 +57,8 @@ def panel(ax, effects, result, title, flag_papazian: bool):
     y_pooled = -1.5
     for i, e in enumerate(sorted_eff):
         is_pap = e.pmid == "24108510"
-        colr = "#c0392b" if (is_pap and flag_papazian) else "#2171b5"
-        txtc = "#c0392b" if (is_pap and flag_papazian) else "black"
+        colr = hs.OKABE_ITO["vermil"] if (is_pap and flag_papazian) else hs.OKABE_ITO["blue"]
+        txtc = hs.OKABE_ITO["vermil"] if (is_pap and flag_papazian) else "black"
         rr = math.exp(e.log_effect)
         se = math.sqrt(e.variance)
         lo, hi = math.exp(e.log_effect - 1.96 * se), math.exp(e.log_effect + 1.96 * se)
@@ -72,10 +75,10 @@ def panel(ax, effects, result, title, flag_papazian: bool):
     pr, pl, pu = result.pooled_effect, result.pooled_effect_lower, result.pooled_effect_upper
     dh = 0.32
     ax.add_patch(plt.Polygon([(pl, y_pooled), (pr, y_pooled + dh), (pu, y_pooled), (pr, y_pooled - dh)],
-                             closed=True, facecolor="#08519c", edgecolor="black", linewidth=1))
+                             closed=True, facecolor=hs.OKABE_ITO["blue"], edgecolor="black", linewidth=1))
     if result.prediction_interval_lower and result.prediction_interval_upper:
         ax.plot([result.prediction_interval_lower, result.prediction_interval_upper],
-                [y_pooled, y_pooled], color="gray", linewidth=1, linestyle="--")
+                [y_pooled, y_pooled], color=hs.OKABE_ITO["grey"], linewidth=1, linestyle="--")
     ax.text(-0.04, y_pooled, f"Pooled (k={result.n_studies})", ha="right", va="center",
             fontsize=8.5, fontweight="bold", transform=ax.get_yaxis_transform())
     ax.text(1.04, y_pooled, f"{pr:.3f} [{pl:.2f}, {pu:.2f}]", ha="left", va="center",
@@ -93,8 +96,8 @@ def panel(ax, effects, result, title, flag_papazian: bool):
     het = f"I² = {result.i_squared:.1f}%, τ² = {result.tau_squared:.4f}, Q = {result.cochran_q:.2f} (p = {result.cochran_q_p:.3f})"
     ax.text(0.5, -0.24, het, ha="center", va="top", fontsize=7.5, style="italic", transform=ax.transAxes)
     if flag_papazian:
-        ax.text(0.5, -0.34, "Papazian row (red): counts as extracted by the pipeline (fabricated); true counts 31/146 vs 21/138 (Panel B)",
-                ha="center", va="top", fontsize=7, color="#c0392b", transform=ax.transAxes)
+        ax.text(0.5, -0.34, "Papazian row (orange): counts as extracted by the pipeline (fabricated); true counts 31/146 vs 21/138 (Panel B)",
+                ha="center", va="top", fontsize=7, color=hs.OKABE_ITO["vermil"], transform=ax.transAxes)
     ax.set_ylim(y_pooled - 1.2, n + 0.9)
     ax.set_yticks([])
     for s in ("top", "right", "left"):
@@ -117,9 +120,10 @@ def main():
              "the fabricated value entered synthesis but its numerical impact was small.",
              ha="center", va="bottom", fontsize=8.5, style="italic")
     plt.tight_layout(rect=(0, 0.12, 1, 1))
-    for out in (ROOT / "manuscript/figures/forest_plot.png", ROOT / "submissions/Figure_3.png"):
-        fig.savefig(out, dpi=300, bbox_inches="tight")
-        print("wrote", out)
+    png = ROOT / "manuscript/figures/forest_plot.png"
+    fig.savefig(png, dpi=600, bbox_inches="tight")
+    hs.save_vector(fig, ROOT / "manuscript/figures/forest_plot.pdf")
+    print("wrote", png, "+ forest_plot.pdf")
     print(f"As-run RR {res_a.pooled_effect:.4f} [{res_a.pooled_effect_lower:.4f}, {res_a.pooled_effect_upper:.4f}] I2={res_a.i_squared:.2f}")
     print(f"Corrected RR {res_b.pooled_effect:.4f} [{res_b.pooled_effect_lower:.4f}, {res_b.pooled_effect_upper:.4f}] I2={res_b.i_squared:.2f}")
 

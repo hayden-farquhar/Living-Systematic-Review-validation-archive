@@ -15,12 +15,16 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import _house_style as hs
+hs.apply()
 
 
 def load_json(rel: str) -> dict:
@@ -55,7 +59,7 @@ def main() -> None:
     # ---- Panel A: three-topic generalisation gradient ----
     x = range(len(metrics))
     w = 0.27
-    c_in, c_cs, c_mel = "#c6dbef", "#6baed6", "#08519c"
+    c_in, c_cs, c_mel = hs.SEQ_RAMP[1], hs.SEQ_RAMP[2], hs.SEQ_RAMP[4]
     bars_in = axA.bar([i - w for i in x], in_vals, w,
                       label="In-sample — statins/sepsis (development; structurally identical)",
                       color=c_in, edgecolor="black", linewidth=0.5)
@@ -81,10 +85,10 @@ def main() -> None:
     # ---- Panel B: false-positive decomposition ----
     counts = fp["summary"]
     segments = [
-        ("Newer eligible RCT (post-2022)", counts["newer_eligible_rct"], "#2ca25f"),
-        ("Borderline eligible", counts["borderline_eligible"], "#99d8c9"),
-        ("Error: study protocol", counts["true_error_protocol"], "#fdae6b"),
-        ("Error: commentary/synopsis", counts["true_error_commentary"], "#e6550d"),
+        ("Newer eligible RCT (post-2022)", counts["newer_eligible_rct"], hs.OKABE_ITO["green"]),
+        ("Borderline eligible", counts["borderline_eligible"], hs.OKABE_ITO["skyblue"]),
+        ("Error: study protocol", counts["true_error_protocol"], hs.OKABE_ITO["orange"]),
+        ("Error: commentary/synopsis", counts["true_error_commentary"], hs.OKABE_ITO["vermil"]),
     ]
     left = 0
     for label, n, color in segments:
@@ -92,7 +96,7 @@ def main() -> None:
         if n:
             axB.text(left + n / 2, 0, str(n), ha="center", va="center",
                      fontsize=10, fontweight="bold",
-                     color="white" if color in ("#2ca25f", "#e6550d") else "black")
+                     color="white" if color in (hs.OKABE_ITO["green"], hs.OKABE_ITO["vermil"]) else "black")
         left += n
     total_fp = cs_scr["fp"]
     axB.set_xlim(0, total_fp)
@@ -114,11 +118,11 @@ def main() -> None:
     axB.text(-0.04, 1.16, "B", transform=axB.transAxes, fontsize=14, fontweight="bold")
 
     plt.tight_layout()
-    for out in (ROOT / "manuscript/figures/oos_screening.png",
-                ROOT / "submissions/Figure_6.png"):
-        out.parent.mkdir(parents=True, exist_ok=True)
-        fig.savefig(out, dpi=300, bbox_inches="tight")
-        print("wrote", out)
+    png = ROOT / "manuscript/figures/oos_screening.png"
+    png.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(png, dpi=600, bbox_inches="tight")
+    hs.save_vector(fig, ROOT / "manuscript/figures/oos_screening.pdf")
+    print("wrote", png, "+ oos_screening.pdf")
 
     # echo the numbers used, for the run log
     print("In-sample (statins):", dict(zip(metrics, [round(v, 4) for v in in_vals])))

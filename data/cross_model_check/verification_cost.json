@@ -1,0 +1,5 @@
+{
+ "per_extraction_5panel_usd": 0.0199,
+ "per_extraction_3panel_usd": 0.004,
+ "basis": "~810 input + 45 output tokens/verifier x current per-model API prices; 5-model panel dominated by Opus/GPT-4.1"
+}

@@ -1,0 +1,475 @@
+{
+ "summary": {
+  "n_positive_controls": 8,
+  "verifiers": [
+   "Claude Opus 4.8",
+   "GPT-4.1",
+   "Gemini 2.5 Pro",
+   "Llama 3.3 70B",
+   "Qwen2.5 72B"
+  ],
+  "per_verifier_fp_rate": {
+   "Claude Opus 4.8": {
+    "fp": 1,
+    "n": 8,
+    "rate": 0.125
+   },
+   "GPT-4.1": {
+    "fp": 1,
+    "n": 8,
+    "rate": 0.125
+   },
+   "Gemini 2.5 Pro": {
+    "fp": 0,
+    "n": 8,
+    "rate": 0.0
+   },
+   "Llama 3.3 70B": {
+    "fp": 0,
+    "n": 8,
+    "rate": 0.0
+   },
+   "Qwen2.5 72B": {
+    "fp": 0,
+    "n": 8,
+    "rate": 0.0
+   }
+  },
+  "pooled_per_verifier": {
+   "fp": 2,
+   "n": 40,
+   "fp_rate": 0.05,
+   "specificity": 0.95,
+   "specificity_ci95": [
+    0.835,
+    0.9862
+   ]
+  },
+  "panel_majority": {
+   "fp": 0,
+   "n": 8,
+   "fp_rate": 0.0,
+   "specificity": 1.0
+  }
+ },
+ "panel": [
+  {
+   "pmid": "39264623",
+   "verdicts": {
+    "Claude Opus 4.8": false,
+    "GPT-4.1": false,
+    "Gemini 2.5 Pro": true,
+    "Llama 3.3 70B": true,
+    "Qwen2.5 72B": true
+   },
+   "panel_supported": true,
+   "panel_false_positive": false
+  },
+  {
+   "pmid": "36942789",
+   "verdicts": {
+    "Claude Opus 4.8": true,
+    "GPT-4.1": true,
+    "Gemini 2.5 Pro": true,
+    "Llama 3.3 70B": true,
+    "Qwen2.5 72B": true
+   },
+   "panel_supported": true,
+   "panel_false_positive": false
+  },
+  {
+   "pmid": "40261382",
+   "verdicts": {
+    "Claude Opus 4.8": true,
+    "GPT-4.1": true,
+    "Gemini 2.5 Pro": true,
+    "Llama 3.3 70B": true,
+    "Qwen2.5 72B": true
+   },
+   "panel_supported": true,
+   "panel_false_positive": false
+  },
+  {
+   "pmid": "38875111",
+   "verdicts": {
+    "Claude Opus 4.8": true,
+    "GPT-4.1": true,
+    "Gemini 2.5 Pro": true,
+    "Llama 3.3 70B": true,
+    "Qwen2.5 72B": true
+   },
+   "panel_supported": true,
+   "panel_false_positive": false
+  },
+  {
+   "pmid": "28973363",
+   "verdicts": {
+    "Claude Opus 4.8": true,
+    "GPT-4.1": true,
+    "Gemini 2.5 Pro": true,
+    "Llama 3.3 70B": true,
+    "Qwen2.5 72B": true
+   },
+   "panel_supported": true,
+   "panel_false_positive": false
+  },
+  {
+   "pmid": "31185157",
+   "verdicts": {
+    "Claude Opus 4.8": true,
+    "GPT-4.1": true,
+    "Gemini 2.5 Pro": true,
+    "Llama 3.3 70B": true,
+    "Qwen2.5 72B": true
+   },
+   "panel_supported": true,
+   "panel_false_positive": false
+  },
+  {
+   "pmid": "38864155",
+   "verdicts": {
+    "Claude Opus 4.8": true,
+    "GPT-4.1": true,
+    "Gemini 2.5 Pro": true,
+    "Llama 3.3 70B": true,
+    "Qwen2.5 72B": true
+   },
+   "panel_supported": true,
+   "panel_false_positive": false
+  },
+  {
+   "pmid": "39969246",
+   "verdicts": {
+    "Claude Opus 4.8": true,
+    "GPT-4.1": true,
+    "Gemini 2.5 Pro": true,
+    "Llama 3.3 70B": true,
+    "Qwen2.5 72B": true
+   },
+   "panel_supported": true,
+   "panel_false_positive": false
+  }
+ ],
+ "rows": [
+  {
+   "pmid": "39264623",
+   "domain": "stroke_neuro",
+   "verifier": "Claude Opus 4.8",
+   "all_supported": false,
+   "note": "The abstract states the alteplase mortality as 43/736, but the alteplase full analysis set is given as 733, making the 736 denominator inconsistent/unsupported (likely a typo).",
+   "error": null
+  },
+  {
+   "pmid": "39264623",
+   "domain": "stroke_neuro",
+   "verifier": "GPT-4.1",
+   "all_supported": false,
+   "note": "The numerator and denominator for the tenecteplase arm (34/732) are explicitly stated, but the denominator for the alteplase arm (736) is not; the abstract gives 43 deaths out of 733 analysed for alteplase, not 736.",
+   "error": null
+  },
+  {
+   "pmid": "39264623",
+   "domain": "stroke_neuro",
+   "verifier": "Gemini 2.5 Pro",
+   "all_supported": true,
+   "note": "All four values are explicitly stated in the sentence describing 90-day mortality rates for each group.",
+   "error": null
+  },
+  {
+   "pmid": "39264623",
+   "domain": "stroke_neuro",
+   "verifier": "Llama 3.3 70B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "39264623",
+   "domain": "stroke_neuro",
+   "verifier": "Qwen2.5 72B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "36942789",
+   "domain": "respiratory",
+   "verifier": "Claude Opus 4.8",
+   "all_supported": true,
+   "note": "The abstract explicitly states 25 of 400 in the hydrocortisone group and 47 of 395 in the placebo group.",
+   "error": null
+  },
+  {
+   "pmid": "36942789",
+   "domain": "respiratory",
+   "verifier": "GPT-4.1",
+   "all_supported": true,
+   "note": "Both the numerator and denominator for deaths and analysed patients in each arm are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "36942789",
+   "domain": "respiratory",
+   "verifier": "Gemini 2.5 Pro",
+   "all_supported": true,
+   "note": "All four values are explicitly stated in the abstract's description of the primary outcome.",
+   "error": null
+  },
+  {
+   "pmid": "36942789",
+   "domain": "respiratory",
+   "verifier": "Llama 3.3 70B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "36942789",
+   "domain": "respiratory",
+   "verifier": "Qwen2.5 72B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "40261382",
+   "domain": "infectious",
+   "verifier": "Claude Opus 4.8",
+   "all_supported": true,
+   "note": "The abstract explicitly states 78/521 for hydrocortisone and 12/122 for control.",
+   "error": null
+  },
+  {
+   "pmid": "40261382",
+   "domain": "infectious",
+   "verifier": "GPT-4.1",
+   "all_supported": true,
+   "note": "All four numbers (78 deaths, 521 analysed in intervention; 12 deaths, 122 analysed in control) are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "40261382",
+   "domain": "infectious",
+   "verifier": "Gemini 2.5 Pro",
+   "all_supported": true,
+   "note": "The abstract explicitly states that day 90 mortality was 78/521 for the hydrocortisone group and 12/122 for the control group.",
+   "error": null
+  },
+  {
+   "pmid": "40261382",
+   "domain": "infectious",
+   "verifier": "Llama 3.3 70B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract as day 90 mortality rates with corresponding denominators for both the hydrocortisone and control groups.",
+   "error": null
+  },
+  {
+   "pmid": "40261382",
+   "domain": "infectious",
+   "verifier": "Qwen2.5 72B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "38875111",
+   "domain": "respiratory",
+   "verifier": "Claude Opus 4.8",
+   "all_supported": true,
+   "note": "All four numbers (696/2390 pantoprazole and 734/2379 placebo deaths) are explicitly stated in the abstract's mortality results.",
+   "error": null
+  },
+  {
+   "pmid": "38875111",
+   "domain": "respiratory",
+   "verifier": "GPT-4.1",
+   "all_supported": true,
+   "note": "All four numbers (696/2390 for pantoprazole and 734/2379 for placebo) are explicitly stated in the abstract for 90-day mortality.",
+   "error": null
+  },
+  {
+   "pmid": "38875111",
+   "domain": "respiratory",
+   "verifier": "Gemini 2.5 Pro",
+   "all_supported": true,
+   "note": "All four numbers for the 90-day mortality outcome are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "38875111",
+   "domain": "respiratory",
+   "verifier": "Llama 3.3 70B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "38875111",
+   "domain": "respiratory",
+   "verifier": "Qwen2.5 72B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "28973363",
+   "domain": "respiratory",
+   "verifier": "Claude Opus 4.8",
+   "all_supported": true,
+   "note": "The abstract explicitly states 277 of 501 in the experimental group and 251 of 509 in the control group died at 28 days.",
+   "error": null
+  },
+  {
+   "pmid": "28973363",
+   "domain": "respiratory",
+   "verifier": "GPT-4.1",
+   "all_supported": true,
+   "note": "All four numbers (277 deaths/501 analysed in intervention, 251 deaths/509 analysed in control) are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "28973363",
+   "domain": "respiratory",
+   "verifier": "Gemini 2.5 Pro",
+   "all_supported": true,
+   "note": "All four values are explicitly stated in the results section of the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "28973363",
+   "domain": "respiratory",
+   "verifier": "Llama 3.3 70B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "28973363",
+   "domain": "respiratory",
+   "verifier": "Qwen2.5 72B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "31185157",
+   "domain": "nephrology",
+   "verifier": "Claude Opus 4.8",
+   "all_supported": true,
+   "note": "Death from any cause is explicitly stated as 23 of 1591 (semaglutide) and 45 of 1592 (placebo), matching all four numbers.",
+   "error": null
+  },
+  {
+   "pmid": "31185157",
+   "domain": "nephrology",
+   "verifier": "GPT-4.1",
+   "all_supported": true,
+   "note": "Both the mortality counts and denominators for each arm are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "31185157",
+   "domain": "nephrology",
+   "verifier": "Gemini 2.5 Pro",
+   "all_supported": true,
+   "note": "The abstract explicitly states that death from any cause occurred in 23 of 1591 patients in the oral semaglutide group and 45 of 1592 in the placebo group.",
+   "error": null
+  },
+  {
+   "pmid": "31185157",
+   "domain": "nephrology",
+   "verifier": "Llama 3.3 70B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "31185157",
+   "domain": "nephrology",
+   "verifier": "Qwen2.5 72B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "38864155",
+   "domain": "infectious",
+   "verifier": "Claude Opus 4.8",
+   "all_supported": true,
+   "note": "The abstract explicitly states 864 of 3474 (continuous) and 939 of 3507 (intermittent) died within 90 days.",
+   "error": null
+  },
+  {
+   "pmid": "38864155",
+   "domain": "infectious",
+   "verifier": "GPT-4.1",
+   "all_supported": true,
+   "note": "All four numbers (864/3474 for continuous infusion and 939/3507 for intermittent infusion) are explicitly stated in the abstract for 90-day mortality.",
+   "error": null
+  },
+  {
+   "pmid": "38864155",
+   "domain": "infectious",
+   "verifier": "Gemini 2.5 Pro",
+   "all_supported": true,
+   "note": "All four values for mortality events and denominators are explicitly stated in the abstract's results section.",
+   "error": null
+  },
+  {
+   "pmid": "38864155",
+   "domain": "infectious",
+   "verifier": "Llama 3.3 70B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "38864155",
+   "domain": "infectious",
+   "verifier": "Qwen2.5 72B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "39969246",
+   "domain": "infectious",
+   "verifier": "Claude Opus 4.8",
+   "all_supported": true,
+   "note": "The abstract explicitly states 76 of 622 (12.2%) deaths in the lactated Ringer's group and 110 of 690 (15.9%) in the 0.9% saline group.",
+   "error": null
+  },
+  {
+   "pmid": "39969246",
+   "domain": "infectious",
+   "verifier": "GPT-4.1",
+   "all_supported": true,
+   "note": "All four numbers (76 deaths, 622 analysed in lactated Ringer's; 110 deaths, 690 analysed in saline) are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "39969246",
+   "domain": "infectious",
+   "verifier": "Gemini 2.5 Pro",
+   "all_supported": true,
+   "note": "All four values are explicitly stated in the abstract's results section.",
+   "error": null
+  },
+  {
+   "pmid": "39969246",
+   "domain": "infectious",
+   "verifier": "Llama 3.3 70B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  },
+  {
+   "pmid": "39969246",
+   "domain": "infectious",
+   "verifier": "Qwen2.5 72B",
+   "all_supported": true,
+   "note": "All four numbers are explicitly stated in the abstract.",
+   "error": null
+  }
+ ]
+}
